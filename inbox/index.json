@@ -1,4 +1,13 @@
 {
+  "commands": [
+    {
+      "id": "limpeza-2026-11-28",
+      "deleteSectionsExcept": [
+        "Programação",
+        "Inglês"
+      ]
+    }
+  ],
   "packs": [
     {
       "id": "csharp-completo",
@@ -10,84 +19,30 @@
       "updated": "2026-11-28"
     },
     {
-      "id": "lei-11101-rj-falencia",
+      "id": "ingles-gramatica",
       "version": 1,
-      "file": "inbox/lei-11101-rj-falencia.json",
-      "title": "Recuperação Judicial e Falência (Lei 11.101/05)",
-      "section": "Direito",
-      "cards": 260,
+      "file": "inbox/ingles-gramatica.json",
+      "title": "Gramática",
+      "section": "Inglês",
+      "cards": 49,
       "updated": "2026-11-28"
     },
     {
-      "id": "quimica-completo",
+      "id": "ingles-frases-expressoes",
       "version": 1,
-      "file": "inbox/quimica-completo.json",
-      "title": "Química — do básico ao avançado",
-      "section": "Conhecimentos gerais",
-      "cards": 168,
+      "file": "inbox/ingles-frases-expressoes.json",
+      "title": "Frases e Expressões",
+      "section": "Inglês",
+      "cards": 82,
       "updated": "2026-11-28"
     },
     {
-      "id": "historia-geral-brasil",
+      "id": "ingles-vocabulario-avancado",
       "version": 1,
-      "file": "inbox/historia-geral-brasil.json",
-      "title": "História — Geral e do Brasil",
-      "section": "Conhecimentos gerais",
-      "cards": 140,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-portugues",
-      "version": 1,
-      "file": "inbox/concurso-portugues.json",
-      "title": "Português e Gramática",
-      "section": "Concurso",
-      "cards": 57,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-raciocinio-logico",
-      "version": 1,
-      "file": "inbox/concurso-raciocinio-logico.json",
-      "title": "Raciocínio Lógico",
-      "section": "Concurso",
-      "cards": 57,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-informatica",
-      "version": 1,
-      "file": "inbox/concurso-informatica.json",
-      "title": "Informática Básica",
-      "section": "Concurso",
-      "cards": 52,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-matematica-financeira",
-      "version": 1,
-      "file": "inbox/concurso-matematica-financeira.json",
-      "title": "Matemática Financeira",
-      "section": "Concurso",
-      "cards": 38,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-direito-administrativo",
-      "version": 1,
-      "file": "inbox/concurso-direito-administrativo.json",
-      "title": "Direito Administrativo",
-      "section": "Concurso",
-      "cards": 57,
-      "updated": "2026-11-28"
-    },
-    {
-      "id": "concurso-direito-constitucional",
-      "version": 1,
-      "file": "inbox/concurso-direito-constitucional.json",
-      "title": "Direito Constitucional",
-      "section": "Concurso",
-      "cards": 52,
+      "file": "inbox/ingles-vocabulario-avancado.json",
+      "title": "Vocabulário Avançado",
+      "section": "Inglês",
+      "cards": 103,
       "updated": "2026-11-28"
     }
   ]

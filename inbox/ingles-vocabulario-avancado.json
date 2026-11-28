@@ -1,0 +1,1974 @@
+{
+ "id": "ingles-vocabulario-avancado",
+ "version": 1,
+ "section": {
+  "name": "Inglês",
+  "emoji": "🇺🇸",
+  "color": 6
+ },
+ "deck": {
+  "name": "Vocabulário Avançado",
+  "emoji": "🧠",
+  "color": 5,
+  "ttsLang": "en-US"
+ },
+ "cards": [
+  {
+   "id": "ev001",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**actually**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**na verdade**, na realidade (≠ atualmente = *currently, nowadays*)\n\n*Actually, I don't like coffee.*"
+    }
+   ]
+  },
+  {
+   "id": "ev002",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pretend**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**fingir** (≠ pretender = *intend*)\n\n*He pretended to be sick.*"
+    }
+   ]
+  },
+  {
+   "id": "ev003",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**push**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**empurrar** (≠ puxar = *pull*)\n\n*Push the door to open it.*"
+    }
+   ]
+  },
+  {
+   "id": "ev004",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**eventually**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**finalmente, no fim das contas** (≠ eventualmente = *occasionally*)\n\n*She eventually found a job.*"
+    }
+   ]
+  },
+  {
+   "id": "ev005",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**library**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**biblioteca** (≠ livraria = *bookstore*)\n\n*I borrowed this book from the library.*"
+    }
+   ]
+  },
+  {
+   "id": "ev006",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**parents**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**pais** (pai e mãe) (≠ parentes = *relatives*)\n\n*My parents live in Curitiba.*"
+    }
+   ]
+  },
+  {
+   "id": "ev007",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**college**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**faculdade** (≠ colégio = *high school*)\n\n*She's in her second year of college.*"
+    }
+   ]
+  },
+  {
+   "id": "ev008",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**fabric**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**tecido** (≠ fábrica = *factory*)\n\n*This fabric is very soft.*"
+    }
+   ]
+  },
+  {
+   "id": "ev009",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sensible**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**sensato, prudente** (≠ sensível = *sensitive*)\n\n*That's a sensible decision.*"
+    }
+   ]
+  },
+  {
+   "id": "ev010",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**assist**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ajudar** (≠ assistir = *watch*)\n\n*Can I assist you?*"
+    }
+   ]
+  },
+  {
+   "id": "ev011",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**realize**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**perceber, dar-se conta** (≠ realizar = *accomplish, carry out*)\n\n*I didn't realize it was so late.*"
+    }
+   ]
+  },
+  {
+   "id": "ev012",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**exquisite**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**requintado, primoroso** (≠ esquisito = *weird, strange*)\n\n*They served an exquisite dinner.*"
+    }
+   ]
+  },
+  {
+   "id": "ev013",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**notorious**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**famoso por algo ruim, de má fama** (≠ notório no sentido de “conhecido” = *well-known*)\n\n*The city was notorious for its traffic.*"
+    }
+   ]
+  },
+  {
+   "id": "ev014",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lecture**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**palestra, aula expositiva** (≠ leitura = *reading*)\n\n*The professor gave a lecture on economics.*"
+    }
+   ]
+  },
+  {
+   "id": "ev015",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prejudice**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**preconceito** (≠ prejuízo = *loss, damage*)\n\n*We must fight racial prejudice.*"
+    }
+   ]
+  },
+  {
+   "id": "ev016",
+   "tags": [
+    "falsos cognatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**costume**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**fantasia** (roupa) (≠ costume = *habit, custom*)\n\n*He wore a pirate costume at the party.*"
+    }
+   ]
+  },
+  {
+   "id": "ev017",
+   "tags": [
+    "falsos cognatos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Traduza: “Atualmente eu moro com meus pais, e eventualmente vou à biblioteca.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“**Currently** I live with my **parents**, and **occasionally** I go to the **library**.”\n(“actually” e “eventually” seriam falsos cognatos aqui.)"
+    }
+   ]
+  },
+  {
+   "id": "ev018",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ubiquitous**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**onipresente**, que está em toda parte\n\n*Smartphones have become ubiquitous.*"
+    }
+   ]
+  },
+  {
+   "id": "ev019",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**meticulous**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**meticuloso**, extremamente cuidadoso com detalhes\n\n*She's meticulous about her work.*"
+    }
+   ]
+  },
+  {
+   "id": "ev020",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pragmatic**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**pragmático**, prático, realista\n\n*We need a pragmatic approach.*"
+    }
+   ]
+  },
+  {
+   "id": "ev021",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**resilient**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**resiliente**, que se recupera rápido\n\n*Children are surprisingly resilient.*"
+    }
+   ]
+  },
+  {
+   "id": "ev022",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ambiguous**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ambíguo**, com mais de um sentido\n\n*The instructions were ambiguous.*"
+    }
+   ]
+  },
+  {
+   "id": "ev023",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inevitable**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**inevitável**\n\n*Change is inevitable.*"
+    }
+   ]
+  },
+  {
+   "id": "ev024",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**conspicuous**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**chamativo, evidente**, que chama atenção\n\n*He felt conspicuous in his bright suit.*"
+    }
+   ]
+  },
+  {
+   "id": "ev025",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**eloquent**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**eloquente**, que se expressa com clareza e força\n\n*She gave an eloquent speech.*"
+    }
+   ]
+  },
+  {
+   "id": "ev026",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**candid**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**franco, sincero**\n\n*Thank you for your candid feedback.*"
+    }
+   ]
+  },
+  {
+   "id": "ev027",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**diligent**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**diligente, esforçado**\n\n*He's a diligent student.*"
+    }
+   ]
+  },
+  {
+   "id": "ev028",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**tedious**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**tedioso, maçante**\n\n*Filling out forms is tedious.*"
+    }
+   ]
+  },
+  {
+   "id": "ev029",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ephemeral**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**efêmero**, passageiro\n\n*Fame can be ephemeral.*"
+    }
+   ]
+  },
+  {
+   "id": "ev030",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**cumbersome**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**pesado, desajeitado, complicado** (difícil de manusear)\n\n*The old system was cumbersome.*"
+    }
+   ]
+  },
+  {
+   "id": "ev031",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**compelling**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**convincente, cativante**\n\n*She made a compelling argument.*"
+    }
+   ]
+  },
+  {
+   "id": "ev032",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**feasible**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**viável**, possível de fazer\n\n*Is the plan feasible?*"
+    }
+   ]
+  },
+  {
+   "id": "ev033",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**plausible**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**plausível**, que parece verdadeiro\n\n*His excuse sounded plausible.*"
+    }
+   ]
+  },
+  {
+   "id": "ev034",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prevalent**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**predominante, comum** (difundido)\n\n*The disease is prevalent in tropical areas.*"
+    }
+   ]
+  },
+  {
+   "id": "ev035",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**profound**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**profundo** (sentido figurado: impacto, conhecimento)\n\n*The book had a profound impact on me.*"
+    }
+   ]
+  },
+  {
+   "id": "ev036",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**reluctant**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**relutante**, hesitante\n\n*He was reluctant to admit his mistake.*"
+    }
+   ]
+  },
+  {
+   "id": "ev037",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**comprehensive**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**abrangente, completo** (≠ compreensivo = *understanding*)\n\n*We need a comprehensive review.*"
+    }
+   ]
+  },
+  {
+   "id": "ev038",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**adamant**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**inflexível, irredutível**\n\n*She was adamant that she was right.*"
+    }
+   ]
+  },
+  {
+   "id": "ev039",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**frugal**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**econômico, poupador**\n\n*They live a frugal life.*"
+    }
+   ]
+  },
+  {
+   "id": "ev040",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**gregarious**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**sociável, que gosta de companhia**\n\n*He's gregarious and loves parties.*"
+    }
+   ]
+  },
+  {
+   "id": "ev041",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**obsolete**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**obsoleto**, ultrapassado\n\n*Fax machines are almost obsolete.*"
+    }
+   ]
+  },
+  {
+   "id": "ev042",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**scarce**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**escasso**\n\n*Water is scarce in the desert.*"
+    }
+   ]
+  },
+  {
+   "id": "ev043",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**tenacious**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**tenaz, persistente**\n\n*She's a tenacious negotiator.*"
+    }
+   ]
+  },
+  {
+   "id": "ev044",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**versatile**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**versátil**\n\n*He's a versatile actor.*"
+    }
+   ]
+  },
+  {
+   "id": "ev045",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**wary**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**desconfiado, cauteloso**\n\n*Be wary of strangers online.*"
+    }
+   ]
+  },
+  {
+   "id": "ev046",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**daunting**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**intimidador, assustador** (tarefa difícil)\n\n*Starting a business can be daunting.*"
+    }
+   ]
+  },
+  {
+   "id": "ev047",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**unprecedented**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**sem precedentes, inédito**\n\n*The pandemic caused unprecedented changes.*"
+    }
+   ]
+  },
+  {
+   "id": "ev048",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**paramount**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**primordial, de suma importância**\n\n*Safety is paramount.*"
+    }
+   ]
+  },
+  {
+   "id": "ev049",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pervasive**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**que se espalha por tudo, difundido**\n\n*The smell was pervasive.*"
+    }
+   ]
+  },
+  {
+   "id": "ev050",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**subtle**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**sutil** (o *b* é mudo: /ˈsʌtəl/)\n\n*There's a subtle difference between them.*"
+    }
+   ]
+  },
+  {
+   "id": "ev051",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**tangible**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**tangível, concreto**\n\n*We need tangible results.*"
+    }
+   ]
+  },
+  {
+   "id": "ev052",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**trivial**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**trivial, insignificante**\n\n*Don't worry about trivial details.*"
+    }
+   ]
+  },
+  {
+   "id": "ev053",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**viable**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**viável** (que funciona, que se sustenta)\n\n*Solar energy is a viable alternative.*"
+    }
+   ]
+  },
+  {
+   "id": "ev054",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**intricate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**intrincado, complexo, cheio de detalhes**\n\n*The watch has an intricate mechanism.*"
+    }
+   ]
+  },
+  {
+   "id": "ev055",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lucrative**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**lucrativo**\n\n*It's a lucrative business.*"
+    }
+   ]
+  },
+  {
+   "id": "ev056",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mundane**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**banal, rotineiro, comum**\n\n*He hates mundane tasks.*"
+    }
+   ]
+  },
+  {
+   "id": "ev057",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**redundant**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**redundante, desnecessário**; (BrE) **demitido por corte de vagas**\n\n*Hundreds of workers were made redundant.*"
+    }
+   ]
+  },
+  {
+   "id": "ev058",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ambivalent**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**dividido, com sentimentos contraditórios**\n\n*I'm ambivalent about moving abroad.*"
+    }
+   ]
+  },
+  {
+   "id": "ev059",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**complacent**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**acomodado, satisfeito demais** (a ponto de relaxar)\n\n*Don't get complacent after one victory.*"
+    }
+   ]
+  },
+  {
+   "id": "ev060",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**convoluted**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**complicado demais, confuso** (enrolado)\n\n*The plot was too convoluted.*"
+    }
+   ]
+  },
+  {
+   "id": "ev061",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**elusive**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**difícil de encontrar, alcançar ou entender**\n\n*Success remained elusive.*"
+    }
+   ]
+  },
+  {
+   "id": "ev062",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**impartial**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**imparcial**\n\n*A judge must be impartial.*"
+    }
+   ]
+  },
+  {
+   "id": "ev063",
+   "tags": [
+    "adjetivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**indispensable**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**indispensável**\n\n*Her help was indispensable.*"
+    }
+   ]
+  },
+  {
+   "id": "ev064",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mitigate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**atenuar, mitigar** (reduzir o impacto de algo ruim)\n\n*We must mitigate the risks.*"
+    }
+   ]
+  },
+  {
+   "id": "ev065",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**alleviate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**aliviar** (dor, sofrimento, problema)\n\n*This medicine will alleviate the pain.*"
+    }
+   ]
+  },
+  {
+   "id": "ev066",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**exacerbate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**agravar, piorar**\n\n*The drought exacerbated the crisis.*"
+    }
+   ]
+  },
+  {
+   "id": "ev067",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**scrutinize**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**examinar minuciosamente**\n\n*The auditors scrutinized every document.*"
+    }
+   ]
+  },
+  {
+   "id": "ev068",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**undermine**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**minar, enfraquecer** (aos poucos)\n\n*Constant criticism undermines confidence.*"
+    }
+   ]
+  },
+  {
+   "id": "ev069",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**bolster**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**reforçar, fortalecer**\n\n*The news bolstered investor confidence.*"
+    }
+   ]
+  },
+  {
+   "id": "ev070",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hinder**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**atrapalhar, dificultar**\n\n*Bad weather hindered the rescue.*"
+    }
+   ]
+  },
+  {
+   "id": "ev071",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**foster**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**promover, estimular, fomentar**\n\n*Schools should foster creativity.*"
+    }
+   ]
+  },
+  {
+   "id": "ev072",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**endorse**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**apoiar publicamente, endossar**\n\n*The celebrity endorsed the product.*"
+    }
+   ]
+  },
+  {
+   "id": "ev073",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**leverage**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**alavancar, aproveitar** (usar algo a seu favor)\n\n*We can leverage our experience.*"
+    }
+   ]
+  },
+  {
+   "id": "ev074",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**thrive**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**prosperar, desenvolver-se muito bem**\n\n*Plants thrive in this climate.*"
+    }
+   ]
+  },
+  {
+   "id": "ev075",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ponder**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ponderar, refletir**\n\n*She pondered the question for a while.*"
+    }
+   ]
+  },
+  {
+   "id": "ev076",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**deteriorate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**deteriorar, piorar**\n\n*His health deteriorated quickly.*"
+    }
+   ]
+  },
+  {
+   "id": "ev077",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**facilitate**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**facilitar**\n\n*Technology facilitates communication.*"
+    }
+   ]
+  },
+  {
+   "id": "ev078",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**perceive**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**perceber, notar; enxergar como**\n\n*He is perceived as a leader.*"
+    }
+   ]
+  },
+  {
+   "id": "ev079",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**cope with**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**lidar com** (algo difícil)\n\n*How do you cope with stress?*"
+    }
+   ]
+  },
+  {
+   "id": "ev080",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**acknowledge**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**reconhecer, admitir; confirmar recebimento**\n\n*She acknowledged her mistake.*"
+    }
+   ]
+  },
+  {
+   "id": "ev081",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**comply with**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**cumprir, obedecer** (regras, normas)\n\n*All companies must comply with the law.*"
+    }
+   ]
+  },
+  {
+   "id": "ev082",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**overcome**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**superar, vencer**\n\n*She overcame many obstacles.*"
+    }
+   ]
+  },
+  {
+   "id": "ev083",
+   "tags": [
+    "verbos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**enhance**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**melhorar, aprimorar, realçar**\n\n*The new design enhances usability.*"
+    }
+   ]
+  },
+  {
+   "id": "ev084",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**nuance**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**nuance, sutileza**\n\n*Translation requires attention to nuance.*"
+    }
+   ]
+  },
+  {
+   "id": "ev085",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**discrepancy**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**discrepância, diferença** (que não deveria existir)\n\n*There's a discrepancy in the numbers.*"
+    }
+   ]
+  },
+  {
+   "id": "ev086",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**scrutiny**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**escrutínio, exame minucioso**\n\n*The plan came under public scrutiny.*"
+    }
+   ]
+  },
+  {
+   "id": "ev087",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**serendipity**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**feliz acaso**, descoberta inesperada e boa\n\n*Meeting her was pure serendipity.*"
+    }
+   ]
+  },
+  {
+   "id": "ev088",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**drawback**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**desvantagem, inconveniente**\n\n*The main drawback is the cost.*"
+    }
+   ]
+  },
+  {
+   "id": "ev089",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**outcome**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**resultado, desfecho**\n\n*We're waiting for the outcome of the trial.*"
+    }
+   ]
+  },
+  {
+   "id": "ev090",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**insight**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**percepção, compreensão profunda; ideia reveladora**\n\n*The book offers great insight into human nature.*"
+    }
+   ]
+  },
+  {
+   "id": "ev091",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**breakthrough**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**avanço, descoberta importante**\n\n*Scientists made a breakthrough in cancer research.*"
+    }
+   ]
+  },
+  {
+   "id": "ev092",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hindsight**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**visão retrospectiva** (entender depois que aconteceu)\n\n*In hindsight, I should have accepted the offer.*"
+    }
+   ]
+  },
+  {
+   "id": "ev093",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**backlash**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**reação negativa forte, revolta**\n\n*The decision caused a public backlash.*"
+    }
+   ]
+  },
+  {
+   "id": "ev094",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**bottleneck**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**gargalo**\n\n*Approval is the bottleneck in the process.*"
+    }
+   ]
+  },
+  {
+   "id": "ev095",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**loophole**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**brecha** (na lei, num contrato)\n\n*They found a loophole in the tax law.*"
+    }
+   ]
+  },
+  {
+   "id": "ev096",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**trade-off**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**troca, compromisso** (ganhar algo perdendo outra coisa)\n\n*There's a trade-off between speed and quality.*"
+    }
+   ]
+  },
+  {
+   "id": "ev097",
+   "tags": [
+    "substantivos avançados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**milestone**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**marco** (etapa importante)\n\n*Reaching 1 million users was a milestone.*"
+    }
+   ]
+  },
+  {
+   "id": "ev098",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Escolha a palavra: The new policy will ___ (mitigate / exacerbate) the problem — it will make it worse."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**exacerbate** (agravar). *Mitigate* seria atenuar."
+    }
+   ]
+  },
+  {
+   "id": "ev099",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Escolha a palavra: In ___ (hindsight / insight), it was a bad idea."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**hindsight** — olhando para trás, depois do fato."
+    }
+   ]
+  },
+  {
+   "id": "ev100",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: She's very ___; she always tells you exactly what she thinks. (candid / complacent / elusive)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**candid** (franca, sincera)."
+    }
+   ]
+  },
+  {
+   "id": "ev101",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: The project isn't ___ — we don't have the money or the time. (feasible / ubiquitous / frugal)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**feasible** (viável)."
+    }
+   ]
+  },
+  {
+   "id": "ev102",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a diferença entre **sensible** e **sensitive**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**sensible** = sensato, prudente → a sensible choice.\n**sensitive** = sensível → sensitive skin; a sensitive topic."
+    }
+   ]
+  },
+  {
+   "id": "ev103",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: Every company must ___ the new data protection rules. (comply with / cope with / bolster)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**comply with** (cumprir)."
+    }
+   ]
+  }
+ ]
+}

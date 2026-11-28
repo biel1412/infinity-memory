@@ -27,6 +27,20 @@ O usuário apaga cards/baralhos pelo próprio app — o Claude não precisa apag
   (do básico ao avançado).
 - Para corrigir um card já enviado, crie outro com id novo (o antigo o usuário apaga).
 
+### Comandos de limpeza (`commands` no índice)
+
+Quando o usuário pedir explicitamente para apagar seções, use `commands` em `inbox/index.json`.
+Cada comando roda **uma única vez por aparelho** (o `id` fica registrado em meta `inboxCmds`) e
+**antes** dos pacotes:
+
+```json
+{ "commands": [ { "id": "limpeza-2026-11-28", "deleteSectionsExcept": ["Programação", "Inglês"] } ], "packs": [ … ] }
+```
+
+`deleteSectionsExcept` apaga as seções que não estão na lista, junto com os baralhos e cards delas.
+Inclua sempre as seções dos pacotes que estão sendo enviados. Nunca reutilize o `id` de um comando.
+Remova também do índice os pacotes dessas seções.
+
 ### `inbox/index.json`
 
 ```json

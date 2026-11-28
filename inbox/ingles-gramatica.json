@@ -1,0 +1,948 @@
+{
+ "id": "ingles-gramatica",
+ "version": 1,
+ "section": {
+  "name": "Inglês",
+  "emoji": "🇺🇸",
+  "color": 6
+ },
+ "deck": {
+  "name": "Gramática",
+  "emoji": "📘",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "eg001",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Simple Present**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Hábitos, rotinas, verdades gerais.\n• Afirmativa: I **work** · She **works** (3ª pessoa do singular ganha **-s/-es**)\n• Negativa: I **don't** work · She **doesn't** work\n• Pergunta: **Do** you work? · **Does** she work?\n⚠️ Com does/doesn't, o verbo volta à forma base: She doesn't **work** (não “works”)."
+    }
+   ]
+  },
+  {
+   "id": "eg002",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras do **-s** na 3ª pessoa (he/she/it)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Regra geral: +s → works, plays\n• Termina em **s, sh, ch, x, o**: +es → watches, fixes, goes, does\n• Consoante + **y**: troca por **-ies** → study → studies (mas vogal + y: plays)\n• **have** → **has**"
+    }
+   ]
+  },
+  {
+   "id": "eg003",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Present Continuous**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**am/is/are + verbo-ing**: ação **acontecendo agora**, situações temporárias e **planos futuros combinados**.\nI'm **studying** now. · She's **living** in London this year. · We're **meeting** at 8 tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "eg004",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **stative verbs**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Verbos de **estado** (não de ação) que normalmente **não** vão para o -ing: **know, like, love, hate, want, need, believe, understand, belong, seem, own**.\n❌ I'm knowing the answer. ✅ I **know** the answer.\n(Alguns mudam de sentido: I **think** so (opinião) × I'm **thinking** about it (processo); I **have** a car × I'm **having** lunch.)"
+    }
+   ]
+  },
+  {
+   "id": "eg005",
+   "tags": [
+    "presente",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) She ___ (go) to work by bus every day. (b) Look! It ___ (rain). (c) ___ he ___ (like) coffee?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **goes** (b) **'s raining** (c) **Does** he **like**"
+    }
+   ]
+  },
+  {
+   "id": "eg006",
+   "tags": [
+    "passado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Simple Past**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ação **concluída** num momento **definido** do passado.\n• Regulares: **+ed** → worked, played, studied, stopped\n• Irregulares: decorar → go/**went**, see/**saw**, buy/**bought**\n• Negativa e pergunta com **did** + forma base: I **didn't go** · **Did** you **see** it?"
+    }
+   ]
+  },
+  {
+   "id": "eg007",
+   "tags": [
+    "passado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Liste verbos irregulares essenciais (base · passado · particípio)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "be · was/were · been\nhave · had · had\ngo · went · gone\ndo · did · done\nmake · made · made\nsee · saw · seen\ntake · took · taken\nget · got · got/gotten\ngive · gave · given\nknow · knew · known\nthink · thought · thought\nbuy · bought · bought\nwrite · wrote · written\nbegin · began · begun"
+    }
+   ]
+  },
+  {
+   "id": "eg008",
+   "tags": [
+    "passado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Past Continuous**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**was/were + -ing**: ação **em andamento** num momento do passado; muitas vezes **interrompida** por outra no simple past.\nI **was cooking** when the phone **rang**.\nWhile she **was sleeping**, he **left**."
+    }
+   ]
+  },
+  {
+   "id": "eg009",
+   "tags": [
+    "passado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Used to**, **be used to** e **get used to**: qual a diferença?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **used to + verbo**: hábito do **passado** que não existe mais → I **used to smoke**. (eu fumava)\n• **be used to + -ing/substantivo**: **estar acostumado** → I'**m used to waking** up early.\n• **get used to + -ing**: **acostumar-se** (processo) → You'll **get used to living** here."
+    }
+   ]
+  },
+  {
+   "id": "eg010",
+   "tags": [
+    "passado",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) I ___ (not / see) him yesterday. (b) They ___ (watch) TV when I arrived. (c) When I was a kid, I ___ play soccer every day."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **didn't see** (b) **were watching** (c) **used to**"
+    }
+   ]
+  },
+  {
+   "id": "eg011",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Present Perfect**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**have/has + particípio**. Liga o passado ao presente:\n• **Experiências** sem tempo definido: I've **been** to Paris.\n• Ações que **começaram no passado e continuam**: I've **lived** here **for** 5 years.\n• Ações recentes com **resultado agora**: I've **lost** my keys.\n⚠️ Não se usa com tempo **definido** (yesterday, in 2020, last week)."
+    }
+   ]
+  },
+  {
+   "id": "eg012",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Present Perfect** × **Simple Past**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Simple past**: momento **definido** e terminado → I **saw** that movie **last week**.\n**Present perfect**: momento **indefinido** ou período **ainda aberto** → I'**ve seen** that movie (já vi). I've **drunk** 3 coffees **today**.\nPergunta com **When…?** → sempre simple past."
+    }
+   ]
+  },
+  {
+   "id": "eg013",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**For** × **since**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**for** + **período** de tempo: for **two hours**, for **ten years**\n**since** + **ponto de início**: since **2019**, since **Monday**, since **I was a child**"
+    }
+   ]
+  },
+  {
+   "id": "eg014",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde usar **already**, **yet**, **just** e **ever/never**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **already** (já): afirmativas → I've **already** eaten.\n• **yet**: negativas (ainda não) e perguntas (já?), no **final** → I haven't finished **yet**. Have you finished **yet**?\n• **just** (acabei de): I've **just** arrived.\n• **ever** (alguma vez) em perguntas; **never** (nunca): Have you **ever** been to Japan? I've **never** been."
+    }
+   ]
+  },
+  {
+   "id": "eg015",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Present Perfect Continuous**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**have/has been + -ing**: enfatiza a **duração** de uma ação que começou no passado e continua (ou acabou de parar, com efeitos visíveis).\nI've **been waiting** for an hour! · You're wet. Have you **been running**?"
+    }
+   ]
+  },
+  {
+   "id": "eg016",
+   "tags": [
+    "perfeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Past Perfect**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**had + particípio**: o **passado do passado** — ação anterior a outra ação passada.\nWhen I got to the station, the train **had** already **left**."
+    }
+   ]
+  },
+  {
+   "id": "eg017",
+   "tags": [
+    "perfeitos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) I ___ (live) here since 2018. (b) She ___ (visit) Rome in 2015. (c) ___ you ever ___ (try) sushi? (d) By the time we arrived, the movie ___ (start)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **have lived** (ou have been living) (b) **visited** (tempo definido) (c) **Have** … **tried** (d) **had started**"
+    }
+   ]
+  },
+  {
+   "id": "eg018",
+   "tags": [
+    "perfeitos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija: “I have seen him yesterday.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“I **saw** him yesterday.” — **yesterday** é tempo definido → simple past."
+    }
+   ]
+  },
+  {
+   "id": "eg019",
+   "tags": [
+    "futuro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Will** × **going to** × **present continuous** para o futuro."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **will**: decisões **na hora**, promessas, previsões por **opinião** → I'**ll** help you. I think it **will** rain.\n• **going to**: **planos já decididos** e previsões com **evidência** → I'**m going to** study medicine. Look at those clouds! It'**s going to** rain.\n• **present continuous**: compromissos **combinados** (com data/hora) → I'**m meeting** John at 6."
+    }
+   ]
+  },
+  {
+   "id": "eg020",
+   "tags": [
+    "futuro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam o **Future Continuous** e o **Future Perfect**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**will be + -ing**: ação **em andamento** num momento futuro → This time tomorrow I'**ll be flying** to NY.\n**will have + particípio**: ação **concluída antes** de um momento futuro → By 2030, I'**ll have finished** my degree."
+    }
+   ]
+  },
+  {
+   "id": "eg021",
+   "tags": [
+    "futuro",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Escolha will ou going to: (a) “The phone is ringing.” — “I ___ get it!” (b) We ___ travel to Chile in July; we bought the tickets."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **'ll** (decisão na hora)\n(b) **'re going to** (plano já decidido)"
+    }
+   ]
+  },
+  {
+   "id": "eg022",
+   "tags": [
+    "modais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que servem **can**, **could**, **may** e **might**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **can**: habilidade, permissão informal, possibilidade → I **can** swim.\n• **could**: habilidade no passado, pedido educado, possibilidade → **Could** you help me?\n• **may**: permissão formal, possibilidade → **May** I come in?\n• **might**: possibilidade **remota** → It **might** rain.\nModais não levam -s nem “to”: She **can** go (não “cans” nem “can to go”)."
+    }
+   ]
+  },
+  {
+   "id": "eg023",
+   "tags": [
+    "modais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Must**, **have to** e **should**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **must**: obrigação **interna**/forte ou dedução certa → I **must** study. He **must** be tired.\n• **have to**: obrigação **externa** (regras) → I **have to** wear a uniform.\n• **should / ought to**: **conselho** → You **should** see a doctor."
+    }
+   ]
+  },
+  {
+   "id": "eg024",
+   "tags": [
+    "modais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Mustn't** × **don't have to**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mustn't**: **proibição** → You **mustn't** smoke here. (não pode)\n**don't have to**: **ausência de obrigação** → You **don't have to** come. (não precisa)"
+    }
+   ]
+  },
+  {
+   "id": "eg025",
+   "tags": [
+    "modais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Modais no passado: **should have**, **must have**, **could have**, **can't have**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**modal + have + particípio**:\n• **should have** done: arrependimento/crítica (deveria ter feito)\n• **must have** done: dedução de que aconteceu (deve ter feito)\n• **can't have** done: dedução de que não aconteceu\n• **could/might have** done: possibilidade no passado\nYou **should have told** me! · She **must have forgotten**."
+    }
+   ]
+  },
+  {
+   "id": "eg026",
+   "tags": [
+    "modais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete com must, mustn't ou don't have to: (a) It's Sunday, you ___ wake up early. (b) You ___ touch that wire — it's dangerous. (c) The lights are off; they ___ be out."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **don't have to** (b) **mustn't** (c) **must** (dedução)"
+    }
+   ]
+  },
+  {
+   "id": "eg027",
+   "tags": [
+    "condicionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Zero** e **first conditional**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Zero**: verdades gerais → **If** + present, present\nIf you **heat** ice, it **melts**.\n**First**: situação **real/provável** no futuro → **If** + present, **will** + verbo\nIf it **rains**, I'**ll stay** home.\n⚠️ Nunca “will” depois do if: ❌ If it will rain…"
+    }
+   ]
+  },
+  {
+   "id": "eg028",
+   "tags": [
+    "condicionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Second conditional**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Situação **hipotética/irreal** no presente ou futuro → **If** + past, **would** + verbo\nIf I **had** money, I **would travel**.\nCom “to be”, o padrão formal é **were** para todas as pessoas: If I **were** you, I'd accept."
+    }
+   ]
+  },
+  {
+   "id": "eg029",
+   "tags": [
+    "condicionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Third conditional** e **mixed conditional**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Third**: passado **irreal** (arrependimentos) → **If** + past perfect, **would have** + particípio\nIf I **had studied**, I **would have passed**.\n**Mixed**: condição passada, resultado presente → If I **had taken** that job, I **would be** rich now."
+    }
+   ]
+  },
+  {
+   "id": "eg030",
+   "tags": [
+    "condicionais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) If I ___ (be) taller, I'd play basketball. (b) If she ___ (call), I'll tell her. (c) If we ___ (leave) earlier, we wouldn't have missed the flight."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **were** (b) **calls** (c) **had left**"
+    }
+   ]
+  },
+  {
+   "id": "eg031",
+   "tags": [
+    "condicionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **wish** e **if only**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Desejo sobre o **presente** → wish + **past**: I wish I **had** more time.\n• Arrependimento sobre o **passado** → wish + **past perfect**: I wish I **had studied** harder.\n• Irritação/desejo de mudança no comportamento de alguém → wish + **would**: I wish you **would** stop talking."
+    }
+   ]
+  },
+  {
+   "id": "eg032",
+   "tags": [
+    "condicionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Unless**, **as long as** e **provided that**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**unless** = if … not → I won't go **unless** you come. (a menos que)\n**as long as / provided (that)** = desde que → You can go **as long as** you're back by 10."
+    }
+   ]
+  },
+  {
+   "id": "eg033",
+   "tags": [
+    "voz passiva e discurso",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como montar a **voz passiva**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**be** (no tempo do verbo original) + **particípio** (+ **by** agente)\n• Present: English **is spoken** here.\n• Past: The bridge **was built** in 1900.\n• Present perfect: The tickets **have been sold**.\n• Modal: It **must be done** today.\n• Continuous: The house **is being painted**."
+    }
+   ]
+  },
+  {
+   "id": "eg034",
+   "tags": [
+    "voz passiva e discurso",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Passe para a passiva: (a) Someone stole my car. (b) They are building a new hospital. (c) They will announce the results tomorrow."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) My car **was stolen**.\n(b) A new hospital **is being built**.\n(c) The results **will be announced** tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "eg035",
+   "tags": [
+    "voz passiva e discurso",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **causativa** (have something done)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**have/get + objeto + particípio**: alguém faz o serviço **para** você.\nI **had my hair cut**. (cortei o cabelo — no cabeleireiro)\nShe's **getting her car fixed**."
+    }
+   ]
+  },
+  {
+   "id": "eg036",
+   "tags": [
+    "voz passiva e discurso",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **reported speech** (discurso indireto)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com verbo introdutor no passado (said, told), o tempo recua um passo (**backshift**):\n• present → past: “I **am** tired” → He said he **was** tired.\n• past / present perfect → past perfect: “I **saw** it” → She said she **had seen** it.\n• will → would · can → could\n• Pronomes e marcadores mudam: now → then; tomorrow → the next day; here → there."
+    }
+   ]
+  },
+  {
+   "id": "eg037",
+   "tags": [
+    "voz passiva e discurso",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Say** × **tell**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**tell** exige **pessoa** como objeto: She **told me** that… · Tell **him** the truth.\n**say** não leva pessoa direta (ou usa “to”): She **said** (to me) that…"
+    }
+   ]
+  },
+  {
+   "id": "eg038",
+   "tags": [
+    "voz passiva e discurso",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Passe para o discurso indireto: (a) “I will call you,” he said. (b) “Where do you live?” she asked me."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) He said (that) he **would call** me.\n(b) She asked me where **I lived**. (em perguntas indiretas a ordem volta a ser de afirmação, sem “do”)"
+    }
+   ]
+  },
+  {
+   "id": "eg039",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Pronomes relativos: **who, which, that, whose, where**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **who**: pessoas · **which**: coisas · **that**: pessoas ou coisas (só em orações **definidoras**)\n• **whose**: posse → The man **whose** car was stolen…\n• **where**: lugar · **when**: tempo\nEm orações **não definidoras** (entre vírgulas), **não** se usa “that”: My brother, **who** lives in Rio, is a doctor."
+    }
+   ]
+  },
+  {
+   "id": "eg040",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Artigos: **a/an**, **the** e **artigo zero**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **a/an**: algo **não específico**, mencionado pela 1ª vez; **an** antes de **som** de vogal → **an** hour, **a** university\n• **the**: algo **específico** ou único → **the** sun, **the** book I bought\n• **sem artigo**: generalizações com plural/incontáveis → **Dogs** are loyal. **Life** is short. Também antes de refeições, idiomas, a maioria dos países (mas **the** USA, **the** UK)."
+    }
+   ]
+  },
+  {
+   "id": "eg041",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Contáveis × incontáveis: **much/many**, **few/little**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **many / few / a few**: contáveis → many books, a few friends\n• **much / little / a little**: incontáveis → much water, a little time\n• **a few / a little** = alguns, um pouco (sentido positivo); **few / little** = poucos (sentido negativo)\n• Incontáveis comuns: **information, advice, news, furniture, money, homework, luggage** (sem plural!)"
+    }
+   ]
+  },
+  {
+   "id": "eg042",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comparativos e superlativos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• 1 sílaba: **-er / the -est** → tall, taller, the tallest\n• 2 sílabas terminadas em -y: **-ier / -iest** → happy, happier\n• 2+ sílabas: **more / the most** → more expensive, the most expensive\n• Irregulares: good → **better** → **the best**; bad → **worse** → **the worst**; far → **farther/further**\n• Igualdade: **as** tall **as**"
+    }
+   ]
+  },
+  {
+   "id": "eg043",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Gerúndio (-ing)** × **infinitivo (to)** depois de verbos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• + **-ing**: **enjoy, avoid, finish, mind, suggest, keep, consider, can't stand**, e depois de **preposições** → I'm interested **in learning**.\n• + **to**: **want, decide, hope, plan, agree, promise, refuse, need, would like** → I **decided to stay**.\n• Mudam de sentido: **stop to** smoke (parar para fumar) × **stop smoking** (parar de fumar); **remember to** lock (lembrar de trancar) × **remember locking** (lembrar que trancou)."
+    }
+   ]
+  },
+  {
+   "id": "eg044",
+   "tags": [
+    "estruturas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) I enjoy ___ (read). (b) She promised ___ (call). (c) Would you mind ___ (open) the window? (d) I look forward to ___ (hear) from you."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **reading** (b) **to call** (c) **opening** (d) **hearing** — em “look forward **to**”, o “to” é **preposição**, então vem -ing."
+    }
+   ]
+  },
+  {
+   "id": "eg045",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Preposições de tempo: **in, on, at**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **at**: horas e momentos → **at** 8 o'clock, **at** night, **at** the weekend (BrE)\n• **on**: dias e datas → **on** Monday, **on** May 5th, **on** my birthday\n• **in**: meses, anos, estações, períodos → **in** July, **in** 2026, **in** the morning\nMacete: do mais específico (at) ao mais amplo (in)."
+    }
+   ]
+  },
+  {
+   "id": "eg046",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **question tags**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Perguntinhas no fim da frase para confirmar: afirmativa → tag **negativa**; negativa → tag **positiva**, com o mesmo auxiliar.\nYou're tired, **aren't you**? · She doesn't smoke, **does she**? · They went home, **didn't they**?\nCasos especiais: I'm late, **aren't I**? · Let's go, **shall we**?"
+    }
+   ]
+  },
+  {
+   "id": "eg047",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**So** × **such**; **too** × **enough**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **so** + adjetivo/advérbio → It's **so** cold.\n• **such (a)** + (adjetivo) + substantivo → It's **such a** cold day.\n• **too** + adjetivo = excesso → It's **too** expensive.\n• adjetivo + **enough** = suficiente → He's old **enough** to drive. (enough vem **depois** do adjetivo e **antes** do substantivo: enough money)"
+    }
+   ]
+  },
+  {
+   "id": "eg048",
+   "tags": [
+    "estruturas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **inversão** (nível avançado)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Após expressões negativas/restritivas no início da frase, inverte-se auxiliar e sujeito (estilo formal/enfático):\n• **Never have I** seen such a mess.\n• **Hardly had** I arrived **when** it started raining.\n• **Not only did** he lie, **but** he also stole.\n• **Had I known**, I would have helped. (= If I had known)"
+    }
+   ]
+  },
+  {
+   "id": "eg049",
+   "tags": [
+    "estruturas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Reescreva com inversão: (a) I have never heard such nonsense. (b) If I had known, I would have come."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Never have I heard** such nonsense.\n(b) **Had I known**, I would have come."
+    }
+   ]
+  }
+ ]
+}

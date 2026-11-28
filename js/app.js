@@ -1110,6 +1110,27 @@
       const known = await DB.getMeta('inbox', {});           // packId -> { version, deckId }
       const seen = new Set(await DB.getMeta('inboxSeen', [])); // cards já recebidos
       const news = [];
+      // comandos de limpeza enviados pelo Claude (cada um roda uma única vez por aparelho)
+      const done = new Set(await DB.getMeta('inboxCmds', []));
+      let cleaned = 0;
+      for (const cmd of index.commands || []) {
+        if (!cmd.id || done.has(cmd.id)) continue;
+        if (Array.isArray(cmd.deleteSectionsExcept)) {
+          const keep = cmd.deleteSectionsExcept.map((n) => n.trim().toLowerCase());
+          const gone = state.sections.filter((x) => !keep.includes(x.name.trim().toLowerCase()));
+          for (const sec of gone) {
+            for (const d of state.decks.filter((y) => y.sectionId === sec.id)) {
+              const ids = state.cards.filter((c) => c.deckId === d.id).map((c) => c.id);
+              await DB.delMany('cards', ids); await DB.del('decks', d.id);
+              state.cards = state.cards.filter((c) => c.deckId !== d.id); state.decks = state.decks.filter((y) => y.id !== d.id);
+            }
+          }
+          if (gone.length) { state.sections = state.sections.filter((x) => !gone.includes(x)); await saveSections(); cleaned += gone.length; }
+        }
+        done.add(cmd.id);
+      }
+      await DB.setMeta('inboxCmds', [...done]);
+      if (cleaned) { cleanupMedia(); render(true); toast(plural(cleaned, 'seção removida', 'seções removidas')); }
       for (const entry of index.packs || []) {
         const k = known[entry.id];
         if (k && k.version >= entry.version && deckOf(k.deckId)) continue;

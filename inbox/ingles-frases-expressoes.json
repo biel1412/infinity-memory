@@ -1,0 +1,1575 @@
+{
+ "id": "ingles-frases-expressoes",
+ "version": 1,
+ "section": {
+  "name": "Inglês",
+  "emoji": "🇺🇸",
+  "color": 6
+ },
+ "deck": {
+  "name": "Frases e Expressões",
+  "emoji": "💬",
+  "color": 1,
+  "ttsLang": "en-US"
+ },
+ "cards": [
+  {
+   "id": "ef001",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**How's it going?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "E aí, tudo bem? (informal)\nResposta: Pretty good, thanks! / Not bad."
+    }
+   ]
+  },
+  {
+   "id": "ef002",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**What do you do?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**O que você faz (profissão)?** — não é “o que você está fazendo”.\n\n*— What do you do? — I'm an engineer.*"
+    }
+   ]
+  },
+  {
+   "id": "ef003",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Long time no see!**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quanto tempo! (encontrando alguém depois de muito tempo)"
+    }
+   ]
+  },
+  {
+   "id": "ef004",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'm on my way.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Estou a caminho."
+    }
+   ]
+  },
+  {
+   "id": "ef005",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Never mind.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Deixa pra lá / Esquece."
+    }
+   ]
+  },
+  {
+   "id": "ef006",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**No worries. / No problem.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sem problemas / Imagina. (resposta a agradecimento ou desculpa)"
+    }
+   ]
+  },
+  {
+   "id": "ef007",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**It's up to you.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você decide / Depende de você.\n\n*— Pizza or sushi? — It's up to you.*"
+    }
+   ]
+  },
+  {
+   "id": "ef008",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Sounds good!**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Parece bom! / Combinado!"
+    }
+   ]
+  },
+  {
+   "id": "ef009",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Fair enough.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Justo / Faz sentido. (aceitando o argumento de alguém)"
+    }
+   ]
+  },
+  {
+   "id": "ef010",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**How come?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como assim? / Por quê? (informal; a frase seguinte fica na ordem afirmativa)\n\n*How come you didn't call me?*"
+    }
+   ]
+  },
+  {
+   "id": "ef011",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Take your time.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sem pressa / Fique à vontade."
+    }
+   ]
+  },
+  {
+   "id": "ef012",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Help yourself.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sirva-se / Fique à vontade (para pegar algo)."
+    }
+   ]
+  },
+  {
+   "id": "ef013",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I can't help it.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não consigo evitar / É mais forte que eu.\n\n*I can't help laughing when I see him.*"
+    }
+   ]
+  },
+  {
+   "id": "ef014",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**It's not a big deal.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não é nada demais."
+    }
+   ]
+  },
+  {
+   "id": "ef015",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Let me know.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Me avisa / Me fala.\n\n*Let me know if you need anything.*"
+    }
+   ]
+  },
+  {
+   "id": "ef016",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'm afraid…**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Infelizmente… / Receio que… (forma educada de dar má notícia)\n\n*I'm afraid we're closed.*"
+    }
+   ]
+  },
+  {
+   "id": "ef017",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Could you give me a hand?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você pode me dar uma mão (me ajudar)?"
+    }
+   ]
+  },
+  {
+   "id": "ef018",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'll keep you posted.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Vou te mantendo informado."
+    }
+   ]
+  },
+  {
+   "id": "ef019",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Same here.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Eu também / Comigo é igual."
+    }
+   ]
+  },
+  {
+   "id": "ef020",
+   "tags": [
+    "dia a dia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Make yourself at home.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sinta-se em casa."
+    }
+   ]
+  },
+  {
+   "id": "ef021",
+   "tags": [
+    "pedidos educados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer **pedidos educados** em inglês, do mais direto ao mais formal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Can you…? → Could you…? → Would you…?\n• **Would you mind + -ing**? → Would you mind **closing** the door?\n• **I was wondering if** you could… (bem educado)\n• **Do you happen to know** where…? (perguntar sem pressionar)"
+    }
+   ]
+  },
+  {
+   "id": "ef022",
+   "tags": [
+    "pedidos educados",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Como responder “Would you mind opening the window?” aceitando o pedido?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“No, not at all.”** / **“Of course not.”** — a pergunta é literalmente “você se importaria?”, então “não” significa que você **aceita**."
+    }
+   ]
+  },
+  {
+   "id": "ef023",
+   "tags": [
+    "pedidos educados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'd rather…**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Eu prefiro… (would rather + verbo sem to)\n\n*I'd rather stay home tonight.*"
+    }
+   ]
+  },
+  {
+   "id": "ef024",
+   "tags": [
+    "pedidos educados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Would you like…?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você gostaria de…? (oferecer algo educadamente)\n\n*Would you like some coffee?*"
+    }
+   ]
+  },
+  {
+   "id": "ef025",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**give up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "desistir; largar (um hábito)\n\n*Don't give up! · He gave up smoking.*"
+    }
+   ]
+  },
+  {
+   "id": "ef026",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**look after**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "cuidar de\n\n*Can you look after my dog this weekend?*"
+    }
+   ]
+  },
+  {
+   "id": "ef027",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**look forward to**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "aguardar ansiosamente (seguido de **-ing**)\n\n*I look forward to meeting you.*"
+    }
+   ]
+  },
+  {
+   "id": "ef028",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**run out of**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "ficar sem (acabar o estoque)\n\n*We've run out of milk.*"
+    }
+   ]
+  },
+  {
+   "id": "ef029",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**put off**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "adiar\n\n*Stop putting off your homework.*"
+    }
+   ]
+  },
+  {
+   "id": "ef030",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**turn down**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "recusar (uma oferta); abaixar (volume)\n\n*She turned down the job offer.*"
+    }
+   ]
+  },
+  {
+   "id": "ef031",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**figure out**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "descobrir, entender, resolver\n\n*I can't figure out this problem.*"
+    }
+   ]
+  },
+  {
+   "id": "ef032",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**come up with**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "ter (uma ideia), bolar, propor\n\n*She came up with a great solution.*"
+    }
+   ]
+  },
+  {
+   "id": "ef033",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**find out**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "descobrir (uma informação)\n\n*I found out the truth yesterday.*"
+    }
+   ]
+  },
+  {
+   "id": "ef034",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**get along (with)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "dar-se bem (com alguém)\n\n*I get along well with my coworkers.*"
+    }
+   ]
+  },
+  {
+   "id": "ef035",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**break down**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "quebrar (máquina, carro); desabar emocionalmente\n\n*My car broke down on the highway.*"
+    }
+   ]
+  },
+  {
+   "id": "ef036",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**call off**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "cancelar\n\n*The game was called off because of the rain.*"
+    }
+   ]
+  },
+  {
+   "id": "ef037",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**carry on**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "continuar\n\n*Carry on, I'm listening.*"
+    }
+   ]
+  },
+  {
+   "id": "ef038",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**bring up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "mencionar (um assunto); criar (filhos)\n\n*Don't bring up politics at dinner. · She was brought up in Bahia.*"
+    }
+   ]
+  },
+  {
+   "id": "ef039",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**show up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "aparecer, comparecer\n\n*He didn't show up at the meeting.*"
+    }
+   ]
+  },
+  {
+   "id": "ef040",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**work out**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "malhar; dar certo; calcular\n\n*I work out three times a week. · Don't worry, it'll work out.*"
+    }
+   ]
+  },
+  {
+   "id": "ef041",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**take off**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "decolar; tirar (roupa); fazer sucesso\n\n*The plane took off on time. · Take off your shoes.*"
+    }
+   ]
+  },
+  {
+   "id": "ef042",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**make up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "inventar (história); fazer as pazes; compensar\n\n*He made up an excuse. · They argued but made up later.*"
+    }
+   ]
+  },
+  {
+   "id": "ef043",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**set up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "montar, configurar, organizar\n\n*I'll set up the meeting for Monday.*"
+    }
+   ]
+  },
+  {
+   "id": "ef044",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**catch up (with)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "alcançar; colocar a conversa em dia\n\n*Let's grab a coffee and catch up!*"
+    }
+   ]
+  },
+  {
+   "id": "ef045",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**get over**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "superar (doença, perda, decepção)\n\n*It took her months to get over the breakup.*"
+    }
+   ]
+  },
+  {
+   "id": "ef046",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**look up**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "procurar (num dicionário, na internet)\n\n*Look up the word in the dictionary.*"
+    }
+   ]
+  },
+  {
+   "id": "ef047",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**point out**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "apontar, destacar\n\n*She pointed out a mistake in the report.*"
+    }
+   ]
+  },
+  {
+   "id": "ef048",
+   "tags": [
+    "phrasal verbs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hang out**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "sair, passar tempo junto (informal)\n\n*We used to hang out at the mall.*"
+    }
+   ]
+  },
+  {
+   "id": "ef049",
+   "tags": [
+    "phrasal verbs",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete com o phrasal verb: (a) We ___ of gas in the middle of the road. (b) Can you ___ my cat while I travel? (c) They ___ the meeting; it won't happen."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **ran out** (b) **look after** (c) **called off**"
+    }
+   ]
+  },
+  {
+   "id": "ef050",
+   "tags": [
+    "collocations",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Make** × **do**: quais as collocations mais comuns?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**make** (criar, produzir): make **a mistake**, **a decision**, **a plan**, **money**, **a noise**, **friends**, **an effort**, **the bed**\n**do** (tarefas, atividades): do **homework**, **the dishes**, **a favor**, **business**, **exercise**, **your best**, **the laundry**"
+    }
+   ]
+  },
+  {
+   "id": "ef051",
+   "tags": [
+    "collocations",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete com make ou do: (a) ___ a mistake (b) ___ me a favor (c) ___ a decision (d) ___ the dishes (e) ___ money"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **make** (b) **do** (c) **make** (d) **do** (e) **make**"
+    }
+   ]
+  },
+  {
+   "id": "ef052",
+   "tags": [
+    "collocations",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Collocations com **take**, **have** e **pay**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **take**: take a **picture**, a **shower**, a **break**, **notes**, a **seat**, **care of**\n• **have**: have **breakfast**, a **good time**, a **look**, a **chat**\n• **pay**: pay **attention**, a **visit**, a **compliment**"
+    }
+   ]
+  },
+  {
+   "id": "ef053",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**It's a piece of cake.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É moleza / Muito fácil."
+    }
+   ]
+  },
+  {
+   "id": "ef054",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**break the ice**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "quebrar o gelo"
+    }
+   ]
+  },
+  {
+   "id": "ef055",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**under the weather**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "meio doente, indisposto\n\n*I'm feeling a bit under the weather today.*"
+    }
+   ]
+  },
+  {
+   "id": "ef056",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**cost an arm and a leg**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "custar os olhos da cara"
+    }
+   ]
+  },
+  {
+   "id": "ef057",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**once in a blue moon**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "muito raramente, uma vez na vida"
+    }
+   ]
+  },
+  {
+   "id": "ef058",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hit the nail on the head**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "acertar em cheio"
+    }
+   ]
+  },
+  {
+   "id": "ef059",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**The ball is in your court.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Agora é com você / A decisão é sua."
+    }
+   ]
+  },
+  {
+   "id": "ef060",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**let the cat out of the bag**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "deixar escapar um segredo"
+    }
+   ]
+  },
+  {
+   "id": "ef061",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**beat around the bush**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "fazer rodeios, enrolar\n\n*Stop beating around the bush and tell me!*"
+    }
+   ]
+  },
+  {
+   "id": "ef062",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**call it a day**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "encerrar o expediente / parar por hoje"
+    }
+   ]
+  },
+  {
+   "id": "ef063",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**get cold feet**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "amarelar, ficar com medo na última hora"
+    }
+   ]
+  },
+  {
+   "id": "ef064",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**on the fence**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "em cima do muro, indeciso"
+    }
+   ]
+  },
+  {
+   "id": "ef065",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hit the sack / hit the hay**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "ir dormir"
+    }
+   ]
+  },
+  {
+   "id": "ef066",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**spill the beans**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "contar o segredo, dar com a língua nos dentes"
+    }
+   ]
+  },
+  {
+   "id": "ef067",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**bite off more than you can chew**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "dar um passo maior que a perna"
+    }
+   ]
+  },
+  {
+   "id": "ef068",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**kill two birds with one stone**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "matar dois coelhos com uma cajadada só"
+    }
+   ]
+  },
+  {
+   "id": "ef069",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**the last straw**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "a gota d'água"
+    }
+   ]
+  },
+  {
+   "id": "ef070",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**better late than never**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "antes tarde do que nunca"
+    }
+   ]
+  },
+  {
+   "id": "ef071",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**in hot water**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "em apuros, numa enrascada"
+    }
+   ]
+  },
+  {
+   "id": "ef072",
+   "tags": [
+    "idioms",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**a blessing in disguise**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "há males que vêm para o bem (algo ruim que acaba sendo bom)"
+    }
+   ]
+  },
+  {
+   "id": "ef073",
+   "tags": [
+    "idioms",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual idiom se encaixa? “I was going to quit my job, but at the last minute I ___.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**got cold feet** (amarelei na última hora)."
+    }
+   ]
+  },
+  {
+   "id": "ef074",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Please find attached…**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Segue em anexo… (e-mail formal)\n\n*Please find attached the report.*"
+    }
+   ]
+  },
+  {
+   "id": "ef075",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I look forward to hearing from you.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Aguardo seu retorno. (fechamento formal de e-mail)"
+    }
+   ]
+  },
+  {
+   "id": "ef076",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'm following up on…**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Estou retomando o assunto de… / Dando seguimento a…"
+    }
+   ]
+  },
+  {
+   "id": "ef077",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Let's touch base next week.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Vamos nos falar / alinhar semana que vem."
+    }
+   ]
+  },
+  {
+   "id": "ef078",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Are we on the same page?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Estamos alinhados? / Estamos de acordo?"
+    }
+   ]
+  },
+  {
+   "id": "ef079",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Let's circle back to that.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Vamos voltar a esse ponto depois."
+    }
+   ]
+  },
+  {
+   "id": "ef080",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**FYI / ASAP / ETA / EOD**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "FYI = for your information (para sua informação)\nASAP = as soon as possible (o quanto antes)\nETA = estimated time of arrival (previsão de chegada/entrega)\nEOD = end of day (até o fim do dia)"
+    }
+   ]
+  },
+  {
+   "id": "ef081",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**I'll get back to you.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Te dou um retorno (depois)."
+    }
+   ]
+  },
+  {
+   "id": "ef082",
+   "tags": [
+    "trabalho",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Could you walk me through it?**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você pode me explicar passo a passo?"
+    }
+   ]
+  }
+ ]
+}
