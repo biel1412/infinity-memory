@@ -1,0 +1,1100 @@
+{
+ "id": "concurso-portugues",
+ "version": 1,
+ "section": {
+  "name": "Concurso",
+  "emoji": "🎯",
+  "color": 2
+ },
+ "deck": {
+  "name": "Português e Gramática",
+  "emoji": "📝",
+  "color": 2,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "pt001",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **oxítonas** são acentuadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As terminadas em **a(s), e(s), o(s), em, ens**.\nEx.: sofá, café, cipó, também, parabéns.\n(Monossílabos tônicos seguem a regra de a, e, o: pá, pé, pó.)"
+    }
+   ]
+  },
+  {
+   "id": "pt002",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **paroxítonas** são acentuadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As terminadas em **l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns** e em **ditongo** oral.\nEx.: fácil, hífen, caráter, tórax, bíceps, órfã, órgão, táxi, vírus, álbum, história.\nMacete: as que **não** terminam em a, e, o, em, ens."
+    }
+   ]
+  },
+  {
+   "id": "pt003",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **proparoxítonas** são acentuadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Todas**. Ex.: lâmpada, ônibus, médico, pássaro."
+    }
+   ]
+  },
+  {
+   "id": "pt004",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que o **Acordo Ortográfico** mudou na acentuação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Caiu o acento dos ditongos abertos **ei** e **oi** nas **paroxítonas**: ideia, assembleia, heroico, jiboia (mas: papéis, herói — oxítonas mantêm)\n• Caiu o acento de **ee** e **oo**: creem, leem, voo, enjoo\n• Caiu o **trema**: linguiça, frequente\n• Caiu o acento diferencial de **para** (verbo), **pelo**, **polo**"
+    }
+   ]
+  },
+  {
+   "id": "pt005",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **acentos diferenciais** continuam obrigatórios?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **pôr** (verbo) × por (preposição)\n• **pôde** (passado) × pode (presente)\n• **têm/vêm** (plural) × tem/vem (singular)\n• compostos de ter e vir: ele **detém**, eles **detêm**"
+    }
+   ]
+  },
+  {
+   "id": "pt006",
+   "tags": [
+    "acentuação",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quais palavras estão **corretamente** grafadas? ideia, heróico, vôo, papéis, pára (verbo), têm (plural)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ideia**, **papéis** e **têm**.\nCorreções: heroico, voo, para."
+    }
+   ]
+  },
+  {
+   "id": "pt007",
+   "tags": [
+    "acentuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando se acentua o **i** e o **u** tônicos de hiato?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando formam hiato com a vogal anterior e estão **sozinhos na sílaba** ou seguidos de **s**: sa-í-da, ba-ú, pa-ís, ju-í-zes.\nNão se acentuam se seguidos de **nh** (ra-i-nha) ou de outra consoante na sílaba (ju-iz, ra-iz)."
+    }
+   ]
+  },
+  {
+   "id": "pt008",
+   "tags": [
+    "ortografia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando usar **por que**, **por quê**, **porque** e **porquê**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **por que**: perguntas e quando equivale a “pelo qual” (Por que saiu? O motivo **por que** saiu…)\n• **por quê**: no **fim da frase** ou antes de pausa (Saiu por quê?)\n• **porque**: explicação/causa = “pois” (Saiu **porque** choveu.)\n• **porquê**: **substantivo**, com artigo (Não sei o **porquê** disso.)"
+    }
+   ]
+  },
+  {
+   "id": "pt009",
+   "tags": [
+    "ortografia",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) ___ você não veio? (b) Não veio ___ estava doente. (c) Ele faltou e não disse ___. (d) Quero entender o ___ da decisão."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Por que**\n(b) **porque**\n(c) **por quê**\n(d) **porquê**"
+    }
+   ]
+  },
+  {
+   "id": "pt010",
+   "tags": [
+    "ortografia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Mal** × **mau**; **onde** × **aonde**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mal** se opõe a **bem** (advérbio ou substantivo): passou mal.\n**Mau** se opõe a **bom** (adjetivo): mau humor.\n**Onde**: lugar em que se está (onde você mora?).\n**Aonde**: verbos de movimento com “a” (aonde você vai?)."
+    }
+   ]
+  },
+  {
+   "id": "pt011",
+   "tags": [
+    "ortografia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Há** × **a** para indicar tempo."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Há** (verbo haver) = tempo **passado** (= faz): Saiu **há** dez minutos.\n**A** (preposição) = tempo **futuro** ou distância: Volto daqui **a** dez minutos; fica **a** 2 km."
+    }
+   ]
+  },
+  {
+   "id": "pt012",
+   "tags": [
+    "ortografia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Acerca de**, **a cerca de** e **há cerca de**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Acerca de** = sobre, a respeito de.\n**A cerca de** = a uma distância/tempo aproximado (fica a cerca de 5 km).\n**Há cerca de** = faz aproximadamente; ou existem aproximadamente."
+    }
+   ]
+  },
+  {
+   "id": "pt013",
+   "tags": [
+    "ortografia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Senão** × **se não**; **a fim de** × **afim**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Senão** = caso contrário, exceto (Corra, senão perde o ônibus).\n**Se não** = se + não (Se não chover, vamos).\n**A fim de** = finalidade (estudou **a fim de** passar).\n**Afim** = afinidade, semelhante (áreas afins)."
+    }
+   ]
+  },
+  {
+   "id": "pt014",
+   "tags": [
+    "crase",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **crase**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A fusão da **preposição a** com o **artigo feminino a(s)** ou com o “a” inicial de **aquele(s), aquela(s), aquilo**. Marca-se com o acento grave (**à**).\nTruque: troque a palavra feminina por uma masculina; se aparecer **ao**, há crase.\nVou **à** escola → Vou **ao** colégio."
+    }
+   ]
+  },
+  {
+   "id": "pt015",
+   "tags": [
+    "crase",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a crase é **proibida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Antes de palavra **masculina** (andar a cavalo)\n• Antes de **verbo** (começou a chover)\n• Antes de **pronomes pessoais** e da maioria dos de tratamento (dirigiu-se a ela, a Vossa Excelência)\n• Entre **palavras repetidas** (cara a cara, gota a gota)\n• Antes de **uma** (artigo indefinido) e de **esta/essa** (fui a uma festa)\n• Com “a” no singular antes de palavra no plural (refiro-me a pessoas)"
+    }
+   ]
+  },
+  {
+   "id": "pt016",
+   "tags": [
+    "crase",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a crase é **obrigatória** sem uma palavra feminina explícita?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Horas** determinadas: **às** 10h, **à** meia-noite\n• **Locuções** adverbiais, prepositivas e conjuntivas femininas: às vezes, à noite, à medida que, à custa de\n• **à moda de / à maneira de** (mesmo oculta): bife **à** milanesa, gol **à** Pelé"
+    }
+   ]
+  },
+  {
+   "id": "pt017",
+   "tags": [
+    "crase",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a crase é **facultativa**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Antes de **pronome possessivo** feminino no singular: Refiro-me a/à sua proposta\n• Antes de **nome próprio feminino** de pessoa: Entreguei a/à Maria\n• Depois de **até**: Foi até a/à praia"
+    }
+   ]
+  },
+  {
+   "id": "pt018",
+   "tags": [
+    "crase",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Há crase? (a) Fui __ Bahia. (b) Fui __ Roma. (c) Fui __ Roma dos Césares. (d) Volto __ casa cedo."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **à** Bahia — “volto **da** Bahia”\n(b) **a** Roma — “volto **de** Roma” (sem artigo)\n(c) **à** Roma dos Césares — especificada, aceita artigo\n(d) **a** casa — “casa” no sentido de lar, sem especificação, não tem artigo (mas: voltei **à** casa dos meus pais)\nTruque: “Se vou **a** e volto **da**, crase **há**; se vou **a** e volto **de**, crase para quê?”"
+    }
+   ]
+  },
+  {
+   "id": "pt019",
+   "tags": [
+    "crase",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija se necessário: “O documento foi entregue à ele às pressas, à partir de hoje.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“O documento foi entregue **a ele** às pressas, **a partir** de hoje.”\n• Antes de pronome pessoal (ele) não há crase\n• **a partir** — “partir” é verbo\n• **às pressas** — locução adverbial feminina: correta"
+    }
+   ]
+  },
+  {
+   "id": "pt020",
+   "tags": [
+    "pontuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde **nunca** se usa vírgula na ordem direta?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Entre **sujeito e verbo**, entre **verbo e complementos** (objetos) e entre nome e complemento nominal.\n❌ Os alunos da turma, fizeram a prova.\n✅ Os alunos da turma fizeram a prova."
+    }
+   ]
+  },
+  {
+   "id": "pt021",
+   "tags": [
+    "pontuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite os principais **usos obrigatórios da vírgula**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Isolar **vocativo** (Maria, venha cá)\n• Isolar **aposto explicativo** (Brasília, capital do país, …)\n• Separar **adjunto adverbial deslocado** longo (No fim do ano passado, viajamos)\n• Separar **itens** de uma enumeração\n• Isolar **expressões explicativas** (isto é, ou seja, por exemplo)\n• Separar **orações coordenadas** assindéticas e as adversativas (mas, porém)\n• Isolar **orações adjetivas explicativas**\n• Indicar **elipse** do verbo (Eu prefiro café; ela, chá)"
+    }
+   ]
+  },
+  {
+   "id": "pt022",
+   "tags": [
+    "pontuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **oração adjetiva restritiva** e **explicativa**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Restritiva** (sem vírgula): limita o termo, só uma parte dele.\nOs alunos **que estudaram** passaram. → só alguns alunos.\n**Explicativa** (com vírgulas): informa algo sobre todo o termo.\nOs alunos, **que estudaram**, passaram. → todos estudaram e passaram."
+    }
+   ]
+  },
+  {
+   "id": "pt023",
+   "tags": [
+    "pontuação",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Pontue: “Pedro meu irmão disse que amanhã no entanto não poderá vir.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“Pedro, meu irmão, disse que amanhã, no entanto, não poderá vir.”\n• **meu irmão**: aposto explicativo\n• **no entanto**: conjunção deslocada, entre vírgulas"
+    }
+   ]
+  },
+  {
+   "id": "pt024",
+   "tags": [
+    "pontuação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **ponto e vírgula**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Separar orações coordenadas longas ou que já têm vírgulas, separar itens de enumerações (como incisos de lei) e separar orações adversativas/conclusivas com a conjunção deslocada (Estudou muito; não passou, porém.)."
+    }
+   ]
+  },
+  {
+   "id": "pt025",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o verbo concorda com **sujeito composto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Antes do verbo**: plural (O pai e o filho **saíram**).\n**Depois do verbo**: plural **ou** concordância com o núcleo mais próximo (**Saiu/Saíram** o pai e o filho)."
+    }
+   ]
+  },
+  {
+   "id": "pt026",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se conjuga o verbo **haver** no sentido de **existir** ou **tempo decorrido**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **impessoal**: fica na **3ª pessoa do singular**.\n✅ **Havia** muitas pessoas. ✅ **Houve** problemas. ✅ **Há** anos não o vejo.\n⚠️ A impessoalidade passa ao auxiliar: **Deve haver** soluções (e não “devem haver”).\nObs.: **existir** é pessoal → **Existiam** muitas pessoas."
+    }
+   ]
+  },
+  {
+   "id": "pt027",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E o verbo **fazer** indicando tempo ou fenômeno?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Também é **impessoal**: **Faz** dois anos que saí. **Fazia** dias frios. **Vai fazer** cinco meses."
+    }
+   ]
+  },
+  {
+   "id": "pt028",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Vendem-se casas** × **Precisa-se de funcionários**: por que um vai ao plural e o outro não?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vendem-se casas**: “se” é **partícula apassivadora** (verbo transitivo direto); “casas” é o **sujeito** → verbo concorda (casas são vendidas).\n**Precisa-se de funcionários**: “se” é **índice de indeterminação do sujeito** (verbo com preposição, transitivo indireto); verbo fica no **singular**."
+    }
+   ]
+  },
+  {
+   "id": "pt029",
+   "tags": [
+    "concordância",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija: (a) Aluga-se apartamentos. (b) Haviam vários candidatos. (c) Fazem três meses. (d) Trata-se de questões difíceis."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Alugam-se** apartamentos\n(b) **Havia** vários candidatos\n(c) **Faz** três meses\n(d) **Correta** — “tratar de” tem preposição: índice de indeterminação, verbo no singular"
+    }
+   ]
+  },
+  {
+   "id": "pt030",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como concordar com expressões partitivas (**a maioria de**, **grande parte de**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Verbo no **singular** (com o núcleo) ou no **plural** (com o especificador): A maioria dos alunos **saiu/saíram**. Ambas corretas."
+    }
+   ]
+  },
+  {
+   "id": "pt031",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Concordância de **meio**, **bastante**, **anexo**, **mesmo** e **obrigado**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **meio**: advérbio (= um pouco) é **invariável** (ela está **meio** cansada); numeral varia (**meia** hora)\n• **bastante**: adjetivo varia (provas **bastantes**); advérbio não (estudaram **bastante**)\n• **anexo**, **mesmo**, **obrigado**, **quite**: **variam** (as fotos **anexas**; ela **mesma**; “**obrigada**”, disse ela)\n• **menos** e **alerta**: invariáveis"
+    }
+   ]
+  },
+  {
+   "id": "pt032",
+   "tags": [
+    "concordância",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "“É proibido entrada” ou “é proibida entrada”?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**É proibido entrada** (sem artigo: expressão invariável).\n**É proibida a entrada** (com artigo: concorda).\nO mesmo vale para **é necessário**, **é bom**: Água **é bom**; A água **é boa**."
+    }
+   ]
+  },
+  {
+   "id": "pt033",
+   "tags": [
+    "regência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regência do verbo **assistir**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Ver, presenciar**: transitivo **indireto** (exige “a”) → Assisti **ao** filme. Assisti **a** ele (não “assisti-lhe”).\n• **Ajudar, dar assistência**: transitivo **direto** → O médico assistiu **o** paciente.\n• **Caber, pertencer**: TI → Esse direito assiste **ao** réu."
+    }
+   ]
+  },
+  {
+   "id": "pt034",
+   "tags": [
+    "regência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regência de **aspirar** e **visar**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Aspirar** = desejar: TI (aspirar **ao** cargo); = sorver: TD (aspirar **o** ar).\n**Visar** = ter como objetivo: TI (visar **ao** lucro — embora o uso direto seja aceito por muitas bancas); = mirar ou dar visto: TD (visar **o** alvo, visar **o** cheque)."
+    }
+   ]
+  },
+  {
+   "id": "pt035",
+   "tags": [
+    "regência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regência de **preferir**, **obedecer**, **chegar** e **implicar**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Preferir** algo **a** outra coisa (não “mais do que”): Prefiro café **a** chá\n• **Obedecer** / **desobedecer** **a**: obedecer **às** regras\n• **Chegar**, **ir** **a** algum lugar (não “em”): chegou **ao** trabalho\n• **Implicar** (= acarretar): **direto** → A decisão **implica** mudanças (não “implica em”)"
+    }
+   ]
+  },
+  {
+   "id": "pt036",
+   "tags": [
+    "regência",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija: (a) Prefiro mais estudar do que trabalhar. (b) Assisti o jogo ontem. (c) Cheguei em casa tarde. (d) Isso implica em multa."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) Prefiro estudar **a** trabalhar.\n(b) Assisti **ao** jogo ontem.\n(c) Cheguei **a** casa tarde (forma da norma culta).\n(d) Isso **implica** multa."
+    }
+   ]
+  },
+  {
+   "id": "pt037",
+   "tags": [
+    "regência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Esquecer** e **lembrar**: como usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sem pronome → transitivo **direto**: Esqueci **o** livro. Lembrei **o** nome.\nCom pronome → transitivo **indireto** com “de”: **Esqueci-me do** livro. **Lembrei-me do** nome.\n❌ “Esqueci do livro” (sem pronome e com “de”) não segue a norma culta."
+    }
+   ]
+  },
+  {
+   "id": "pt038",
+   "tags": [
+    "colocação pronominal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando é obrigatória a **próclise** (pronome antes do verbo)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando há **palavra atrativa** antes do verbo:\n• **Negação**: não, nunca, jamais (Não **me** diga)\n• **Pronomes relativos e indefinidos**: que, quem, alguém, tudo (O livro que **me** deu)\n• **Advérbios** sem vírgula (Aqui **se** trabalha)\n• **Conjunções subordinativas** (Quando **me** viu…)\n• Frases **exclamativas, interrogativas e optativas** (Deus **te** abençoe!)"
+    }
+   ]
+  },
+  {
+   "id": "pt039",
+   "tags": [
+    "colocação pronominal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando se usa **ênclise** e **mesóclise**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ênclise** (depois): verbo no **início da frase**, **imperativo afirmativo**, **gerúndio** e **infinitivo** sem atrativo (Diga-**me**; Saiu, deixando-**nos**).\n**Mesóclise** (no meio): **futuro do presente** ou **do pretérito** sem palavra atrativa (Dir-**te**-ei; Far-**se**-ia).\n⚠️ Na norma culta, **não se inicia frase com pronome oblíquo átono**."
+    }
+   ]
+  },
+  {
+   "id": "pt040",
+   "tags": [
+    "colocação pronominal",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija: (a) Me empresta o livro. (b) Não diga-me isso. (c) Entregarei-lhe amanhã."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Empresta-me** o livro.\n(b) Não **me diga** isso. (negação atrai)\n(c) **Entregar-lhe-ei** amanhã. (futuro sem atrativo → mesóclise)"
+    }
+   ]
+  },
+  {
+   "id": "pt041",
+   "tags": [
+    "morfologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **10 classes de palavras**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Variáveis**: substantivo, adjetivo, artigo, numeral, pronome, verbo.\n**Invariáveis**: advérbio, preposição, conjunção, interjeição."
+    }
+   ]
+  },
+  {
+   "id": "pt042",
+   "tags": [
+    "morfologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **conjunções coordenativas** e seus sentidos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Aditivas**: e, nem, não só… mas também\n• **Adversativas** (oposição): **mas, porém, contudo, todavia, entretanto, no entanto**\n• **Alternativas**: ou… ou, ora… ora\n• **Conclusivas**: **logo, portanto, por isso, assim**, pois (**depois** do verbo)\n• **Explicativas**: porque, que, pois (**antes** do verbo)"
+    }
+   ]
+  },
+  {
+   "id": "pt043",
+   "tags": [
+    "morfologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as principais **conjunções subordinativas adverbiais**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Causais**: porque, já que, visto que, como (no início)\n• **Concessivas**: **embora**, ainda que, mesmo que, conquanto\n• **Condicionais**: se, caso, desde que\n• **Conformativas**: conforme, segundo, como\n• **Consecutivas**: (tão/tanto)… que, de modo que\n• **Comparativas**: como, (mais)… que\n• **Finais**: para que, a fim de que\n• **Temporais**: quando, enquanto, assim que\n• **Proporcionais**: à medida que, à proporção que"
+    }
+   ]
+  },
+  {
+   "id": "pt044",
+   "tags": [
+    "morfologia",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Substitua sem mudar o sentido: “**Embora** estivesse cansado, terminou o relatório.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Concessiva → **Ainda que / Mesmo que / Conquanto** estivesse cansado…\nOu reescrevendo com adversativa: “Estava cansado, **mas** terminou o relatório.”"
+    }
+   ]
+  },
+  {
+   "id": "pt045",
+   "tags": [
+    "morfologia",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o sentido de “**pois**” em: (a) Estude, **pois** a prova é amanhã. (b) A prova é amanhã; estude, **pois**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Explicativo** (pois antes do verbo = porque)\n(b) **Conclusivo** (pois depois do verbo, entre vírgulas = portanto)"
+    }
+   ]
+  },
+  {
+   "id": "pt046",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os tipos de **sujeito**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Simples**: um núcleo\n• **Composto**: dois ou mais núcleos\n• **Oculto/desinencial**: identificado pela terminação do verbo (Estudamos muito)\n• **Indeterminado**: verbo na 3ª do plural sem referente (Roubaram minha bolsa) ou com **se** + verbo não transitivo direto (Precisa-se de ajuda)\n• **Oração sem sujeito**: verbos impessoais (Choveu; Há alunos; Faz frio)"
+    }
+   ]
+  },
+  {
+   "id": "pt047",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **objeto direto** e **objeto indireto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Objeto direto**: completa verbo transitivo **direto**, **sem preposição** obrigatória (Comprei **o livro**).\n**Objeto indireto**: completa verbo transitivo **indireto**, **com preposição** (Gosto **de música**)."
+    }
+   ]
+  },
+  {
+   "id": "pt048",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **complemento nominal** e **adjunto adnominal** com preposição?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Complemento nominal**: completa nome de sentido **passivo** ou ligado a adjetivo/advérbio (A **invenção do rádio** — o rádio foi inventado; útil **à sociedade**).\n**Adjunto adnominal**: indica posse ou agente (A **invenção de Marconi** — Marconi inventou; o carro **do pai**)."
+    }
+   ]
+  },
+  {
+   "id": "pt049",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os tipos de **predicado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Verbal**: núcleo é um verbo de ação (O aluno **estudou**)\n• **Nominal**: verbo de ligação + **predicativo do sujeito** (O aluno **está cansado**)\n• **Verbo-nominal**: verbo de ação + predicativo (O aluno **saiu cansado**)\nVerbos de ligação: ser, estar, permanecer, ficar, parecer, continuar, andar (= estar)."
+    }
+   ]
+  },
+  {
+   "id": "pt050",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **aposto** e **vocativo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Aposto**: explica ou especifica um termo (Paulo, **meu vizinho**, chegou).\n**Vocativo**: chama ou interpela alguém, não faz parte da estrutura da oração (**Senhores**, sentem-se)."
+    }
+   ]
+  },
+  {
+   "id": "pt051",
+   "tags": [
+    "sintaxe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como passar uma frase da **voz ativa** para a **passiva analítica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O objeto direto vira **sujeito**, o verbo vai para **ser + particípio** (no mesmo tempo) e o sujeito vira **agente da passiva** (com “por”).\nAtiva: **A banca corrigiu as provas.**\nPassiva: **As provas foram corrigidas pela banca.**\nPassiva sintética: **Corrigiram-se as provas.**"
+    }
+   ]
+  },
+  {
+   "id": "pt052",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **denotação** e **conotação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Denotação**: sentido **literal**, de dicionário (O gelo está **frio**).\n**Conotação**: sentido **figurado** (Ele tem um coração **frio**)."
+    }
+   ]
+  },
+  {
+   "id": "pt053",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **coesão** e **coerência**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Coesão**: ligação **gramatical** entre as partes do texto (conectivos, pronomes, sinônimos que retomam termos).\n**Coerência**: ligação **lógica** de sentido; o texto não se contradiz e faz sentido no contexto."
+    }
+   ]
+  },
+  {
+   "id": "pt054",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite as principais **figuras de linguagem**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Metáfora**: comparação implícita (Ela é uma flor)\n• **Comparação/símile**: com conectivo (forte **como** um touro)\n• **Metonímia**: troca por relação de proximidade (Li **Machado**; bebi **um copo**)\n• **Hipérbole**: exagero · **Eufemismo**: suavização (ele **partiu**)\n• **Ironia**: dizer o contrário · **Antítese**: ideias opostas (amor e ódio)\n• **Paradoxo**: ideias opostas no mesmo ser (dor que desatina sem doer)\n• **Prosopopeia**: dar características humanas a seres (o vento **sussurrava**)"
+    }
+   ]
+  },
+  {
+   "id": "pt055",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **inferência** na interpretação de texto?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma conclusão que **não está escrita**, mas pode ser **deduzida** com segurança a partir do texto. Em provas, cuidado com alternativas que **extrapolam** (dizem mais do que o texto permite) ou **reduzem** o sentido."
+    }
+   ]
+  },
+  {
+   "id": "pt056",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as funções principais do **“que”**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Pronome relativo** (= o qual): O livro **que** li… \n• **Conjunção integrante** (inicia oração substantiva): Disse **que** viria.\n• **Conjunção** explicativa, consecutiva, comparativa: Saia, **que** vai chover; tão alto **que**…\n• **Pronome interrogativo**: **Que** houve?\n• **Advérbio de intensidade**: **Que** lindo!\n• **Partícula expletiva** (pode ser retirada): Quase **que** caí."
+    }
+   ]
+  },
+  {
+   "id": "pt057",
+   "tags": [
+    "semântica e texto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as funções principais do **“se”**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Partícula apassivadora**: Vendem-**se** casas\n• **Índice de indeterminação do sujeito**: Precisa-**se** de ajuda\n• **Pronome reflexivo**: Ele **se** feriu\n• **Conjunção condicional**: **Se** chover, fico\n• **Conjunção integrante**: Não sei **se** vou\n• **Parte integrante do verbo** (pronominal): Ele **se** arrependeu"
+    }
+   ]
+  }
+ ]
+}

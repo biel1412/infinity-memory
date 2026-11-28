@@ -35,6 +35,60 @@
       "section": "Conhecimentos gerais",
       "cards": 140,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-portugues",
+      "version": 1,
+      "file": "inbox/concurso-portugues.json",
+      "title": "Português e Gramática",
+      "section": "Concurso",
+      "cards": 57,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-raciocinio-logico",
+      "version": 1,
+      "file": "inbox/concurso-raciocinio-logico.json",
+      "title": "Raciocínio Lógico",
+      "section": "Concurso",
+      "cards": 57,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-informatica",
+      "version": 1,
+      "file": "inbox/concurso-informatica.json",
+      "title": "Informática Básica",
+      "section": "Concurso",
+      "cards": 52,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-matematica-financeira",
+      "version": 1,
+      "file": "inbox/concurso-matematica-financeira.json",
+      "title": "Matemática Financeira",
+      "section": "Concurso",
+      "cards": 38,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-direito-administrativo",
+      "version": 1,
+      "file": "inbox/concurso-direito-administrativo.json",
+      "title": "Direito Administrativo",
+      "section": "Concurso",
+      "cards": 57,
+      "updated": "2026-11-28"
+    },
+    {
+      "id": "concurso-direito-constitucional",
+      "version": 1,
+      "file": "inbox/concurso-direito-constitucional.json",
+      "title": "Direito Constitucional",
+      "section": "Concurso",
+      "cards": 52,
+      "updated": "2026-11-28"
     }
   ]
 }

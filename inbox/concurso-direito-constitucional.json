@@ -1,0 +1,1005 @@
+{
+ "id": "concurso-direito-constitucional",
+ "version": 1,
+ "section": {
+  "name": "Concurso",
+  "emoji": "🎯",
+  "color": 2
+ },
+ "deck": {
+  "name": "Direito Constitucional",
+  "emoji": "📜",
+  "color": 7,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "dc001",
+   "tags": [
+    "teoria da constituição",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Características do **poder constituinte originário** e do **derivado**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Originário**: cria a Constituição; é **inicial, ilimitado** (juridicamente) e **incondicionado**.\n**Derivado reformador**: altera a Constituição por **emendas**; é **limitado** e **condicionado** às regras do art. 60.\n**Derivado decorrente**: dos **estados**, para elaborar suas constituições."
+    }
+   ]
+  },
+  {
+   "id": "dc002",
+   "tags": [
+    "teoria da constituição",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Classificação das normas quanto à **eficácia** (José Afonso da Silva)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Plena**: aplicação **imediata** e integral; a lei não pode restringir\n• **Contida (restringível)**: aplicação imediata, mas a **lei pode restringir** (ex.: art. 5º, XIII — liberdade de profissão, “atendidas as qualificações que a lei estabelecer”)\n• **Limitada**: depende de **lei** para produzir todos os efeitos (ex.: direito de greve do servidor)"
+    }
+   ]
+  },
+  {
+   "id": "dc003",
+   "tags": [
+    "teoria da constituição",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a CF/88 se classifica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Escrita**, **promulgada** (democrática), **rígida** (processo de alteração mais difícil), **formal**, **analítica** (extensa) e **dogmática**."
+    }
+   ]
+  },
+  {
+   "id": "dc004",
+   "tags": [
+    "princípios fundamentais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **fundamentos** da República (art. 1º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**SO-CI-DI-VA-PLU**:\n• **So**berania\n• **Ci**dadania\n• **Di**gnidade da pessoa humana\n• **Va**lores sociais do trabalho e da livre iniciativa\n• **Plu**ralismo político"
+    }
+   ]
+  },
+  {
+   "id": "dc005",
+   "tags": [
+    "princípios fundamentais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **objetivos fundamentais** da República (art. 3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Começam com **verbos** (macete **CON-GA-ERRA-PRO**):\n• **Con**struir uma sociedade livre, justa e solidária\n• **Ga**rantir o desenvolvimento nacional\n• **Erra**dicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais\n• **Pro**mover o bem de todos, sem preconceitos"
+    }
+   ]
+  },
+  {
+   "id": "dc006",
+   "tags": [
+    "princípios fundamentais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Dignidade da pessoa humana” e “erradicar a pobreza” são, respectivamente, fundamento ou objetivo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dignidade da pessoa humana: **fundamento** (art. 1º).\nErradicar a pobreza: **objetivo** (art. 3º — começa com verbo)."
+    }
+   ]
+  },
+  {
+   "id": "dc007",
+   "tags": [
+    "princípios fundamentais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite princípios das **relações internacionais** (art. 4º)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Independência nacional, **prevalência dos direitos humanos**, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos, **concessão de asilo político**.\nParágrafo único: integração da **América Latina**."
+    }
+   ]
+  },
+  {
+   "id": "dc008",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando se pode **entrar numa casa** sem consentimento do morador (art. 5º, XI)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Flagrante delito**, **desastre** ou para **prestar socorro**: a **qualquer hora**\n• **Determinação judicial**: só **durante o dia**"
+    }
+   ]
+  },
+  {
+   "id": "dc009",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando pode haver quebra do **sigilo das comunicações telefônicas** (art. 5º, XII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **ordem judicial**, nas hipóteses e na forma da lei, **para investigação criminal ou instrução processual penal**."
+    }
+   ]
+  },
+  {
+   "id": "dc010",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras da **liberdade de reunião** e de **associação**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Reunião**: pacífica, **sem armas**, em locais abertos, **independe de autorização** — só exige **aviso prévio** à autoridade.\n**Associação**: plena para fins lícitos, **vedada a de caráter paramilitar**; criação independe de autorização; só pode ser **dissolvida** por decisão judicial **transitada em julgado** (suspensa por decisão judicial)."
+    }
+   ]
+  },
+  {
+   "id": "dc011",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais crimes são **inafiançáveis e imprescritíveis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Racismo** (sujeito a **reclusão**)\n• **Ação de grupos armados**, civis ou militares, contra a ordem constitucional e o Estado Democrático"
+    }
+   ]
+  },
+  {
+   "id": "dc012",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais crimes são **inafiançáveis e insuscetíveis de graça ou anistia**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**3TH**: **T**ortura, **T**ráfico de drogas, **T**errorismo e crimes **H**ediondos.\n(⚠️ **Não** são imprescritíveis.)"
+    }
+   ]
+  },
+  {
+   "id": "dc013",
+   "tags": [
+    "direitos individuais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O crime de tortura é imprescritível? E o racismo admite fiança?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tortura: **não** é imprescritível (é inafiançável e insuscetível de graça/anistia).\nRacismo: **não** admite fiança (é inafiançável e imprescritível)."
+    }
+   ]
+  },
+  {
+   "id": "dc014",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando cabe **prisão civil por dívida** no Brasil?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Só** a do **devedor de alimentos** (voluntário e inescusável).\nO texto da CF ainda cita o **depositário infiel**, mas a **Súmula Vinculante 25** declarou ilícita essa prisão (Pacto de San José da Costa Rica)."
+    }
+   ]
+  },
+  {
+   "id": "dc015",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras de **extradição** (art. 5º, LI e LII)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Brasileiro nato**: **nunca** é extraditado\n• **Naturalizado**: só por **crime comum praticado antes** da naturalização ou por **tráfico de drogas** comprovado (a qualquer tempo)\n• **Estrangeiro**: não será extraditado por **crime político ou de opinião**"
+    }
+   ]
+  },
+  {
+   "id": "dc016",
+   "tags": [
+    "direitos individuais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a hierarquia dos **tratados de direitos humanos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Aprovados em **2 turnos**, por **3/5** dos votos em **cada Casa**: equivalem a **emendas constitucionais** (art. 5º, §3º)\n• Os demais tratados de direitos humanos: **supralegais** (acima das leis, abaixo da CF)\n• Tratados comuns: status de **lei ordinária**"
+    }
+   ]
+  },
+  {
+   "id": "dc017",
+   "tags": [
+    "remédios constitucionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **remédios constitucionais** e o que protegem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Habeas corpus**: liberdade de **locomoção**\n• **Habeas data**: acesso ou retificação de **informações pessoais** do impetrante em bancos de dados públicos\n• **Mandado de segurança**: direito **líquido e certo** não amparado por HC ou HD\n• **Mandado de injunção**: falta de **norma regulamentadora** que inviabiliza um direito\n• **Ação popular**: anular ato **lesivo** ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico-cultural"
+    }
+   ]
+  },
+  {
+   "id": "dc018",
+   "tags": [
+    "remédios constitucionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais remédios são **gratuitos** e quais dispensam advogado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Gratuitos**: **habeas corpus** e **habeas data**. Ação popular é isenta de custas, **salvo má-fé**.\n**Dispensa advogado**: o **habeas corpus** (qualquer pessoa pode impetrar)."
+    }
+   ]
+  },
+  {
+   "id": "dc019",
+   "tags": [
+    "remédios constitucionais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Prazo e legitimados do **mandado de segurança coletivo**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Prazo** do MS: **120 dias** da ciência do ato (Lei 12.016/09).\n**MS coletivo** pode ser impetrado por: **partido político** com representação no Congresso; **organização sindical**, **entidade de classe** ou **associação** legalmente constituída e **em funcionamento há pelo menos 1 ano**."
+    }
+   ]
+  },
+  {
+   "id": "dc020",
+   "tags": [
+    "remédios constitucionais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um cidadão quer anular um contrato superfaturado da prefeitura. Qual remédio? E quem pode propor?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ação popular**. Pode ser proposta por **qualquer cidadão** (eleitor, provado com o título). Pessoa jurídica **não** pode (Súmula 365 STF)."
+    }
+   ]
+  },
+  {
+   "id": "dc021",
+   "tags": [
+    "remédios constitucionais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um servidor teve seu nome negado num cadastro do governo e quer saber quais dados sobre ele existem. Qual remédio?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Habeas data** (informações relativas à **pessoa do impetrante**). Antes, é preciso ter havido **recusa** administrativa."
+    }
+   ]
+  },
+  {
+   "id": "dc022",
+   "tags": [
+    "direitos sociais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **direitos sociais** do art. 6º?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados.**\n(**Alimentação**: EC 64/2010; **transporte**: EC 90/2015.)"
+    }
+   ]
+  },
+  {
+   "id": "dc023",
+   "tags": [
+    "direitos sociais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são alguns **direitos dos trabalhadores** do art. 7º cobrados em provas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Jornada de **8h diárias e 44h semanais**\n• Turno ininterrupto de revezamento: **6h**\n• Hora extra com adicional de, no mínimo, **50%**\n• Férias com **1/3** a mais\n• Licença-gestante de **120 dias**\n• Aviso prévio proporcional, de no mínimo **30 dias**\n• Proibido trabalho noturno, perigoso ou insalubre a **menores de 18** e qualquer trabalho a **menores de 16**, salvo aprendiz a partir de **14**"
+    }
+   ]
+  },
+  {
+   "id": "dc024",
+   "tags": [
+    "nacionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem é **brasileiro nato** (art. 12, I)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Nascidos **no Brasil**, ainda que de pais estrangeiros (desde que estes não estejam a serviço de seu país)\n• Nascidos **no estrangeiro** de pai ou mãe brasileiros **a serviço do Brasil**\n• Nascidos no estrangeiro de pai ou mãe brasileiros, **registrados** em repartição brasileira competente **ou** que venham a residir no Brasil e **optem**, após a maioridade, pela nacionalidade brasileira"
+    }
+   ]
+  },
+  {
+   "id": "dc025",
+   "tags": [
+    "nacionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Requisitos da **naturalização** pela CF."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Originários de **países de língua portuguesa**: residência por **1 ano ininterrupto** + idoneidade moral\n• **Demais estrangeiros**: residência por **mais de 15 anos ininterruptos** + **sem condenação penal** + requerimento"
+    }
+   ]
+  },
+  {
+   "id": "dc026",
+   "tags": [
+    "nacionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais cargos são **privativos de brasileiro nato** (art. 12, §3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Macete **MP3.COM**:\n• **M**inistro do **STF**\n• **P**residente e Vice-Presidente da República\n• **P**residente da **Câmara**\n• **P**residente do **Senado**\n• **C**arreira diplomática\n• **O**ficial das Forças Armadas\n• **M**inistro de Estado da **Defesa**"
+    }
+   ]
+  },
+  {
+   "id": "dc027",
+   "tags": [
+    "nacionalidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um brasileiro naturalizado pode ser Senador? E Presidente do Senado? E Ministro do STJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Senador: **sim**.\nPresidente do Senado: **não** (privativo de nato).\nMinistro do **STJ**: **sim** (só o **STF** é privativo de nato)."
+    }
+   ]
+  },
+  {
+   "id": "dc028",
+   "tags": [
+    "direitos políticos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o **voto** é obrigatório e quando é facultativo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Obrigatório**: maiores de **18** anos.\n**Facultativo**: **analfabetos**, maiores de **70** anos e jovens entre **16 e 18** anos.\n**Inalistáveis**: **estrangeiros** e **conscritos** durante o serviço militar obrigatório."
+    }
+   ]
+  },
+  {
+   "id": "dc029",
+   "tags": [
+    "direitos políticos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **idades mínimas** para os cargos eletivos (art. 14, §3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **35**: Presidente, Vice-Presidente e **Senador**\n• **30**: Governador e Vice-Governador\n• **21**: Deputado federal, estadual ou distrital, Prefeito, Vice-Prefeito e juiz de paz\n• **18**: **Vereador**"
+    }
+   ]
+  },
+  {
+   "id": "dc030",
+   "tags": [
+    "direitos políticos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os direitos políticos podem ser **cassados**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: a **cassação é vedada**. Admite-se **perda** ou **suspensão** (art. 15): cancelamento da naturalização, incapacidade civil absoluta, **condenação criminal transitada** (enquanto durarem os efeitos), recusa de cumprir obrigação a todos imposta e **improbidade administrativa**."
+    }
+   ]
+  },
+  {
+   "id": "dc031",
+   "tags": [
+    "organização do estado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Competência **privativa da União** para legislar (art. 22): macete."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**CAPACETE DE PM**:\n**C**ivil, **A**grário, **P**enal, **A**eronáutico, **C**omercial, **E**leitoral, **T**rabalho, **E**spacial, **D**esapropriação, **P**rocessual, **M**arítimo.\nLei **complementar** pode autorizar os **estados** a legislar sobre questões específicas."
+    }
+   ]
+  },
+  {
+   "id": "dc032",
+   "tags": [
+    "organização do estado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **competência legislativa concorrente** (art. 24)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "União, estados e DF legislam (macete **PUTEF**: **P**enitenciário, **U**rbanístico, **T**ributário, **E**conômico, **F**inanceiro, além de educação, meio ambiente, consumo…).\n• União: **normas gerais**\n• Estados: **suplementam**\n• Sem lei federal: estados têm competência **plena**\n• Lei federal posterior **suspende a eficácia** da estadual, no que for contrária (não revoga)"
+    }
+   ]
+  },
+  {
+   "id": "dc033",
+   "tags": [
+    "organização do estado",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um estado pode legislar sobre direito penal? E sobre direito tributário?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Direito penal**: competência **privativa da União** (art. 22); o estado só poderia mediante autorização por **lei complementar** em questões específicas.\n**Direito tributário**: competência **concorrente** (art. 24) → **pode**, suplementando as normas gerais."
+    }
+   ]
+  },
+  {
+   "id": "dc034",
+   "tags": [
+    "organização do estado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **cláusulas pétreas** (art. 60, §4º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não será objeto de deliberação proposta de emenda **tendente a abolir**:\n• a **forma federativa** de Estado\n• o **voto direto, secreto, universal e periódico**\n• a **separação dos Poderes**\n• os **direitos e garantias individuais**\nMacete **FO-DI-VO-SE**. ⚠️ O voto **obrigatório** e a forma **republicana** **não** são cláusulas pétreas expressas."
+    }
+   ]
+  },
+  {
+   "id": "dc035",
+   "tags": [
+    "poder legislativo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Composição da **Câmara** e do **Senado**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Câmara**: representantes do **povo**; sistema **proporcional**; mandato de **4 anos**; de **8 a 70** deputados por estado.\n**Senado**: representantes dos **estados e DF**; sistema **majoritário**; **3 senadores** por estado; mandato de **8 anos**; renovação alternada de **1/3 e 2/3** a cada 4 anos."
+    }
+   ]
+  },
+  {
+   "id": "dc036",
+   "tags": [
+    "poder legislativo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras da **emenda constitucional** (art. 60)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Iniciativa**: **1/3** da Câmara ou do Senado; **Presidente da República**; **mais da metade** das Assembleias Legislativas (cada uma por maioria relativa).\n**Aprovação**: **2 turnos** em **cada Casa**, com **3/5** dos votos.\n**Promulgação**: pelas **Mesas** da Câmara e do Senado (**não há sanção** nem veto).\n**Limite circunstancial**: não pode ser emendada na vigência de **intervenção federal, estado de defesa ou estado de sítio**."
+    }
+   ]
+  },
+  {
+   "id": "dc037",
+   "tags": [
+    "poder legislativo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma PEC rejeitada pode ser reapresentada no mesmo ano?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** na **mesma sessão legislativa** (art. 60, §5º). Diferente do projeto de lei, que pode ser reapresentado na mesma sessão por **maioria absoluta** de qualquer das Casas (art. 67)."
+    }
+   ]
+  },
+  {
+   "id": "dc038",
+   "tags": [
+    "poder legislativo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença de quórum entre **lei ordinária** e **lei complementar**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Lei ordinária**: **maioria simples** (relativa) — maioria dos presentes, com a maioria absoluta presente.\n**Lei complementar**: **maioria absoluta** — mais da metade de **todos** os membros da Casa.\nA LC trata das matérias que a CF expressamente reserva a ela."
+    }
+   ]
+  },
+  {
+   "id": "dc039",
+   "tags": [
+    "poder legislativo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras da **sanção e do veto** (art. 66)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Presidente tem **15 dias úteis** para sancionar ou vetar\n• **Silêncio** = **sanção tácita**\n• Veto pode ser **total ou parcial** (parcial: texto **integral** de artigo, parágrafo, inciso ou alínea)\n• Veto apreciado em **sessão conjunta** em **30 dias**\n• Derrubada por **maioria absoluta** de deputados e senadores"
+    }
+   ]
+  },
+  {
+   "id": "dc040",
+   "tags": [
+    "poder legislativo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Regras das **medidas provisórias** (art. 62)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Editadas pelo Presidente em caso de **relevância e urgência**, com força de lei\n• Vigência de **60 dias**, prorrogável **uma vez por mais 60**\n• Se não apreciada em **45 dias**, entra em **regime de urgência** e **tranca a pauta** da Casa\n• **Vedadas** sobre: nacionalidade, cidadania, direitos políticos, partidos, direito **eleitoral**, direito **penal** e **processual**, organização do Judiciário e do MP, matéria reservada a **lei complementar**, entre outras"
+    }
+   ]
+  },
+  {
+   "id": "dc041",
+   "tags": [
+    "poder legislativo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma MP pode criar um novo crime? Pode instituir um tributo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Criar crime: **não** (vedado direito penal).\nInstituir tributo: **sim**, exceto os que exigem lei complementar; impostos (com exceções) só produzem efeitos no exercício seguinte se a MP for **convertida em lei** até o último dia do ano em que foi editada (art. 62, §2º)."
+    }
+   ]
+  },
+  {
+   "id": "dc042",
+   "tags": [
+    "poder executivo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o processo por **crime de responsabilidade** do Presidente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Câmara** autoriza por **2/3** dos membros\n• **Senado** processa e julga, sob a presidência do **Presidente do STF**\n• Condenação por **2/3** dos senadores\n• Pena: **perda do cargo** + **inabilitação** para função pública por **8 anos**"
+    }
+   ]
+  },
+  {
+   "id": "dc043",
+   "tags": [
+    "poder executivo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E nos **crimes comuns** do Presidente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Câmara** autoriza por **2/3**\n• Julgamento pelo **STF**\n• O Presidente fica **suspenso** das funções ao ser recebida a denúncia pelo STF (ou instaurado o processo pelo Senado, no crime de responsabilidade), por até **180 dias**\n• Durante o mandato, **não responde** por atos estranhos ao exercício das funções"
+    }
+   ]
+  },
+  {
+   "id": "dc044",
+   "tags": [
+    "poder judiciário",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Composição e requisitos do **STF**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **11 ministros**\n• **Brasileiros natos**, com mais de **35** e menos de **70** anos (limite superior alterado pela **EC 122/2022**)\n• Notável saber jurídico e reputação ilibada\n• Nomeados pelo **Presidente**, após aprovação pela **maioria absoluta do Senado**"
+    }
+   ]
+  },
+  {
+   "id": "dc045",
+   "tags": [
+    "poder judiciário",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **súmula vinculante** (art. 103-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Súmula aprovada pelo **STF**, por **2/3** dos ministros (**8 de 11**), após reiteradas decisões sobre matéria constitucional. Vincula o **Judiciário** e a **Administração Pública** direta e indireta (não vincula o Legislativo na função de legislar).\nDescumprimento → **reclamação** ao STF."
+    }
+   ]
+  },
+  {
+   "id": "dc046",
+   "tags": [
+    "controle de constitucionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre controle **difuso** e **concentrado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Difuso (concreto)**: **qualquer juiz ou tribunal**, num caso concreto; efeitos, em regra, **inter partes**. O Senado pode **suspender** a execução da lei declarada inconstitucional pelo STF (art. 52, X).\n**Concentrado (abstrato)**: só o **STF** (frente à CF), por ADI, ADC, ADO e ADPF; efeitos **erga omnes** e **vinculantes**."
+    }
+   ]
+  },
+  {
+   "id": "dc047",
+   "tags": [
+    "controle de constitucionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **ações do controle concentrado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **ADI**: declara lei/ato normativo **federal ou estadual** inconstitucional\n• **ADC**: confirma a constitucionalidade de lei **federal** (exige controvérsia judicial relevante)\n• **ADO**: combate **omissão** inconstitucional\n• **ADPF**: subsidiária; alcança inclusive lei **municipal** e normas **anteriores à CF/88**"
+    }
+   ]
+  },
+  {
+   "id": "dc048",
+   "tags": [
+    "controle de constitucionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem são os **legitimados** para propor ADI (art. 103)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**9 legitimados**:\n• Presidente da República\n• Mesa do Senado · Mesa da Câmara · Mesa de Assembleia Legislativa ou da Câmara Legislativa do DF\n• Governador de estado ou do DF\n• Procurador-Geral da República\n• Conselho Federal da OAB\n• Partido político com representação no Congresso\n• Confederação sindical ou entidade de classe de âmbito nacional\n**Especiais** (exigem **pertinência temática**): Mesa de Assembleia, Governador e confederação/entidade de classe."
+    }
+   ]
+  },
+  {
+   "id": "dc049",
+   "tags": [
+    "controle de constitucionalidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **cláusula de reserva de plenário** (art. 97)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os **tribunais** só podem declarar a inconstitucionalidade de lei pelo voto da **maioria absoluta** de seus membros ou do **órgão especial**.\n**Súmula Vinculante 10**: viola a regra a decisão de órgão fracionário que, mesmo sem declarar expressamente, **afasta a incidência** da lei."
+    }
+   ]
+  },
+  {
+   "id": "dc050",
+   "tags": [
+    "controle de constitucionalidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um vereador quer questionar diretamente no STF uma lei municipal que contraria a CF. Cabe ADI? Ele é legitimado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ADI não cabe** contra lei **municipal** frente à CF (cabe **ADPF**).\nE o vereador **não é legitimado** do art. 103 — poderia, por exemplo, procurar um partido político com representação no Congresso."
+    }
+   ]
+  },
+  {
+   "id": "dc051",
+   "tags": [
+    "controle de constitucionalidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o quórum para o STF **modular** os efeitos de uma declaração de inconstitucionalidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**2/3** dos ministros (Lei 9.868/99, art. 27), por razões de **segurança jurídica** ou **excepcional interesse social**."
+    }
+   ]
+  },
+  {
+   "id": "dc052",
+   "tags": [
+    "estados de exceção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **estado de defesa** e **estado de sítio**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Estado de defesa**: decretado pelo **Presidente** (ouvidos os Conselhos da República e de Defesa Nacional) e submetido ao Congresso em **24h**; locais determinados; até **30 dias**, prorrogável **uma vez**.\n**Estado de sítio**: exige **autorização prévia** do Congresso, por **maioria absoluta**; medidas mais graves (comoção grave de repercussão nacional, ineficácia do estado de defesa, guerra)."
+    }
+   ]
+  }
+ ]
+}

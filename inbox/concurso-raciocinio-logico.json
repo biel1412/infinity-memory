@@ -1,0 +1,1100 @@
+{
+ "id": "concurso-raciocinio-logico",
+ "version": 1,
+ "section": {
+  "name": "Concurso",
+  "emoji": "🎯",
+  "color": 2
+ },
+ "deck": {
+  "name": "Raciocínio Lógico",
+  "emoji": "🧩",
+  "color": 0,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "rl001",
+   "tags": [
+    "proposições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **proposição** lógica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma **sentença declarativa** que pode ser classificada como **verdadeira (V)** ou **falsa (F)**, mas não as duas ao mesmo tempo (princípio da **não contradição** e do **terceiro excluído**)."
+    }
+   ]
+  },
+  {
+   "id": "rl002",
+   "tags": [
+    "proposições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que **não** é proposição?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Perguntas**: Que horas são?\n• **Exclamações**: Que dia lindo!\n• **Ordens**: Feche a porta.\n• **Sentenças abertas** (com variável): x + 2 = 5; Ele é médico.\n• **Paradoxos**: “Esta frase é falsa.”"
+    }
+   ]
+  },
+  {
+   "id": "rl003",
+   "tags": [
+    "proposições",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quais são proposições? (a) Brasília é a capital do Brasil. (b) Estude lógica! (c) 2 + 2 = 5. (d) x > 3. (e) Você passou?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só **(a)** (V) e **(c)** (F).\n(b) ordem; (d) sentença aberta; (e) pergunta."
+    }
+   ]
+  },
+  {
+   "id": "rl004",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **conectivos lógicos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **~p** (não p): negação\n• **p ∧ q** (p **e** q): conjunção\n• **p ∨ q** (p **ou** q): disjunção inclusiva\n• **p ⊻ q** (**ou** p **ou** q): disjunção exclusiva\n• **p → q** (**se** p, **então** q): condicional\n• **p ↔ q** (p **se e somente se** q): bicondicional"
+    }
+   ]
+  },
+  {
+   "id": "rl005",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a **conjunção (∧)** e a **disjunção (∨)** são verdadeiras?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**p ∧ q**: só é **V** quando **as duas são V**.\n**p ∨ q**: só é **F** quando **as duas são F**."
+    }
+   ]
+  },
+  {
+   "id": "rl006",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a **condicional (p → q)** é falsa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Somente** quando o antecedente é **V** e o consequente é **F** (V → F).\nMacete: “**Vera Fischer** é **Falsa**”.\nEm todos os outros casos, é verdadeira (inclusive F → V e F → F)."
+    }
+   ]
+  },
+  {
+   "id": "rl007",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando a **bicondicional (↔)** e a **disjunção exclusiva (⊻)** são verdadeiras?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**p ↔ q**: V quando p e q têm **valores iguais**.\n**p ⊻ q**: V quando p e q têm **valores diferentes**.\n(Uma é a negação da outra.)"
+    }
+   ]
+  },
+  {
+   "id": "rl008",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quantas linhas tem a tabela-verdade de uma proposição com **n** proposições simples?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**2ⁿ** linhas. Ex.: 3 proposições → 2³ = **8 linhas**."
+    }
+   ]
+  },
+  {
+   "id": "rl009",
+   "tags": [
+    "conectivos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Sabendo que p é V e q é F, qual o valor de: (a) p ∧ q (b) p ∨ q (c) p → q (d) q → p (e) p ↔ q?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **F** (b) **V** (c) **F** (V → F) (d) **V** (F → V) (e) **F** (valores diferentes)"
+    }
+   ]
+  },
+  {
+   "id": "rl010",
+   "tags": [
+    "conectivos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Se 2 + 2 = 5, então a Lua é de queijo.” É verdadeira ou falsa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Verdadeira**: o antecedente é **falso**, e a condicional com antecedente falso é sempre V."
+    }
+   ]
+  },
+  {
+   "id": "rl011",
+   "tags": [
+    "conectivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **tautologia**, **contradição** e **contingência**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tautologia**: sempre **V**, qualquer que sejam os valores (p ∨ ~p).\n**Contradição**: sempre **F** (p ∧ ~p).\n**Contingência**: às vezes V, às vezes F."
+    }
+   ]
+  },
+  {
+   "id": "rl012",
+   "tags": [
+    "equivalências e negações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as equivalências da **condicional p → q**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Contrapositiva**: **~q → ~p** (inverte e nega os dois)\n• **~p ∨ q** (macete **NE-Y-MA**: **N**ega a primeira, troca por “**ou**”, **MA**ntém a segunda)\n⚠️ **q → p** (recíproca) **não** é equivalente!"
+    }
+   ]
+  },
+  {
+   "id": "rl013",
+   "tags": [
+    "equivalências e negações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dê duas equivalências de: “Se eu estudo, então passo.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Contrapositiva: “**Se não passo, então não estudo.**”\n• Com “ou”: “**Não estudo ou passo.**”"
+    }
+   ]
+  },
+  {
+   "id": "rl014",
+   "tags": [
+    "equivalências e negações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **leis de De Morgan**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**~(p ∧ q) ≡ ~p ∨ ~q** — nega as duas e troca “e” por “ou”\n**~(p ∨ q) ≡ ~p ∧ ~q** — nega as duas e troca “ou” por “e”"
+    }
+   ]
+  },
+  {
+   "id": "rl015",
+   "tags": [
+    "equivalências e negações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **negação da condicional** p → q?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**~(p → q) ≡ p ∧ ~q**\nMacete **MA-NE**: **MA**ntém a primeira, **E**, **NE**ga a segunda.\n⚠️ A negação de uma condicional **não** é outra condicional."
+    }
+   ]
+  },
+  {
+   "id": "rl016",
+   "tags": [
+    "equivalências e negações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a negação da **bicondicional** p ↔ q?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**~(p ↔ q) ≡ p ⊻ q** (ou exclusivo), que também equivale a **p ↔ ~q**."
+    }
+   ]
+  },
+  {
+   "id": "rl017",
+   "tags": [
+    "equivalências e negações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Negue: “Se chove, então levo o guarda-chuva.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“Chove e não levo o guarda-chuva.”** (MA-NE)"
+    }
+   ]
+  },
+  {
+   "id": "rl018",
+   "tags": [
+    "equivalências e negações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Negue: “João é alto e Maria é baixa.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“João não é alto ou Maria não é baixa.”** (De Morgan)"
+    }
+   ]
+  },
+  {
+   "id": "rl019",
+   "tags": [
+    "equivalências e negações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Negue: “Pedro estuda ou trabalha.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“Pedro não estuda e não trabalha.”** (De Morgan)"
+    }
+   ]
+  },
+  {
+   "id": "rl020",
+   "tags": [
+    "equivalências e negações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual é equivalente a “Se não é feriado, então trabalho”?\n(A) Se é feriado, não trabalho. (B) Se não trabalho, é feriado. (C) Se trabalho, não é feriado. (D) É feriado e trabalho."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**(B)** — contrapositiva: nega e inverte → “Se **não trabalho**, então **é feriado**”.\n(Também equivale a “É feriado ou trabalho”.)"
+    }
+   ]
+  },
+  {
+   "id": "rl021",
+   "tags": [
+    "quantificadores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como negar proposições com **quantificadores**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Todo** A é B → **Algum** A **não** é B\n• **Nenhum** A é B → **Algum** A **é** B\n• **Algum** A é B → **Nenhum** A é B\n• **Algum** A não é B → **Todo** A é B\n⚠️ A negação de “Todo A é B” **não** é “Nenhum A é B”."
+    }
+   ]
+  },
+  {
+   "id": "rl022",
+   "tags": [
+    "quantificadores",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Negue: “Todos os servidores são pontuais.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“Algum servidor não é pontual.”** (ou “Existe pelo menos um servidor que não é pontual.”)"
+    }
+   ]
+  },
+  {
+   "id": "rl023",
+   "tags": [
+    "quantificadores",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Negue: “Nenhum candidato foi aprovado.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**“Algum candidato foi aprovado.”** (pelo menos um)"
+    }
+   ]
+  },
+  {
+   "id": "rl024",
+   "tags": [
+    "quantificadores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como representar “Todo A é B”, “Nenhum A é B” e “Algum A é B” em **diagramas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Todo A é B**: o círculo A fica **dentro** de B\n• **Nenhum A é B**: círculos **separados**\n• **Algum A é B**: círculos com **interseção** (pelo menos um elemento em comum)"
+    }
+   ]
+  },
+  {
+   "id": "rl025",
+   "tags": [
+    "quantificadores",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Todo médico é estudioso. Algum estudioso é atleta.” Podemos concluir que algum médico é atleta?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não necessariamente**. Os atletas estudiosos podem estar fora do círculo dos médicos. A conclusão **não é válida**."
+    }
+   ]
+  },
+  {
+   "id": "rl026",
+   "tags": [
+    "argumentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando um **argumento** é **válido**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando a conclusão é **consequência obrigatória** das premissas: se todas as premissas forem verdadeiras, a conclusão **tem** que ser verdadeira. A validade depende da **forma**, não da verdade do conteúdo."
+    }
+   ]
+  },
+  {
+   "id": "rl027",
+   "tags": [
+    "argumentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **modus ponens** e **modus tollens**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Modus ponens**: p → q; p; logo **q**. (afirma o antecedente)\n**Modus tollens**: p → q; ~q; logo **~p**. (nega o consequente)\nAmbos são **válidos**."
+    }
+   ]
+  },
+  {
+   "id": "rl028",
+   "tags": [
+    "argumentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as falácias clássicas com a condicional?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Afirmar o consequente**: p → q; q; logo p ❌\n• **Negar o antecedente**: p → q; ~p; logo ~q ❌\nEx.: “Se chove, a rua molha. A rua está molhada. Logo, choveu.” → **inválido** (pode ter sido um caminhão-pipa)."
+    }
+   ]
+  },
+  {
+   "id": "rl029",
+   "tags": [
+    "argumentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Se Ana estuda, ela passa. Ana não passou.” O que se conclui?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ana não estudou** (modus tollens)."
+    }
+   ]
+  },
+  {
+   "id": "rl030",
+   "tags": [
+    "argumentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Se o réu é culpado, ele foge. O réu fugiu. Logo, o réu é culpado.” O argumento é válido?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: é a falácia de **afirmar o consequente**. Ele pode ter fugido por outro motivo."
+    }
+   ]
+  },
+  {
+   "id": "rl031",
+   "tags": [
+    "argumentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Premissas: “Se Paulo viaja, Rita fica. Se Rita fica, a loja abre. A loja não abriu.” O que se conclui?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como a loja **não abriu**, Rita **não ficou** (modus tollens); como Rita não ficou, Paulo **não viajou**.\nConclusão: **Rita não ficou e Paulo não viajou.**"
+    }
+   ]
+  },
+  {
+   "id": "rl032",
+   "tags": [
+    "argumentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · A diz: “B mente.” B diz: “C mente.” C diz: “A e B mentem.” Cada um sempre mente ou sempre diz a verdade. Quem diz a verdade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Teste hipóteses:\n• Se **C** fosse sincero, A e B mentiriam; mas então “B mente” (de A) seria falso → B sincero. **Contradição**. Logo, **C mente**.\n• Então “C mente” (de B) é verdade → **B é sincero**.\n• Logo “B mente” (de A) é falso → **A mente**.\nConfere: C diz “A e B mentem”, o que é falso (B é sincero). ✅\n**Só B diz a verdade.**"
+    }
+   ]
+  },
+  {
+   "id": "rl033",
+   "tags": [
+    "sequências",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o próximo termo? 2, 5, 10, 17, 26, …"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Diferenças: 3, 5, 7, 9 → próxima 11 → **37**.\n(Também: n² + 1 → 6² + 1 = 37.)"
+    }
+   ]
+  },
+  {
+   "id": "rl034",
+   "tags": [
+    "sequências",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o próximo termo? 1, 1, 2, 3, 5, 8, …"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**13** — sequência de **Fibonacci**: cada termo é a soma dos dois anteriores."
+    }
+   ]
+  },
+  {
+   "id": "rl035",
+   "tags": [
+    "sequências",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o próximo termo? 3, 6, 12, 24, …"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**48** — progressão geométrica de razão 2."
+    }
+   ]
+  },
+  {
+   "id": "rl036",
+   "tags": [
+    "sequências",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o próximo termo? A, C, F, J, …"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Saltos de 1, 2, 3 letras puladas: A(+2)C(+3)F(+4)J(+5) → **O**."
+    }
+   ]
+  },
+  {
+   "id": "rl037",
+   "tags": [
+    "sequências",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Fórmulas de **PA** e **PG**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**PA** (soma constante r): aₙ = a₁ + (n − 1)·r · Soma = (a₁ + aₙ)·n / 2\n**PG** (multiplica por q): aₙ = a₁ · qⁿ⁻¹"
+    }
+   ]
+  },
+  {
+   "id": "rl038",
+   "tags": [
+    "sequências",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o 20º termo da PA 5, 8, 11, …? E a soma dos 20 primeiros?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "r = 3 → a₂₀ = 5 + 19 × 3 = **62**\nSoma = (5 + 62) × 20 / 2 = **670**"
+    }
+   ]
+  },
+  {
+   "id": "rl039",
+   "tags": [
+    "combinatória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz o **princípio fundamental da contagem**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se uma decisão tem **m** opções e outra, independente, tem **n**, o total de possibilidades é **m × n**."
+    }
+   ]
+  },
+  {
+   "id": "rl040",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma pessoa tem 3 camisas, 4 calças e 2 sapatos. De quantas formas pode se vestir?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "3 × 4 × 2 = **24** formas."
+    }
+   ]
+  },
+  {
+   "id": "rl041",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantas senhas de 4 dígitos (0 a 9) existem? E sem repetir dígitos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com repetição: 10⁴ = **10 000**\nSem repetição: 10 × 9 × 8 × 7 = **5 040**"
+    }
+   ]
+  },
+  {
+   "id": "rl042",
+   "tags": [
+    "combinatória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Permutação**, **arranjo** e **combinação**: quando usar cada um?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Permutação** (Pₙ = n!): organizar **todos** os elementos\n• **Arranjo** A(n,p) = n!/(n−p)!: escolher p elementos em que a **ordem importa** (pódio, senha, cargos diferentes)\n• **Combinação** C(n,p) = n!/[p!(n−p)!]: escolher p elementos em que a **ordem não importa** (comissão, grupo, salada de frutas)"
+    }
+   ]
+  },
+  {
+   "id": "rl043",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos anagramas tem a palavra AMOR?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "P₄ = 4! = 4 × 3 × 2 × 1 = **24**"
+    }
+   ]
+  },
+  {
+   "id": "rl044",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos anagramas tem a palavra ARARA?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Permutação com repetição: 5 letras, A repete 3 vezes e R 2 vezes.\n5! / (3! × 2!) = 120 / (6 × 2) = **10**"
+    }
+   ]
+  },
+  {
+   "id": "rl045",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · De quantas formas se escolhe ouro, prata e bronze entre 10 atletas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A ordem importa → arranjo: 10 × 9 × 8 = **720**"
+    }
+   ]
+  },
+  {
+   "id": "rl046",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · De quantas formas se forma uma comissão de 3 pessoas entre 10?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A ordem **não** importa → combinação:\nC(10,3) = 10 × 9 × 8 / (3 × 2 × 1) = 720 / 6 = **120**"
+    }
+   ]
+  },
+  {
+   "id": "rl047",
+   "tags": [
+    "combinatória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · De quantas formas 5 pessoas podem sentar numa fila, se 2 delas querem ficar juntas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Trate as 2 como um bloco: 4 “elementos” → 4! = 24; o bloco pode trocar de ordem internamente: × 2.\nTotal = **48**"
+    }
+   ]
+  },
+  {
+   "id": "rl048",
+   "tags": [
+    "probabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se calcula uma **probabilidade** simples?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**P = casos favoráveis / casos possíveis** (com resultados igualmente prováveis). Vai de **0** (impossível) a **1** (certo).\nEvento complementar: **P(não A) = 1 − P(A)**."
+    }
+   ]
+  },
+  {
+   "id": "rl049",
+   "tags": [
+    "probabilidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a probabilidade de sair um número **par** num dado? E um número **maior que 4**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Par: {2, 4, 6} → 3/6 = **1/2**\nMaior que 4: {5, 6} → 2/6 = **1/3**"
+    }
+   ]
+  },
+  {
+   "id": "rl050",
+   "tags": [
+    "probabilidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Lançando duas moedas, qual a probabilidade de saírem **duas caras**? E **pelo menos uma cara**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Casos: CC, CK, KC, KK.\nDuas caras: **1/4**\nPelo menos uma: 1 − P(nenhuma) = 1 − 1/4 = **3/4**"
+    }
+   ]
+  },
+  {
+   "id": "rl051",
+   "tags": [
+    "probabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como calcular **P(A e B)** e **P(A ou B)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**P(A e B)** = P(A) × P(B), se forem **independentes** (ou × P(B|A), se dependentes).\n**P(A ou B)** = P(A) + P(B) − P(A e B)."
+    }
+   ]
+  },
+  {
+   "id": "rl052",
+   "tags": [
+    "probabilidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma urna tem 3 bolas vermelhas e 2 azuis. Tirando 2 **sem reposição**, qual a probabilidade de ambas serem vermelhas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1ª vermelha: 3/5; 2ª vermelha (sobraram 2 de 4): 2/4\nP = 3/5 × 2/4 = 6/20 = **3/10**"
+    }
+   ]
+  },
+  {
+   "id": "rl053",
+   "tags": [
+    "probabilidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Num baralho de 52 cartas, qual a probabilidade de tirar um **ás ou uma carta de copas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "P(ás) = 4/52 · P(copas) = 13/52 · P(ás de copas) = 1/52\nP = 4/52 + 13/52 − 1/52 = 16/52 = **4/13**"
+    }
+   ]
+  },
+  {
+   "id": "rl054",
+   "tags": [
+    "probabilidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · A probabilidade de chover amanhã é 30%. Qual a probabilidade de não chover em **dois dias seguidos** (eventos independentes)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "P(não chover) = 0,7 por dia → 0,7 × 0,7 = **0,49 = 49%**"
+    }
+   ]
+  },
+  {
+   "id": "rl055",
+   "tags": [
+    "conjuntos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a fórmula da **união de dois conjuntos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**"
+    }
+   ]
+  },
+  {
+   "id": "rl056",
+   "tags": [
+    "conjuntos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Numa turma, 25 gostam de futebol, 18 de vôlei e 8 dos dois. Quantos gostam de pelo menos um esporte?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "25 + 18 − 8 = **35** alunos."
+    }
+   ]
+  },
+  {
+   "id": "rl057",
+   "tags": [
+    "conjuntos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Em 50 pessoas: 30 leem o jornal A, 20 leem o B e 5 leem os dois. Quantas não leem nenhum?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Leem pelo menos um: 30 + 20 − 5 = 45\nNenhum: 50 − 45 = **5**"
+    }
+   ]
+  }
+ ]
+}
