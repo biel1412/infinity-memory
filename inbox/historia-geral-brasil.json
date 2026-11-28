@@ -1,0 +1,2677 @@
+{
+ "id": "historia-geral-brasil",
+ "version": 1,
+ "section": {
+  "name": "Conhecimentos gerais",
+  "emoji": "🌍",
+  "color": 3
+ },
+ "deck": {
+  "name": "História — Geral e do Brasil",
+  "emoji": "🏛️",
+  "color": 7,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "hi001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que estuda a **História**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As ações e transformações das **sociedades humanas ao longo do tempo**, a partir de vestígios do passado (as fontes históricas)."
+    }
+   ]
+  },
+  {
+   "id": "hi002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **fontes históricas**? Dê exemplos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tudo o que registra a ação humana e ajuda a reconstruir o passado:\n• **Escritas**: cartas, leis, jornais, diários\n• **Materiais**: ferramentas, construções, moedas\n• **Iconográficas**: pinturas, fotos\n• **Orais**: relatos e memórias"
+    }
+   ]
+  },
+  {
+   "id": "hi003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os grandes **períodos** da história ocidental (periodização clássica)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Pré-História**: até a invenção da escrita (~4000 a.C.)\n• **Antiguidade**: até a queda de Roma do Ocidente (**476**)\n• **Idade Média**: até a tomada de Constantinopla (**1453**)\n• **Idade Moderna**: até a Revolução Francesa (**1789**)\n• **Idade Contemporânea**: de 1789 até hoje\n⚠️ É uma divisão **eurocêntrica**, criada a partir da história europeia."
+    }
+   ]
+  },
+  {
+   "id": "hi004",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como saber o **século** de um ano?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para anos que **não terminam em 00**: pegue os algarismos antes das dezenas e **some 1**.\nPara anos **terminados em 00**: o século é o número sem os dois zeros.\nEx.: 1789 → 17 + 1 = **XVIII** · 1500 → **XV** · 1501 → **XVI**"
+    }
+   ]
+  },
+  {
+   "id": "hi005",
+   "tags": [
+    "conceitos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Em que século ocorreram: (a) Descobrimento do Brasil (1500); (b) Independência (1822); (c) Queda de Roma (476)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **século XV** (1500 é o último ano do XV)\n(b) **século XIX** (18 + 1)\n(c) **século V** (4 + 1)"
+    }
+   ]
+  },
+  {
+   "id": "hi006",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam a contagem **a.C.** e **d.C.**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O marco é o nascimento de Cristo (ano 1). **Antes de Cristo**, os anos **diminuem** à medida que se aproximam do ano 1: 500 a.C. é **mais antigo** que 100 a.C. Não existe ano zero."
+    }
+   ]
+  },
+  {
+   "id": "hi007",
+   "tags": [
+    "conceitos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos anos se passaram entre 300 a.C. e 200 d.C.?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como não há ano zero: 300 + 200 − 1 = **499 anos**. (Em questões simples, costuma-se aceitar 500.)"
+    }
+   ]
+  },
+  {
+   "id": "hi008",
+   "tags": [
+    "pré-história",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os períodos da **Pré-História**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Paleolítico** (Idade da Pedra Lascada): nômades, caça, coleta, domínio do **fogo**, arte rupestre\n• **Neolítico** (Pedra Polida): **agricultura**, domesticação de animais, **sedentarização**, primeiras aldeias\n• **Idade dos Metais**: cobre, bronze e ferro; cidades e trocas mais complexas"
+    }
+   ]
+  },
+  {
+   "id": "hi009",
+   "tags": [
+    "pré-história",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Revolução Neolítica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A passagem para a **agricultura e a criação de animais** (há cerca de 10 mil anos). Permitiu o **sedentarismo**, o crescimento populacional, o excedente de alimentos e o surgimento das primeiras **cidades** e da divisão do trabalho."
+    }
+   ]
+  },
+  {
+   "id": "hi010",
+   "tags": [
+    "pré-história",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite vestígios da Pré-História no **Brasil**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Luzia**: um dos fósseis humanos mais antigos das Américas, com cerca de 11 mil anos (Lagoa Santa, MG)\n• **Serra da Capivara** (PI): pinturas rupestres\n• **Sambaquis**: montes de conchas e restos deixados por povos do litoral\n• Cerâmica **marajoara** (ilha de Marajó, PA)"
+    }
+   ]
+  },
+  {
+   "id": "hi011",
+   "tags": [
+    "antiguidade oriental",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que as primeiras civilizações surgiram perto de **grandes rios**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Água para beber e irrigar, solos férteis pelas cheias (Nilo, Tigre e Eufrates, Indo, Amarelo) e facilidade de transporte. Por isso são chamadas de **civilizações hidráulicas** ou de regadio."
+    }
+   ]
+  },
+  {
+   "id": "hi012",
+   "tags": [
+    "antiguidade oriental",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais marcas da **Mesopotâmia**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Região entre os rios **Tigre e Eufrates** (atual Iraque). Povos: sumérios, acádios, babilônios, assírios.\n• Escrita **cuneiforme** (sumérios, ~3500 a.C.)\n• **Código de Hamurábi** (~1750 a.C.): leis escritas, princípio do **“olho por olho, dente por dente”** (Lei de Talião)\n• Zigurates, astronomia, matemática de base 60"
+    }
+   ]
+  },
+  {
+   "id": "hi013",
+   "tags": [
+    "antiguidade oriental",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais marcas do **Egito Antigo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Dependência do **rio Nilo** (“o Egito é uma dádiva do Nilo” — Heródoto)\n• **Faraó**: rei considerado divino (teocracia)\n• Escrita **hieroglífica**; pirâmides; mumificação e crença na vida após a morte\n• Sociedade hierarquizada: faraó, sacerdotes, nobres, escribas, camponeses e escravos"
+    }
+   ]
+  },
+  {
+   "id": "hi014",
+   "tags": [
+    "antiguidade oriental",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a principal contribuição dos **hebreus**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **monoteísmo** (crença em um só Deus), base do judaísmo, que influenciou o cristianismo e o islamismo."
+    }
+   ]
+  },
+  {
+   "id": "hi015",
+   "tags": [
+    "antiguidade oriental",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a principal contribuição dos **fenícios**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Eram grandes **comerciantes e navegadores** do Mediterrâneo e criaram um **alfabeto fonético** (22 letras), base dos alfabetos grego e latino."
+    }
+   ]
+  },
+  {
+   "id": "hi016",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que era a **pólis** grega?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **cidade-Estado**: cada uma com governo, leis e exército próprios. As mais importantes foram **Atenas** e **Esparta**."
+    }
+   ]
+  },
+  {
+   "id": "hi017",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionava a **democracia ateniense**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Criada com as reformas de **Clístenes** (~508 a.C.), era **direta**: os cidadãos votavam nas assembleias.\n⚠️ Só eram cidadãos **homens livres, adultos, filhos de atenienses**. Mulheres, escravos e estrangeiros (metecos) estavam **excluídos**."
+    }
+   ]
+  },
+  {
+   "id": "hi018",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como era **Esparta**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sociedade **militarista** e oligárquica. Os meninos esparciatas eram treinados pelo Estado desde os 7 anos. Grande número de servos (**hilotas**) e governo de dois reis com um conselho de anciãos."
+    }
+   ]
+  },
+  {
+   "id": "hi019",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram as **Guerras Médicas** e a **Guerra do Peloponeso**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Guerras Médicas** (séc. V a.C.): gregos unidos contra o **Império Persa** — vitória grega (Maratona, Salamina).\n**Guerra do Peloponeso** (431–404 a.C.): **Atenas × Esparta**, pela hegemonia na Grécia — vitória de Esparta e enfraquecimento grego."
+    }
+   ]
+  },
+  {
+   "id": "hi020",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **período helenístico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A fusão da cultura grega com a oriental após as conquistas de **Alexandre, o Grande** (séc. IV a.C.), que formou um império da Grécia à Índia. Destaque: a cidade de **Alexandria** (Egito) e sua biblioteca."
+    }
+   ]
+  },
+  {
+   "id": "hi021",
+   "tags": [
+    "grécia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem foram os grandes **filósofos** gregos clássicos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sócrates**: método do diálogo (“só sei que nada sei”).\n**Platão**: discípulo de Sócrates; mundo das ideias; *A República*.\n**Aristóteles**: discípulo de Platão; lógica, ética, política; foi tutor de Alexandre."
+    }
+   ]
+  },
+  {
+   "id": "hi022",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as três fases políticas de **Roma Antiga**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Monarquia** (753–509 a.C.)\n• **República** (509–27 a.C.): Senado, cônsules, magistrados\n• **Império** (27 a.C.–476 d.C.): começa com **Otávio Augusto**"
+    }
+   ]
+  },
+  {
+   "id": "hi023",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual era o conflito entre **patrícios** e **plebeus** na República?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Patrícios** eram a aristocracia com direitos políticos; **plebeus**, a maioria sem direitos. As lutas plebeias conquistaram os **tribunos da plebe** e a **Lei das Doze Tábuas** (leis escritas, ~450 a.C.)."
+    }
+   ]
+  },
+  {
+   "id": "hi024",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram as **Guerras Púnicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Três guerras entre **Roma e Cartago** (264–146 a.C.) pelo controle do Mediterrâneo. Roma venceu, destruiu Cartago e passou a dominar o “**Mare Nostrum**” (nosso mar)."
+    }
+   ]
+  },
+  {
+   "id": "hi025",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Pax Romana**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Período de cerca de 200 anos de relativa paz e prosperidade iniciado por **Otávio Augusto**, com expansão do comércio, das estradas e da cultura romana."
+    }
+   ]
+  },
+  {
+   "id": "hi026",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o **cristianismo** passou de perseguido a religião oficial?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Perseguido nos primeiros séculos, foi **liberado pelo Édito de Milão** (313, imperador **Constantino**) e tornou-se **religião oficial** com **Teodósio** (380)."
+    }
+   ]
+  },
+  {
+   "id": "hi027",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais fatores levaram à **queda do Império Romano do Ocidente** (476)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Crise econômica, corrupção e instabilidade política, dificuldade de defender as fronteiras, falta de escravos com o fim das conquistas e as **invasões dos povos germânicos** (“bárbaros”). Em **395** o império fora dividido em Ocidente e Oriente. Em **476** o último imperador do Ocidente foi deposto."
+    }
+   ]
+  },
+  {
+   "id": "hi028",
+   "tags": [
+    "roma",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite heranças de Roma para o mundo atual."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **direito romano** (base de muitos sistemas jurídicos, inclusive o brasileiro), o **latim** (origem do português, espanhol, italiano, francês), engenharia (estradas, aquedutos, arcos) e a organização política (Senado, República)."
+    }
+   ]
+  },
+  {
+   "id": "hi029",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características do **feudalismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Economia **agrária** e de subsistência, pouco comércio e moeda\n• Poder **descentralizado** nos senhores feudais\n• Sociedade **estamental**, com pouca mobilidade: **clero** (rezava), **nobreza** (guerreava) e **servos** (trabalhavam)\n• Forte influência da **Igreja Católica**"
+    }
+   ]
+  },
+  {
+   "id": "hi030",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que era a relação de **suserania e vassalagem**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um nobre (**suserano**) concedia terras (feudo) a outro nobre (**vassalo**) em troca de **fidelidade** e **ajuda militar**."
+    }
+   ]
+  },
+  {
+   "id": "hi031",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais obrigações os **servos** tinham com o senhor feudal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Corveia**: trabalhar alguns dias nas terras do senhor\n• **Talha**: entregar parte da produção\n• **Banalidades**: pagar para usar o moinho, o forno etc.\nO servo era preso à terra, mas não era escravo (não podia ser vendido)."
+    }
+   ]
+  },
+  {
+   "id": "hi032",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Império Bizantino**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **Império Romano do Oriente**, com capital em **Constantinopla**. Durou até **1453**, quando foi tomado pelos **turcos otomanos**. Destaque para o imperador **Justiniano** (Código de Justiniano, Basílica de Santa Sofia)."
+    }
+   ]
+  },
+  {
+   "id": "hi033",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como surgiu o **Islã**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fundado por **Maomé** na Península Arábica. A **Hégira** (fuga de Meca para Medina, em **622**) marca o início do calendário islâmico. Livro sagrado: **Alcorão**. Os árabes expandiram-se da Península Ibérica à Índia e preservaram e desenvolveram ciência e filosofia."
+    }
+   ]
+  },
+  {
+   "id": "hi034",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem foi **Carlos Magno**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Rei dos francos, coroado **imperador pelo papa no ano 800**. Formou o **Império Carolíngio** e promoveu o renascimento cultural (escolas, cópia de manuscritos)."
+    }
+   ]
+  },
+  {
+   "id": "hi035",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram as **Cruzadas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Expedições militares de cristãos europeus (1096–1270) para retomar **Jerusalém** do domínio muçulmano. Motivos: religiosos, mas também econômicos e de conquista. Efeito importante: **reabriram o Mediterrâneo ao comércio** europeu."
+    }
+   ]
+  },
+  {
+   "id": "hi036",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **renascimento comercial e urbano** da Baixa Idade Média?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A partir do séc. XI: rotas comerciais, feiras (Champanhe), uso de moeda e crescimento dos **burgos** (cidades). Surgiu a **burguesia** (comerciantes e artesãos), organizada em **corporações de ofício** e **ligas** (Hansa)."
+    }
+   ]
+  },
+  {
+   "id": "hi037",
+   "tags": [
+    "idade média",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **crise do século XIV**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Peste Negra** (1347–1351): matou cerca de **1/3 da população europeia**\n• **Fome** (más colheitas)\n• **Guerra dos Cem Anos** (1337–1453, França × Inglaterra; destaque para **Joana d'Arc**)\n• Revoltas camponesas\nA crise enfraqueceu o feudalismo e fortaleceu os reis."
+    }
+   ]
+  },
+  {
+   "id": "hi038",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **absolutismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Regime em que o **rei concentra todos os poderes**. Exemplo máximo: **Luís XIV** da França (“O Estado sou eu”).\nTeóricos: **Maquiavel** (*O Príncipe*), **Hobbes** (*Leviatã* — o Estado forte evita a guerra de todos contra todos) e **Bossuet** (direito divino dos reis)."
+    }
+   ]
+  },
+  {
+   "id": "hi039",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os princípios do **mercantilismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Política econômica dos Estados modernos:\n• **Metalismo**: riqueza = acúmulo de ouro e prata\n• **Balança comercial favorável**: exportar mais que importar\n• **Protecionismo** e intervenção do Estado\n• **Exploração colonial** e **pacto colonial** (a colônia só negocia com a metrópole)"
+    }
+   ]
+  },
+  {
+   "id": "hi040",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Renascimento**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Movimento cultural (séc. XIV–XVI), iniciado na **Itália**, que valorizou a cultura **greco-romana**, o **humanismo** (ser humano no centro — antropocentrismo), a razão e a observação da natureza.\nArtistas: **Leonardo da Vinci**, **Michelangelo**, Rafael, Botticelli. Os **mecenas** financiavam artistas."
+    }
+   ]
+  },
+  {
+   "id": "hi041",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Reforma Protestante**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ruptura com a Igreja Católica iniciada por **Martinho Lutero** em **1517** (**95 teses**), criticando a venda de **indulgências**. Defendia a salvação pela **fé** e a leitura da Bíblia por todos.\nOutras vertentes: **Calvinismo** (João Calvino, predestinação) e **Anglicanismo** (Henrique VIII, rei como chefe da Igreja na Inglaterra)."
+    }
+   ]
+  },
+  {
+   "id": "hi042",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual foi a resposta católica à Reforma (**Contrarreforma**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Concílio de Trento** (1545–1563): reafirmou os dogmas católicos\n• Fundação da **Companhia de Jesus** (jesuítas), que atuou na catequese e na educação, inclusive no Brasil\n• Fortalecimento da **Inquisição** e o **Index** (lista de livros proibidos)"
+    }
+   ]
+  },
+  {
+   "id": "hi043",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que **Portugal** foi pioneiro nas **Grandes Navegações**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Centralização política precoce, posição geográfica favorável no Atlântico, burguesia mercantil interessada, apoio da Coroa e conhecimento náutico (Escola de Sagres, caravela, bússola, astrolábio). Objetivo: chegar às **Índias** e suas especiarias contornando a África."
+    }
+   ]
+  },
+  {
+   "id": "hi044",
+   "tags": [
+    "idade moderna",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Coloque em ordem cronológica: chegada de Colombo à América; Vasco da Gama chega à Índia; tomada de Ceuta; Bartolomeu Dias contorna o Cabo da Boa Esperança; Cabral chega ao Brasil."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Ceuta** (1415)\n2. **Bartolomeu Dias** — Cabo da Boa Esperança (1488)\n3. **Colombo** — América (1492)\n4. **Vasco da Gama** — Índia (1498)\n5. **Cabral** — Brasil (1500)"
+    }
+   ]
+  },
+  {
+   "id": "hi045",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Tratado de Tordesilhas** (1494)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Acordo entre **Portugal e Espanha** que dividiu as terras “descobertas e por descobrir” por uma linha imaginária a **370 léguas a oeste de Cabo Verde**: o lado oeste ficava com a Espanha e o leste com Portugal."
+    }
+   ]
+  },
+  {
+   "id": "hi046",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem fez a **primeira viagem de circum-navegação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A expedição de **Fernão de Magalhães** (1519–1522), a serviço da Espanha. Magalhães morreu nas Filipinas e a viagem foi concluída por **Juan Sebastián Elcano**. Provou na prática que a Terra é redonda."
+    }
+   ]
+  },
+  {
+   "id": "hi047",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais grandes civilizações existiam na América antes dos europeus?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Maias** (América Central): escrita, calendário e matemática avançados\n• **Astecas** (México): capital **Tenochtitlán**; conquistados por **Hernán Cortés** (1521)\n• **Incas** (Andes): capital **Cusco**, estradas, terraços agrícolas; conquistados por **Francisco Pizarro** (1530s)\nCausas da conquista: armas de fogo, cavalos, alianças com povos rivais e sobretudo as **doenças** trazidas da Europa."
+    }
+   ]
+  },
+  {
+   "id": "hi048",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram as **Revoluções Inglesas** do século XVII?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Revolução Puritana** (1640–1649): conflito entre rei e Parlamento; o rei Carlos I foi executado e **Oliver Cromwell** governou\n• **Revolução Gloriosa** (1688): o Parlamento depôs Jaime II sem guerra; em **1689**, a **Bill of Rights** limitou o poder do rei → **monarquia parlamentar**\nForam as primeiras revoluções burguesas."
+    }
+   ]
+  },
+  {
+   "id": "hi049",
+   "tags": [
+    "idade moderna",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as ideias centrais do **Iluminismo** (séc. XVIII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Razão, liberdade, crítica ao absolutismo e aos privilégios do clero e da nobreza.\n• **Locke**: direitos naturais (vida, liberdade, propriedade)\n• **Montesquieu**: **separação dos três poderes** (Executivo, Legislativo, Judiciário)\n• **Voltaire**: liberdade de expressão e religiosa\n• **Rousseau**: *O Contrato Social*, soberania popular\n• **Adam Smith**: liberalismo econômico (“mão invisível” do mercado)"
+    }
+   ]
+  },
+  {
+   "id": "hi050",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ocorreu a **Independência dos Estados Unidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As **13 colônias** inglesas reagiram ao aumento de impostos e ao controle da metrópole após a Guerra dos Sete Anos (“sem representação, sem tributação”). A **Declaração de Independência** foi assinada em **4 de julho de 1776**, com forte influência iluminista. Primeira colônia americana a se tornar independente."
+    }
+   ]
+  },
+  {
+   "id": "hi051",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as causas da **Revolução Francesa** (1789)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Crise financeira** do Estado (gastos da corte e guerras)\n• Sociedade de **privilégios**: 1º Estado (clero) e 2º Estado (nobreza) não pagavam impostos; o **3º Estado** (burguesia, camponeses, trabalhadores urbanos) sustentava tudo\n• Ideias **iluministas**\n• Más colheitas e fome"
+    }
+   ]
+  },
+  {
+   "id": "hi052",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os marcos iniciais da Revolução Francesa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Convocação dos **Estados Gerais** (1789)\n• O 3º Estado forma a **Assembleia Nacional**\n• **Queda da Bastilha** (14 de julho de 1789)\n• **Declaração dos Direitos do Homem e do Cidadão** (1789): “Liberdade, Igualdade, Fraternidade”"
+    }
+   ]
+  },
+  {
+   "id": "hi053",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as fases da Revolução Francesa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Monarquia Constitucional** (1789–1792)\n2. **Convenção** (1792–1795): república; Luís XVI é guilhotinado; fase do **Terror** com os **jacobinos** de Robespierre\n3. **Diretório** (1795–1799): domínio da alta burguesia (girondinos)\n4. Golpe do **18 Brumário** (1799): **Napoleão Bonaparte** chega ao poder"
+    }
+   ]
+  },
+  {
+   "id": "hi054",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os principais feitos da **Era Napoleônica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Código Civil Napoleônico** (1804): igualdade jurídica, direito de propriedade\n• Coroa-se imperador (1804) e conquista boa parte da Europa\n• **Bloqueio Continental** (1806): proibia a Europa de comerciar com a Inglaterra — **motivou a vinda da família real portuguesa ao Brasil**\n• Derrota final em **Waterloo** (1815)"
+    }
+   ]
+  },
+  {
+   "id": "hi055",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Congresso de Viena** (1814–1815)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Reunião das potências vencedoras de Napoleão para **restaurar as monarquias absolutistas** e redesenhar o mapa da Europa (princípio da **legitimidade**). Criou a **Santa Aliança**."
+    }
+   ]
+  },
+  {
+   "id": "hi056",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que a **Revolução Industrial** começou na **Inglaterra** (séc. XVIII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Acúmulo de capital (comércio e colônias), **carvão e ferro** abundantes, mão de obra disponível (camponeses expulsos pelos **cercamentos**), monarquia parlamentar favorável à burguesia e mercado consumidor.\nSímbolo: a **máquina a vapor** (aperfeiçoada por **James Watt**) e a indústria **têxtil**."
+    }
+   ]
+  },
+  {
+   "id": "hi057",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre a **1ª** e a **2ª Revolução Industrial**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1ª** (séc. XVIII–XIX, Inglaterra): vapor, carvão, ferro, indústria têxtil.\n**2ª** (fim do séc. XIX): **eletricidade**, **petróleo**, aço, química, motor a combustão, linha de montagem (**fordismo**); espalhou-se por EUA, Alemanha, Japão."
+    }
+   ]
+  },
+  {
+   "id": "hi058",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram as primeiras reações dos **trabalhadores** à industrialização?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Jornadas de até 16 horas, trabalho infantil e salários baixos geraram:\n• **Ludismo**: quebra de máquinas\n• **Cartismo**: reivindicações políticas (voto) por meio de cartas ao Parlamento\n• **Sindicatos** (trade unions)"
+    }
+   ]
+  },
+  {
+   "id": "hi059",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferencie **liberalismo**, **socialismo científico** e **anarquismo**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Liberalismo**: livre mercado, propriedade privada, Estado mínimo (Adam Smith).\n**Socialismo científico**: **Marx e Engels** (*Manifesto Comunista*, **1848**): luta de classes, fim da propriedade privada dos meios de produção, ditadura do proletariado como transição.\n**Anarquismo**: fim imediato do Estado (Bakunin, Proudhon)."
+    }
+   ]
+  },
+  {
+   "id": "hi060",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando ocorreram as **unificações da Itália e da Alemanha**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Itália**: unificada a partir de 1861 (Cavour, Garibaldi); Roma vira capital em 1870–71.\n**Alemanha**: liderada pela Prússia e por **Bismarck**; o **Império Alemão** é proclamado em **1871**, após vencer a França."
+    }
+   ]
+  },
+  {
+   "id": "hi061",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **imperialismo** (neocolonialismo) do século XIX?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A corrida das potências industriais por **matérias-primas, mercados e áreas de investimento** na **África e na Ásia**, justificada por ideias racistas (“fardo do homem branco”, darwinismo social).\nA **Conferência de Berlim** (1884–1885) **partilhou a África** entre os europeus, sem respeitar os povos locais."
+    }
+   ]
+  },
+  {
+   "id": "hi062",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as causas da **Primeira Guerra Mundial**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Disputas **imperialistas** e comerciais\n• **Nacionalismos** (pan-eslavismo, pangermanismo, revanchismo francês)\n• **Corrida armamentista** e sistema de **alianças**\n• **Estopim**: assassinato do arquiduque austríaco **Francisco Ferdinando** em **Sarajevo** (junho de 1914)"
+    }
+   ]
+  },
+  {
+   "id": "hi063",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais eram os blocos da **Primeira Guerra** (1914–1918) e como ela terminou?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tríplice Entente**: Reino Unido, França, Rússia (depois EUA, que entraram em 1917).\n**Tríplice Aliança**: Alemanha, Áustria-Hungria, Itália (que mudou de lado em 1915).\nGuerra de **trincheiras**. A Rússia saiu em 1918 por causa de sua revolução. Fim em **1918**, com a derrota alemã."
+    }
+   ]
+  },
+  {
+   "id": "hi064",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que impôs o **Tratado de Versalhes** (1919)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Culpou a **Alemanha** pela guerra: perda de territórios e colônias, redução do exército e **pesadas indenizações**. Gerou humilhação e crise na Alemanha, o que ajudou a ascensão do nazismo. Criou também a **Liga das Nações**."
+    }
+   ]
+  },
+  {
+   "id": "hi065",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como foi a **Revolução Russa** de 1917?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Fevereiro**: queda do czar Nicolau II; governo provisório (Kerensky)\n• **Outubro**: os **bolcheviques**, liderados por **Lênin** (e Trotsky), tomam o poder com o lema “**Paz, terra e pão**”\nSeguiu-se uma guerra civil; em **1922** foi criada a **URSS**. Após a morte de Lênin, **Stálin** instaurou uma ditadura totalitária."
+    }
+   ]
+  },
+  {
+   "id": "hi066",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Crise de 1929**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **quebra da Bolsa de Nova York** (outubro de 1929), causada por superprodução, especulação e queda do consumo. Gerou a **Grande Depressão**: falências e desemprego em massa no mundo todo.\nNos EUA, a resposta foi o **New Deal** de Roosevelt (intervenção do Estado na economia, inspirada em Keynes)."
+    }
+   ]
+  },
+  {
+   "id": "hi067",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características dos **regimes totalitários** (fascismo e nazismo)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Partido único**, culto ao **líder**, **nacionalismo** extremo, **anticomunismo** e antiliberalismo, censura e **propaganda**, uso da violência e da polícia política.\n• **Fascismo**: Itália, **Mussolini** (Marcha sobre Roma, 1922)\n• **Nazismo**: Alemanha, **Hitler** (chanceler em 1933), com **racismo e antissemitismo** como base"
+    }
+   ]
+  },
+  {
+   "id": "hi068",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como começou a **Segunda Guerra Mundial** e quais eram os blocos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Começou com a **invasão da Polônia** pela Alemanha em **1º de setembro de 1939**.\n**Eixo**: Alemanha, Itália, Japão.\n**Aliados**: Reino Unido, França, depois **URSS** (1941) e **EUA** (1941, após o ataque japonês a **Pearl Harbor**). O **Brasil** enviou a **FEB** para lutar na Itália (1944–45)."
+    }
+   ]
+  },
+  {
+   "id": "hi069",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram as batalhas e fatos decisivos da Segunda Guerra?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Stalingrado** (1942–43): primeira grande derrota alemã, virada na frente oriental\n• **Dia D** (6 de junho de 1944): desembarque aliado na **Normandia**\n• Rendição alemã em **maio de 1945**\n• **Bombas atômicas** dos EUA sobre **Hiroshima e Nagasaki** (agosto de 1945) → rendição do Japão"
+    }
+   ]
+  },
+  {
+   "id": "hi070",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Holocausto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **genocídio** sistemático promovido pelo regime nazista, que assassinou cerca de **6 milhões de judeus**, além de ciganos, pessoas com deficiência, homossexuais, opositores políticos e outros grupos, em **campos de concentração e extermínio** (como Auschwitz)."
+    }
+   ]
+  },
+  {
+   "id": "hi071",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi criado em **1945** para evitar novas guerras mundiais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **ONU** (Organização das Nações Unidas), sucessora da Liga das Nações. Em 1948 aprovou a **Declaração Universal dos Direitos Humanos**."
+    }
+   ]
+  },
+  {
+   "id": "hi072",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Guerra Fria** (1947–1991)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Disputa **ideológica, política, econômica, militar e tecnológica** entre **EUA (capitalismo)** e **URSS (socialismo)**, sem confronto militar direto entre os dois, mas com guerras indiretas e corrida armamentista nuclear."
+    }
+   ]
+  },
+  {
+   "id": "hi073",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite os principais acordos e alianças da Guerra Fria."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Doutrina Truman** e **Plano Marshall** (1947): ajuda econômica dos EUA para reconstruir a Europa e conter o comunismo\n• **OTAN** (1949): aliança militar ocidental\n• **Pacto de Varsóvia** (1955): aliança militar socialista"
+    }
+   ]
+  },
+  {
+   "id": "hi074",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais conflitos e crises marcaram a Guerra Fria?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Guerra da Coreia** (1950–1953)\n• **Muro de Berlim** (construído em 1961, derrubado em **1989**)\n• **Crise dos Mísseis** em Cuba (1962): o momento mais perto de uma guerra nuclear\n• **Guerra do Vietnã** (até 1975)\n• **Corrida espacial**: Sputnik (1957), **Gagarin** primeiro homem no espaço (1961), **Apolo 11** na Lua (1969)"
+    }
+   ]
+  },
+  {
+   "id": "hi075",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais revoluções socialistas ocorreram fora da Europa durante a Guerra Fria?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Revolução Chinesa** (1949): **Mao Tsé-Tung** funda a República Popular da China\n• **Revolução Cubana** (1959): **Fidel Castro** e **Che Guevara** derrubam Fulgencio Batista"
+    }
+   ]
+  },
+  {
+   "id": "hi076",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **descolonização** afro-asiática?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A independência das colônias europeias na Ásia e na África após a Segunda Guerra. Ex.: **Índia** (1947), com a resistência pacífica de **Gandhi**; a maior parte da África nas décadas de 1950–60; colônias portuguesas (Angola, Moçambique) em 1975."
+    }
+   ]
+  },
+  {
+   "id": "hi077",
+   "tags": [
+    "contemporânea",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como terminou a **Guerra Fria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com as reformas de **Gorbachev** na URSS (**perestroika** e **glasnost**), a **queda do Muro de Berlim** (1989), a **reunificação alemã** (1990) e o **fim da URSS** (dezembro de 1991). Os EUA ficaram como única superpotência e acelerou-se a **globalização**."
+    }
+   ]
+  },
+  {
+   "id": "hi078",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando e quem comandava a esquadra que chegou ao Brasil?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pedro Álvares Cabral**, em **22 de abril de 1500**, no sul da atual Bahia. O registro está na **Carta de Pero Vaz de Caminha**."
+    }
+   ]
+  },
+  {
+   "id": "hi079",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **período pré-colonial** (1500–1530)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Portugal estava mais interessado no comércio com as Índias. Explorava o **pau-brasil** (tinta vermelha) por meio do **escambo** com os indígenas (troca de trabalho por objetos) e de **feitorias** no litoral."
+    }
+   ]
+  },
+  {
+   "id": "hi080",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram as **capitanias hereditárias** (1534)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Divisão do território em **faixas de terra** entregues a **donatários**, que deviam povoar e explorar a região às próprias custas. A maioria fracassou (custos, ataques, distância); prosperaram **Pernambuco** e **São Vicente**."
+    }
+   ]
+  },
+  {
+   "id": "hi081",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Governo-Geral**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Criado em **1548** para centralizar a administração. O primeiro governador-geral, **Tomé de Sousa**, chegou em **1549** e fundou **Salvador**, a primeira capital. Com ele vieram os primeiros **jesuítas** (Manuel da Nóbrega)."
+    }
+   ]
+  },
+  {
+   "id": "hi082",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionava a economia do **açúcar** (séc. XVI–XVII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sistema de **plantation**: **latifúndio**, **monocultura** voltada à **exportação** e mão de obra **escravizada**. Centro produtivo: o **engenho** (casa-grande, senzala, moenda). Principais áreas: **Pernambuco** e **Bahia**."
+    }
+   ]
+  },
+  {
+   "id": "hi083",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que a escravidão de **africanos** se impôs à de indígenas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **tráfico negreiro** era muito **lucrativo** para comerciantes portugueses e para a Coroa, havia resistência indígena e oposição dos jesuítas à escravização dos nativos, e os indígenas eram dizimados por doenças. Estima-se que cerca de **4 a 5 milhões** de africanos tenham sido trazidos à força ao Brasil."
+    }
+   ]
+  },
+  {
+   "id": "hi084",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram as formas de **resistência** dos africanos escravizados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fugas, **quilombos**, revoltas, sabotagens, preservação da cultura e da religião (candomblé, capoeira).\nO maior quilombo foi **Palmares** (Alagoas), liderado por **Zumbi**, morto em **20 de novembro de 1695** — hoje **Dia da Consciência Negra**."
+    }
+   ]
+  },
+  {
+   "id": "hi085",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **União Ibérica** (1580–1640)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Período em que **Portugal e o Brasil ficaram sob o rei da Espanha**. Consequências: o **Tratado de Tordesilhas perdeu efeito prático**, facilitando a expansão para o interior, e o Brasil passou a ser atacado por inimigos da Espanha, como os **holandeses**."
+    }
+   ]
+  },
+  {
+   "id": "hi086",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como foi a presença **holandesa** no Nordeste?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os holandeses (Companhia das Índias Ocidentais) ocuparam **Pernambuco** de **1630 a 1654**, interessados no açúcar. Destaque para o governo de **Maurício de Nassau** (1637–1644): urbanização de Recife, tolerância religiosa, artistas e cientistas. Foram expulsos na **Insurreição Pernambucana**."
+    }
+   ]
+  },
+  {
+   "id": "hi087",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o papel dos **bandeirantes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Expedições, sobretudo paulistas, que entravam pelo interior em busca de **indígenas para escravizar**, de **metais preciosos** e de escravizados fugidos. Expandiram o território para além de Tordesilhas e encontraram **ouro em Minas Gerais** (fim do séc. XVII). Também destruíram aldeias e quilombos."
+    }
+   ]
+  },
+  {
+   "id": "hi088",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características do **ciclo do ouro** (séc. XVIII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Centro: **Minas Gerais** (também Goiás e Mato Grosso)\n• Forte controle da Coroa: imposto do **quinto** (20%), casas de fundição; a **derrama** cobrava os atrasados à força\n• Urbanização, arte **barroca** (Aleijadinho)\n• A **capital foi transferida de Salvador para o Rio de Janeiro em 1763**"
+    }
+   ]
+  },
+  {
+   "id": "hi089",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre revoltas **nativistas** e **separatistas** no período colonial?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Nativistas**: contestavam abusos da metrópole **sem querer a independência** (Revolta de Beckman, Guerra dos Emboabas, dos Mascates, de Vila Rica/Filipe dos Santos).\n**Separatistas**: queriam **romper com Portugal** (Inconfidência Mineira, Conjuração Baiana)."
+    }
+   ]
+  },
+  {
+   "id": "hi090",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Inconfidência Mineira** (1789)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Movimento da elite mineira, inspirado no Iluminismo e na independência dos EUA, contra a cobrança da **derrama**. Planejava uma república. Foi **denunciado** (Joaquim Silvério dos Reis); **Tiradentes**, o único executado, foi enforcado em **21 de abril de 1792**."
+    }
+   ]
+  },
+  {
+   "id": "hi091",
+   "tags": [
+    "brasil colônia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Conjuração Baiana** (1798)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Também chamada de **Revolta dos Alfaiates**. Teve forte **participação popular** (alfaiates, soldados, escravizados e libertos) e defendia **independência, república e fim da escravidão**. Foi a mais radical das revoltas coloniais; seus líderes populares foram executados."
+    }
+   ]
+  },
+  {
+   "id": "hi092",
+   "tags": [
+    "brasil colônia",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Compare Inconfidência Mineira e Conjuração Baiana."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mineira**: elite, contra impostos, **não** propunha o fim da escravidão.\n**Baiana**: camadas **populares**, propunha **igualdade** e **abolição**.\nAmbas eram separatistas e republicanas, inspiradas no Iluminismo."
+    }
+   ]
+  },
+  {
+   "id": "hi093",
+   "tags": [
+    "brasil joanino",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que a **família real portuguesa** veio para o Brasil em 1808?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para fugir das tropas de **Napoleão**, que invadiram Portugal porque o país não aderiu ao **Bloqueio Continental**. A corte veio escoltada pela **Inglaterra**."
+    }
+   ]
+  },
+  {
+   "id": "hi094",
+   "tags": [
+    "brasil joanino",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais medidas de **D. João** no Brasil?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Abertura dos portos às nações amigas** (1808) — fim do pacto colonial\n• Tratados de 1810 com tarifas favoráveis à **Inglaterra**\n• Criação do **Banco do Brasil**, da **Imprensa Régia**, do Jardim Botânico, escolas de Medicina\n• Elevação do Brasil a **Reino Unido** a Portugal e Algarves (**1815**)"
+    }
+   ]
+  },
+  {
+   "id": "hi095",
+   "tags": [
+    "brasil joanino",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que D. João VI **voltou a Portugal** em 1821?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **Revolução do Porto** (1820), liberal, exigiu a volta do rei e queria **recolonizar** o Brasil. D. João voltou e deixou o filho **D. Pedro** como príncipe regente."
+    }
+   ]
+  },
+  {
+   "id": "hi096",
+   "tags": [
+    "brasil joanino",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram os passos da **Independência do Brasil**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Dia do Fico** (9 de janeiro de 1822): D. Pedro decide ficar contrariando as Cortes portuguesas\n• Decreto do **“Cumpra-se”**: leis portuguesas só valiam com aprovação dele\n• **Grito do Ipiranga** (7 de setembro de 1822)\n• D. Pedro é aclamado imperador (D. Pedro I)"
+    }
+   ]
+  },
+  {
+   "id": "hi097",
+   "tags": [
+    "brasil joanino",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que se diz que a Independência foi **conservadora**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Foi conduzida pela **elite** e pelo próprio herdeiro do trono português: manteve a **monarquia**, a **escravidão**, o latifúndio e a economia exportadora. Houve **guerras de independência** em províncias que resistiram (como a Bahia, até 2 de julho de 1823)."
+    }
+   ]
+  },
+  {
+   "id": "hi098",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características da **Constituição de 1824**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Foi **outorgada** (imposta) por D. Pedro I.\n• **Quatro poderes**: Executivo, Legislativo, Judiciário e o **Poder Moderador** (exclusivo do imperador, acima dos outros)\n• Voto **censitário** (por renda) e indireto\n• **Catolicismo** como religião oficial"
+    }
+   ]
+  },
+  {
+   "id": "hi099",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Confederação do Equador** (1824)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Revolta em **Pernambuco** e outras províncias do Nordeste contra o autoritarismo de D. Pedro I e a Constituição outorgada. Propunha uma república. Foi reprimida; **Frei Caneca** foi executado."
+    }
+   ]
+  },
+  {
+   "id": "hi100",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que **D. Pedro I abdicou** em 1831?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Autoritarismo, derrota na **Guerra da Cisplatina** (1825–1828, que resultou na independência do **Uruguai**), crise econômica, envolvimento com a sucessão portuguesa e desgaste com as elites. Abdicou em **7 de abril de 1831** em favor do filho de 5 anos."
+    }
+   ]
+  },
+  {
+   "id": "hi101",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Período Regencial** (1831–1840)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como D. Pedro II era criança, o Brasil foi governado por **regentes**. Foi uma fase de grande **instabilidade** e de muitas **revoltas provinciais**. Terminou com o **Golpe da Maioridade** (1840), que antecipou a coroação de D. Pedro II aos 14 anos."
+    }
+   ]
+  },
+  {
+   "id": "hi102",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram as principais **revoltas regenciais** e onde ocorreram?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Cabanagem** (1835–1840) — **Pará**: participação popular, indígenas e mestiços\n• **Revolta dos Malês** (1835) — **Salvador**: africanos muçulmanos escravizados\n• **Sabinada** (1837–1838) — **Bahia**\n• **Balaiada** (1838–1841) — **Maranhão**\n• **Farroupilha** (1835–1845) — **Rio Grande do Sul**: a mais longa, liderada por estancieiros"
+    }
+   ]
+  },
+  {
+   "id": "hi103",
+   "tags": [
+    "brasil império",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Associe a revolta ao local: Cabanagem, Farroupilha, Balaiada, Sabinada."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Cabanagem** → Pará\n**Farroupilha** → Rio Grande do Sul\n**Balaiada** → Maranhão\n**Sabinada** → Bahia"
+    }
+   ]
+  },
+  {
+   "id": "hi104",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o “**parlamentarismo às avessas**” do Segundo Reinado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "No modelo inglês, o Parlamento escolhe o primeiro-ministro. No Brasil, **o imperador escolhia o presidente do Conselho de Ministros** (usando o Poder Moderador) e, se a Câmara fosse contrária, podia dissolvê-la. Liberais e conservadores se alternavam no poder."
+    }
+   ]
+  },
+  {
+   "id": "hi105",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual foi o principal produto da economia no **Segundo Reinado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **café**, cultivado primeiro no **Vale do Paraíba** (com mão de obra escravizada) e depois no **Oeste Paulista** (com mais imigrantes e ferrovias). Tornou-se o principal produto de exportação do país."
+    }
+   ]
+  },
+  {
+   "id": "hi106",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Guerra do Paraguai** (1864–1870)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O maior conflito armado da América do Sul: **Tríplice Aliança** (**Brasil, Argentina e Uruguai**) contra o **Paraguai** de **Solano López**, por disputas na região do Prata. O Paraguai foi arrasado. No Brasil, a guerra **fortaleceu o Exército**, aumentou a dívida externa e, mais tarde, contribuiu para a queda da monarquia."
+    }
+   ]
+  },
+  {
+   "id": "hi107",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais foram as **leis abolicionistas**, em ordem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Lei Eusébio de Queirós** (1850): fim do **tráfico** negreiro (pressão inglesa)\n2. **Lei do Ventre Livre** (1871): filhos de escravizadas nasceriam livres\n3. **Lei dos Sexagenários** (1885): libertava os maiores de 60 anos\n4. **Lei Áurea** (**13 de maio de 1888**), assinada pela **Princesa Isabel**: fim da escravidão"
+    }
+   ]
+  },
+  {
+   "id": "hi108",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A abolição garantiu integração aos ex-escravizados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. Não houve indenização, acesso à terra, educação ou trabalho. Os libertos foram marginalizados, e as consequências da escravidão e do racismo permanecem na sociedade brasileira. O Brasil foi o **último país das Américas** a abolir a escravidão."
+    }
+   ]
+  },
+  {
+   "id": "hi109",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que o governo incentivou a **imigração europeia** no século XIX?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para substituir a mão de obra escravizada nas lavouras de café (sistema de **parceria**, depois de **colonato**), e também por uma política de “**branqueamento**” da população, baseada em ideias racistas da época. Vieram sobretudo italianos, portugueses, espanhóis, alemães e, a partir de 1908, japoneses."
+    }
+   ]
+  },
+  {
+   "id": "hi110",
+   "tags": [
+    "brasil império",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais fatores levaram à **Proclamação da República** (1889)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Questão religiosa** (atrito com a Igreja)\n• **Questão militar** (Exército insatisfeito após a Guerra do Paraguai)\n• **Abolição**: fazendeiros escravistas perderam o apoio à monarquia (“republicanos de 13 de maio”)\n• Crescimento do **movimento republicano** (Partido Republicano Paulista, 1873)\nO **Marechal Deodoro da Fonseca** proclamou a República em **15 de novembro de 1889**."
+    }
+   ]
+  },
+  {
+   "id": "hi111",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características da **Constituição de 1891**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Primeira constituição republicana: **presidencialismo**, **federalismo** (estados com autonomia), **três poderes**, separação entre **Igreja e Estado**, voto **aberto** e só para homens alfabetizados maiores de 21 anos."
+    }
+   ]
+  },
+  {
+   "id": "hi112",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **República da Espada** (1889–1894)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os dois primeiros governos, de militares: **Deodoro da Fonseca** e **Floriano Peixoto** (“Marechal de Ferro”), que enfrentou a **Revolta da Armada** e a **Revolução Federalista**."
+    }
+   ]
+  },
+  {
+   "id": "hi113",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foram a **política do café com leite** e a **política dos governadores**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Café com leite**: alternância na presidência entre as elites de **São Paulo** (café) e **Minas Gerais** (leite).\n**Política dos governadores** (criada por Campos Sales): o presidente apoiava os governadores, que garantiam a eleição de deputados aliados."
+    }
+   ]
+  },
+  {
+   "id": "hi114",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que eram o **coronelismo** e o **voto de cabresto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Coronel**: grande proprietário de terras que dominava a política local.\n**Voto de cabresto**: o eleitor votava no candidato do coronel, sob pressão, troca de favores ou ameaça — facilitado pelo **voto aberto**. Fraudes eram comuns."
+    }
+   ]
+  },
+  {
+   "id": "hi115",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite as revoltas da **República Velha** e o que reivindicavam."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Canudos** (1896–1897, BA): comunidade de sertanejos pobres liderada por **Antônio Conselheiro**, massacrada pelo Exército (*Os Sertões*, Euclides da Cunha)\n• **Revolta da Vacina** (1904, RJ): contra a vacinação obrigatória e as reformas urbanas que expulsaram pobres do centro\n• **Revolta da Chibata** (1910, RJ): marinheiros liderados por **João Cândido** contra os castigos físicos\n• **Contestado** (1912–1916, PR/SC): disputa de terras e messianismo"
+    }
+   ]
+  },
+  {
+   "id": "hi116",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **tenentismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Movimento de **jovens oficiais** do Exército (anos 1920) contra as oligarquias, a corrupção e o voto de cabresto. Ações: **Revolta dos 18 do Forte de Copacabana** (1922) e a **Coluna Prestes** (1925–1927), que percorreu cerca de 25 mil km pelo interior."
+    }
+   ]
+  },
+  {
+   "id": "hi117",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Semana de Arte Moderna** de 1922?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Evento em **São Paulo**, em fevereiro de 1922, que lançou o **Modernismo** brasileiro: rompimento com padrões acadêmicos europeus e valorização da **cultura nacional**. Nomes: **Mário de Andrade**, **Oswald de Andrade**, **Anita Malfatti**, Villa-Lobos, Di Cavalcanti."
+    }
+   ]
+  },
+  {
+   "id": "hi118",
+   "tags": [
+    "república velha",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que levou à **Revolução de 1930**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **crise de 1929** (queda do preço do café), o rompimento do café com leite (Washington Luís indicou outro paulista, Júlio Prestes) e o assassinato de **João Pessoa**, vice na chapa de **Getúlio Vargas** (Aliança Liberal). Um movimento armado impediu a posse de Júlio Prestes e levou **Vargas** ao poder."
+    }
+   ]
+  },
+  {
+   "id": "hi119",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as fases da **Era Vargas** (1930–1945)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Governo Provisório** (1930–1934)\n2. **Governo Constitucional** (1934–1937)\n3. **Estado Novo** (1937–1945): ditadura"
+    }
+   ]
+  },
+  {
+   "id": "hi120",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Revolução Constitucionalista** de 1932?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Revolta de **São Paulo** contra o governo provisório, exigindo uma **nova constituição** e a autonomia do estado. Os paulistas foram derrotados militarmente, mas Vargas convocou a Constituinte, que resultou na **Constituição de 1934**."
+    }
+   ]
+  },
+  {
+   "id": "hi121",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando as mulheres conquistaram o **direito ao voto** no Brasil?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com o **Código Eleitoral de 1932**, confirmado pela **Constituição de 1934**, que também criou o **voto secreto** e a Justiça Eleitoral."
+    }
+   ]
+  },
+  {
+   "id": "hi122",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi a **Intentona Comunista** (1935)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Levante militar organizado pela **Aliança Nacional Libertadora** e pelo PCB (Luís Carlos Prestes) contra Vargas. Fracassou e serviu de pretexto para a repressão e, mais tarde, para o golpe do Estado Novo (com o falso **Plano Cohen**)."
+    }
+   ]
+  },
+  {
+   "id": "hi123",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características do **Estado Novo** (1937–1945)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ditadura**: Congresso fechado, nova Constituição (“**Polaca**”), censura (**DIP**), perseguição a opositores, propaganda e culto ao líder (“pai dos pobres”). Ao mesmo tempo, **industrialização** e **leis trabalhistas**."
+    }
+   ]
+  },
+  {
+   "id": "hi124",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais medidas **trabalhistas e econômicas** de Vargas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **CLT** — Consolidação das Leis do Trabalho (**1943**): salário mínimo, férias, jornada de 8 horas, carteira de trabalho\n• Sindicatos ligados ao Estado\n• Indústria de base: **CSN** (siderurgia, Volta Redonda), Vale do Rio Doce\n• **Petrobras** (**1953**, já no segundo governo, com a campanha “**O petróleo é nosso**”)"
+    }
+   ]
+  },
+  {
+   "id": "hi125",
+   "tags": [
+    "era vargas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como terminou o Estado Novo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A participação do Brasil na Segunda Guerra **ao lado das democracias** contra o nazifascismo deixou evidente a contradição de uma ditadura no país. Cresceram as pressões e Vargas foi **deposto pelos militares em outubro de 1945**."
+    }
+   ]
+  },
+  {
+   "id": "hi126",
+   "tags": [
+    "república 1946-64",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como terminou o **segundo governo Vargas** (1951–1954)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Eleito pelo voto em 1950, Vargas adotou o **nacionalismo econômico** (Petrobras). Pressionado por uma grave crise política (atentado contra Carlos Lacerda), **suicidou-se em 24 de agosto de 1954**, deixando a **carta-testamento** (“Saio da vida para entrar na história”)."
+    }
+   ]
+  },
+  {
+   "id": "hi127",
+   "tags": [
+    "república 1946-64",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as marcas do governo **Juscelino Kubitschek** (1956–1961)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Plano de Metas** (“**50 anos em 5**”): energia, transportes, indústria — com entrada de **capital estrangeiro** e da **indústria automobilística**. Construção de **Brasília**, inaugurada em **21 de abril de 1960**. Também aumento da inflação e da dívida externa."
+    }
+   ]
+  },
+  {
+   "id": "hi128",
+   "tags": [
+    "república 1946-64",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que aconteceu após a **renúncia de Jânio Quadros** (1961)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Jânio renunciou em agosto de 1961, após 7 meses. Os militares resistiram à posse do vice, **João Goulart (Jango)**. A solução foi o **parlamentarismo** (1961–1963), que reduziu os poderes de Jango; um **plebiscito** em 1963 devolveu o **presidencialismo**."
+    }
+   ]
+  },
+  {
+   "id": "hi129",
+   "tags": [
+    "república 1946-64",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que ocorreu o **golpe de 1964**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Jango defendia as **Reformas de Base** (agrária, urbana, educacional, eleitoral), o que gerou oposição de setores militares, empresariais, de parte da Igreja e da classe média, num contexto de Guerra Fria e com apoio dos **EUA**. Em **31 de março / 1º de abril de 1964**, os militares derrubaram Jango."
+    }
+   ]
+  },
+  {
+   "id": "hi130",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem foram os presidentes da **Ditadura Militar** (1964–1985)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Castelo Branco** (1964–1967)\n2. **Costa e Silva** (1967–1969)\n3. **Médici** (1969–1974)\n4. **Geisel** (1974–1979)\n5. **Figueiredo** (1979–1985)"
+    }
+   ]
+  },
+  {
+   "id": "hi131",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que eram os **Atos Institucionais**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Decretos com força de lei usados pelo regime para se legitimar e ampliar seus poderes: cassar mandatos, suspender direitos políticos, tornar as eleições **indiretas** e impor o **bipartidarismo** (ARENA × MDB)."
+    }
+   ]
+  },
+  {
+   "id": "hi132",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **AI-5** (13 de dezembro de 1968)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O mais duro dos atos: permitiu **fechar o Congresso**, cassar mandatos, suspender o **habeas corpus** para crimes políticos e intensificar a **censura**. Abriu os “**anos de chumbo**”, com prisões, **tortura**, mortes e desaparecimentos de opositores."
+    }
+   ]
+  },
+  {
+   "id": "hi133",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o “**milagre econômico**” (1968–1973)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Período de forte crescimento do PIB (acima de 10% ao ano), com grandes obras e crédito externo. Teve custo alto: **concentração de renda**, arrocho salarial e aumento da **dívida externa**, que pesou na crise posterior (crise do petróleo)."
+    }
+   ]
+  },
+  {
+   "id": "hi134",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como foi a **abertura política**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Iniciada por **Geisel** (abertura “**lenta, gradual e segura**”) e continuada por **Figueiredo**:\n• **Lei da Anistia** (1979)\n• Volta do **pluripartidarismo** (1979)\n• Movimento das **Diretas Já** (1983–1984), que pedia eleição direta para presidente; a emenda **Dante de Oliveira** foi **rejeitada** pelo Congresso"
+    }
+   ]
+  },
+  {
+   "id": "hi135",
+   "tags": [
+    "ditadura militar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como terminou a Ditadura Militar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em **1985**, o Colégio Eleitoral (eleição **indireta**) escolheu **Tancredo Neves**. Ele adoeceu e morreu antes de tomar posse, e assumiu o vice, **José Sarney** — primeiro presidente civil desde 1964."
+    }
+   ]
+  },
+  {
+   "id": "hi136",
+   "tags": [
+    "nova república",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais marcas da **Constituição de 1988**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Promulgada em **5 de outubro de 1988**, apelidada de “**Constituição Cidadã**”: amplos **direitos sociais** e individuais, voto **facultativo para analfabetos e jovens de 16 e 17 anos**, criação do **SUS**, **racismo como crime inafiançável**, eleições diretas em todos os níveis."
+    }
+   ]
+  },
+  {
+   "id": "hi137",
+   "tags": [
+    "nova república",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem foi o primeiro presidente eleito pelo voto direto após a ditadura e como terminou seu governo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fernando Collor** (eleito em **1989**). Após denúncias de corrupção e o movimento dos “**caras-pintadas**”, sofreu **processo de impeachment** e **renunciou em 1992**, assumindo o vice **Itamar Franco**."
+    }
+   ]
+  },
+  {
+   "id": "hi138",
+   "tags": [
+    "nova república",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que foi o **Plano Real** (1994)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Plano econômico lançado no governo **Itamar Franco**, com **Fernando Henrique Cardoso** como ministro da Fazenda, que criou a moeda **real** e **controlou a hiperinflação**. FHC foi eleito presidente em 1994 e reeleito em 1998."
+    }
+   ]
+  },
+  {
+   "id": "hi139",
+   "tags": [
+    "nova república",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Coloque em ordem: Lei Áurea; Independência; Proclamação da República; Constituição de 1988; Estado Novo; AI-5."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Independência** (1822)\n2. **Lei Áurea** (1888)\n3. **Proclamação da República** (1889)\n4. **Estado Novo** (1937)\n5. **AI-5** (1968)\n6. **Constituição de 1988**"
+    }
+   ]
+  },
+  {
+   "id": "hi140",
+   "tags": [
+    "nova república",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantas constituições o Brasil já teve? Cite os anos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sete**: **1824** (Império), **1891**, **1934**, **1937** (Estado Novo), **1946**, **1967** (ditadura; muito alterada em 1969) e **1988** (atual)."
+    }
+   ]
+  }
+ ]
+}

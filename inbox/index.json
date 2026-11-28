@@ -26,6 +26,15 @@
       "section": "Conhecimentos gerais",
       "cards": 168,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "historia-geral-brasil",
+      "version": 1,
+      "file": "inbox/historia-geral-brasil.json",
+      "title": "História — Geral e do Brasil",
+      "section": "Conhecimentos gerais",
+      "cards": 140,
+      "updated": "2026-11-28"
     }
   ]
 }
