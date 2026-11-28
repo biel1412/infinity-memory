@@ -656,7 +656,6 @@
       <div class="add-row">
         <button data-add="text"><span class="ai">📝</span>Texto</button>
         <button data-add="image"><span class="ai">🖼️</span>Imagem</button>
-        <button data-add="audio"><span class="ai">🎙️</span>Áudio</button>
         <button data-add="code"><span class="ai">⌨️</span>Código</button>
       </div>
       <p class="md-hint">Formatação: <code>**negrito**</code> <code>*itálico*</code> <code>==destaque==</code> <code>\`código\`</code>. No computador, cole imagens com Ctrl+V.</p>
@@ -751,16 +750,6 @@
       });
       return;
     }
-    if (type === 'audio') {
-      const canRec = navigator.mediaDevices && window.MediaRecorder;
-      sheet(`<h3>Adicionar áudio</h3><p>Grave a pronúncia, um trecho de música, uma explicação…</p>
-        ${canRec ? `<div class="rec" id="rec"><button class="rec-btn" id="rec-btn" aria-label="Gravar"><span></span></button>
-          <div class="rec-t"><b id="rec-time">0:00</b><span id="rec-msg">Toque para gravar</span></div><div class="wave" id="wave">${'<i></i>'.repeat(14)}</div></div>` : '<p>Gravação não disponível neste navegador.</p>'}
-        <button class="btn btn-ghost btn-block" id="aud-file" style="margin-top:16px">📁 Escolher arquivo de áudio</button>`, (el, close) => {
-        $('#aud-file', el).onclick = () => { close(); const i = $('#file-audio'); i.value = ''; i.click(); };
-        if (canRec) recorder(el, close);
-      });
-    }
   }
   async function addImageBlob(blob) {
     try {
@@ -769,42 +758,6 @@
       state.draft[state.side].push({ type: 'image', mediaId: id }); render(true);
     } catch { toast('Não foi possível usar essa imagem'); }
   }
-  async function addAudioBlob(blob) {
-    if (blob.size > 25 * 1024 * 1024) return toast('Áudio muito grande (máx. 25 MB)');
-    const id = await saveMedia(blob);
-    state.draft[state.side].push({ type: 'audio', mediaId: id }); render(true);
-  }
-  function recorder(el, close) {
-    let rec, chunks = [], stream, t0, timer, raf, ctx, analyser;
-    const btn = $('#rec-btn', el), box = $('#rec', el), bars = $$('#wave i', el);
-    const stopAll = () => { clearInterval(timer); cancelAnimationFrame(raf); stream && stream.getTracks().forEach((t) => t.stop()); ctx && ctx.close().catch(() => {}); };
-    $('.sheet-backdrop').onclick = () => { if (rec && rec.state === 'recording') { rec.onstop = null; rec.stop(); } stopAll(); close(); };
-    btn.onclick = async () => {
-      if (rec && rec.state === 'recording') { rec.stop(); return; }
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
-      catch { toast('Permita o uso do microfone para gravar', 3500); return; }
-      const mime = ['audio/mp4;codecs=mp4a.40.2', 'audio/mp4', 'audio/aac', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg'].find((m) => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m)) || '';
-      rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
-      chunks = [];
-      rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
-      rec.onstop = async () => {
-        stopAll();
-        const blob = new Blob(chunks, { type: rec.mimeType || mime || 'audio/webm' });
-        close();
-        if (blob.size) await addAudioBlob(blob);
-      };
-      rec.start(250); t0 = Date.now(); box.classList.add('on'); $('#rec-msg', el).textContent = 'Gravando… toque para parar';
-      timer = setInterval(() => { const s = (Date.now() - t0) / 1000; $('#rec-time', el).textContent = fmtTime(s); if (s > 300) rec.stop(); }, 200);
-      try {
-        ctx = new (window.AudioContext || window.webkitAudioContext)(); analyser = ctx.createAnalyser(); analyser.fftSize = 64;
-        ctx.createMediaStreamSource(stream).connect(analyser);
-        const data = new Uint8Array(analyser.frequencyBinCount);
-        const loop = () => { analyser.getByteFrequencyData(data); bars.forEach((b, i) => { b.style.height = Math.max(12, (data[i + 2] / 255) * 100) + '%'; }); raf = requestAnimationFrame(loop); };
-        loop();
-      } catch {}
-    };
-  }
-
   // ---------- estudo ----------
   function viewStudy() {
     const S = state.session; if (!S) return '';
@@ -1000,13 +953,13 @@
       <div class="menu">
         <div><span class="mi">🎨</span><span class="mt">Tema</span><select class="input" id="s-theme" style="width:auto;min-height:38px;padding:6px 34px 6px 12px">${[['dark', 'Escuro'], ['light', 'Claro'], ['auto', 'Automático']].map(([k, v]) => `<option value="${k}" ${s.theme === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
         <div><span class="mi">🆕</span><span class="mt">Cards novos por dia<small>Padrão para todos os baralhos</small></span><span class="stepper"><button data-step="-5">−</button><b id="s-new">${s.newPerDay}</b><button data-step="5">+</button></span></div>
-        <label><span class="mi">🔊</span><span class="mt">Tocar áudio automaticamente<small>Ao mostrar a frente e o verso</small></span><span class="switch"><input type="checkbox" id="s-auto" ${s.autoplay ? 'checked' : ''}><span></span></span></label>
         <label><span class="mi">🗣️</span><span class="mt">Botão de ouvir o texto<small>Leitura em voz alta no idioma do baralho</small></span><span class="switch"><input type="checkbox" id="s-tts" ${s.tts ? 'checked' : ''}><span></span></span></label>
       </div>
       <div class="section-head"><h2>Dados</h2></div>
       <div class="menu">
         <button id="s-export"><span class="mi">💾</span><span class="mt">Exportar backup<small>Tudo, incluindo imagens e áudios</small></span><span class="chev">›</span></button>
         <button id="s-import"><span class="mi">📥</span><span class="mt">Importar<small>Backup .json ou planilha .csv/.tsv/.txt</small></span><span class="chev">›</span></button>
+        <button id="s-inbox"><span class="mi">📬</span><span class="mt">Buscar baralhos do Claude<small>Novos baralhos chegam sozinhos ao abrir o app</small></span><span class="chev">›</span></button>
         <button id="s-demo"><span class="mi">✨</span><span class="mt">Adicionar baralhos de exemplo<small>Inglês, JavaScript e capitais</small></span><span class="chev">›</span></button>
         <button id="s-wipe" style="color:var(--red)"><span class="mi">🗑️</span><span class="mt">Apagar tudo</span><span class="chev">›</span></button>
       </div>
@@ -1021,11 +974,11 @@
   function bindSettings() {
     $('#s-theme').onchange = (e) => { state.settings.theme = e.target.value; saveSettings(); applyTheme(); };
     $$('[data-step]').forEach((b) => b.onclick = () => { state.settings.newPerDay = Math.max(0, Math.min(500, state.settings.newPerDay + +b.dataset.step)); $('#s-new').textContent = state.settings.newPerDay; saveSettings(); });
-    $('#s-auto').onchange = (e) => { state.settings.autoplay = e.target.checked; saveSettings(); };
     $('#s-tts').onchange = (e) => { state.settings.tts = e.target.checked; saveSettings(); };
     $('#s-export').onclick = exportBackup;
     $('#s-import').onclick = () => { const i = $('#file-import'); i.value = ''; i.click(); };
     $('#s-demo').onclick = loadDemo;
+    $('#s-inbox').onclick = () => syncInbox({ manual: true });
     $('#s-wipe').onclick = async () => {
       if (!(await confirmSheet('Apagar tudo?', 'Todos os baralhos, cards, mídias e o histórico serão apagados deste aparelho. Exporte um backup antes se quiser guardar.', 'Apagar tudo'))) return;
       for (const s of ['decks', 'cards', 'logs', 'media']) await DB.clear(s);
@@ -1140,6 +1093,95 @@
     try { bind && bind(); } catch (e) { console.error(e); }
   }
 
+  // =========================================================
+  // CAIXA DE ENTRADA — baralhos criados pelo Claude
+  // O Claude publica pacotes em inbox/ no repositório; o app importa sozinho.
+  // Só entram cards nunca vistos neste aparelho: apagados não voltam e o
+  // progresso dos existentes não é tocado.
+  // =========================================================
+  let inboxBusy = false, inboxLast = 0;
+  async function syncInbox({ manual = false } = {}) {
+    if (inboxBusy || (!manual && Date.now() - inboxLast < 3 * MIN)) return;
+    inboxBusy = true; inboxLast = Date.now();
+    try {
+      const res = await fetch('inbox/index.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) { if (manual) toast('Nenhum baralho novo'); return; }
+      const index = await res.json();
+      const known = await DB.getMeta('inbox', {});           // packId -> { version, deckId }
+      const seen = new Set(await DB.getMeta('inboxSeen', [])); // cards já recebidos
+      const news = [];
+      for (const entry of index.packs || []) {
+        const k = known[entry.id];
+        if (k && k.version >= entry.version && deckOf(k.deckId)) continue;
+        if (k && k.version >= entry.version && !deckOf(k.deckId)) continue; // baralho apagado pelo usuário
+        const pr = await fetch(entry.file + '?v=' + entry.version, { cache: 'no-store' });
+        if (!pr.ok) continue;
+        const pack = await pr.json();
+        // seção (por nome)
+        let sec = null;
+        if (pack.section && pack.section.name) {
+          sec = state.sections.find((x) => x.name.trim().toLowerCase() === pack.section.name.trim().toLowerCase());
+          if (!sec) {
+            sec = { id: 'sec_' + uid(), name: pack.section.name, emoji: pack.section.emoji || '🗂️', color: pack.section.color ?? 0, createdAt: Date.now(), order: Date.now(), collapsed: false };
+            state.sections.push(sec); await saveSections();
+          }
+        }
+        // baralho
+        let deck = k && deckOf(k.deckId);
+        if (!deck) deck = state.decks.find((d) => d.packId === pack.id);
+        if (!deck) {
+          const D = pack.deck || {};
+          deck = { id: 'd_' + uid(), name: D.name || pack.id, emoji: D.emoji || '📚', color: D.color ?? 0, ttsLang: D.ttsLang || 'pt-BR', newPerDay: D.newPerDay ?? null, createdAt: Date.now(), sectionId: sec ? sec.id : null, packId: pack.id };
+          state.decks.push(deck); await DB.put('decks', deck);
+        }
+        // cards novos, na ordem do pacote (do básico ao avançado)
+        const base = Date.now();
+        const add = [];
+        for (const [i, c] of (pack.cards || []).entries()) {
+          const key = pack.id + ':' + c.id;
+          const cid = 'c_' + pack.id + '_' + c.id;
+          if (seen.has(key) || cardById(cid)) { seen.add(key); continue; }
+          const front = await importBlocks(c.front), back = await importBlocks(c.back || []);
+          if (!front.length) continue;
+          const card = newCard(deck.id, front, back, base + i);
+          card.id = cid; card.order = (pack.orderBase || 0) + i; card.tags = c.tags || [];
+          add.push(card); seen.add(key);
+        }
+        if (add.length) { await DB.putMany('cards', add); state.cards.push(...add); }
+        known[pack.id] = { version: entry.version, deckId: deck.id };
+        if (add.length) news.push({ deck, n: add.length, isNew: !k });
+      }
+      await DB.setMeta('inbox', known);
+      await DB.setMeta('inboxSeen', [...seen]);
+      if (news.length) {
+        render(true);
+        const n = news[0];
+        sheet(`<div style="text-align:center"><div style="width:120px;margin:4px auto 6px">${infinity(120, 60, 'gin')}</div>
+          <h3>${news.length > 1 ? 'Novos baralhos chegaram!' : n.isNew ? 'Novo baralho chegou!' : 'Novos cards chegaram!'}</h3>
+          <p>${news.map((x) => `${x.deck.emoji} <b>${esc(x.deck.name)}</b> — ${plural(x.n, 'card novo', 'cards novos')}`).join('<br>')}</p></div>
+          <a class="btn btn-primary btn-block" href="#/baralho/${n.deck.id}" data-c>Ver ${news.length > 1 ? 'o primeiro' : 'baralho'}</a>
+          <button class="btn btn-ghost btn-block" data-c>Depois</button>`, (el, close) => { $$('[data-c]', el).forEach((b) => b.addEventListener('click', close)); });
+        confetti();
+      } else if (manual) toast('Você já tem todos os baralhos ✓');
+    } catch (e) {
+      console.warn('inbox', e);
+      if (manual) toast('Sem conexão para buscar baralhos');
+    } finally { inboxBusy = false; }
+  }
+  // blocos do pacote → blocos do app (imagens por URL viram mídia local)
+  async function importBlocks(list) {
+    const out = [];
+    for (const b of list || []) {
+      if (typeof b === 'string') { out.push({ type: 'text', text: b }); continue; }
+      if (b.type === 'text' && b.text) out.push({ type: 'text', text: b.text });
+      else if (b.type === 'code' && b.code) out.push({ type: 'code', lang: Highlight.LANGS[b.lang] ? b.lang : 'text', code: b.code });
+      else if (b.type === 'image' && b.src) {
+        try { const r = await fetch(b.src); if (r.ok) out.push({ type: 'image', mediaId: await saveMedia(await r.blob()) }); } catch {}
+      }
+    }
+    return out;
+  }
+
   async function loadAll() {
     [state.decks, state.cards, state.logs] = await Promise.all([DB.all('decks'), DB.all('cards'), DB.all('logs')]);
     state.decks.sort((a, b) => a.createdAt - b.createdAt);
@@ -1154,7 +1196,6 @@
     $('#fab').onclick = fab;
     $('#file-image').onchange = (e) => e.target.files[0] && addImageBlob(e.target.files[0]);
     $('#file-camera').onchange = (e) => e.target.files[0] && addImageBlob(e.target.files[0]);
-    $('#file-audio').onchange = (e) => e.target.files[0] && addAudioBlob(e.target.files[0]);
     $('#file-import').onchange = (e) => e.target.files[0] && importFile(e.target.files[0]);
     document.addEventListener('paste', (e) => {
       if (!state.draft) return;
@@ -1165,6 +1206,8 @@
     if ('speechSynthesis' in window) speechSynthesis.getVoices();
     render();
     setTimeout(cleanupMedia, 4000);
+    syncInbox();
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncInbox(); });
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
     if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
   }

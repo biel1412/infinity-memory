@@ -1,0 +1,13 @@
+{
+  "packs": [
+    {
+      "id": "csharp-completo",
+      "version": 1,
+      "file": "inbox/csharp-completo.json",
+      "title": "C# — do básico ao avançado",
+      "section": "Programação",
+      "cards": 191,
+      "updated": "2026-11-28"
+    }
+  ]
+}

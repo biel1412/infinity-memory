@@ -221,7 +221,7 @@ select.input option { background: var(--solid); color: var(--text); }
 .blk .code-ta { font-family: var(--mono); font-size: 14px; background: var(--code-bg); color: #E6E6F0; border-radius: 12px; padding: 12px; min-height: 120px; white-space: pre; overflow-x: auto; tab-size: 2; }
 .blk .lang { height: 32px; min-height: 0; padding: 0 30px 0 10px; font-size: 13px; width: auto; border-radius: 10px; text-transform: none; letter-spacing: 0; background-size: 14px; background-position: right 8px center; }
 .blk img { width: 100%; border-radius: 12px; display: block; max-height: 340px; object-fit: contain; background: rgba(0,0,0,.2); }
-.add-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+.add-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
 .add-row button { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 12px 4px; border-radius: 16px; border: 1.5px dashed var(--border); color: var(--muted); font-size: 12.5px; font-weight: 600; }
 .add-row button:active { background: var(--surface); }
 .add-row .ai { font-size: 22px; }

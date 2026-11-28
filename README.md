@@ -4,13 +4,16 @@ Flashcards com **repetição espaçada** (no estilo do Anki), mais visual, moder
 
 **Abrir o app:** https://biel1412.github.io/infinity-memory/
 
+## Baralhos criados pelo Claude
+
+Peça um baralho ao Claude (“crie um baralho de X na seção Y”). Ele publica o pacote em `inbox/` e o app importa sozinho ao abrir: cria a seção, o baralho e os cards, sem mexer no seu progresso. Detalhes do formato em `CLAUDE.md`.
+
 ## O que dá para colocar num card
 
 Cada lado (frente e verso) aceita vários blocos, na ordem que você quiser:
 
 - 📝 **Texto**: com `**negrito**`, `*itálico*`, `==destaque==` e `` `código` ``, além de um botão para **ouvir em voz alta** no idioma do baralho
 - 🖼️ **Imagem**: câmera, galeria ou colar (Ctrl+V no computador); toque para ampliar
-- 🎙️ **Áudio**: gravado na hora (com visualização da onda) ou enviado como arquivo; pode tocar sozinho ao aparecer
 - ⌨️ **Código**: realce de sintaxe para JavaScript, TypeScript, Python, Java, Kotlin, C/C++, C#, Go, Rust, PHP, SQL, HTML, CSS, Bash e JSON, com números de linha e botão de copiar
 
 ## Estudo
