@@ -8,6 +8,15 @@
       "section": "Programação",
       "cards": 191,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "lei-11101-rj-falencia",
+      "version": 1,
+      "file": "inbox/lei-11101-rj-falencia.json",
+      "title": "Recuperação Judicial e Falência (Lei 11.101/05)",
+      "section": "Direito",
+      "cards": 260,
+      "updated": "2026-11-28"
     }
   ]
 }

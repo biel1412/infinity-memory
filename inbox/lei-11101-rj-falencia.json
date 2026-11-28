@@ -1,0 +1,4697 @@
+{
+ "id": "lei-11101-rj-falencia",
+ "version": 1,
+ "section": {
+  "name": "Direito",
+  "emoji": "⚖️",
+  "color": 6
+ },
+ "deck": {
+  "name": "Recuperação Judicial e Falência (Lei 11.101/05)",
+  "emoji": "⚖️",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "rj001",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **três institutos** regulados pela Lei 11.101/2005 e para quem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Recuperação judicial**, **recuperação extrajudicial** e **falência**, aplicáveis ao **empresário** e à **sociedade empresária** (o “devedor”)."
+    }
+   ]
+  },
+  {
+   "id": "rj002",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem **não** se submete à Lei 11.101/2005 (art. 2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Empresa pública** e **sociedade de economia mista**;\n• **Instituição financeira** pública ou privada, **cooperativa de crédito**, **consórcio**, **entidade de previdência complementar**, **operadora de plano de saúde**, **seguradora**, **sociedade de capitalização** e entidades equiparadas."
+    }
+   ]
+  },
+  {
+   "id": "rj003",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cooperativa médica operadora de plano de saúde pode pedir recuperação judicial? (art. 6º, § 13)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, não está vedada. Mas os **atos cooperativos** praticados com os cooperados **não se sujeitam** à RJ."
+    }
+   ]
+  },
+  {
+   "id": "rj004",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o juízo **competente** para a RJ, a falência e a homologação da recuperação extrajudicial (art. 3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juízo do local do **principal estabelecimento** do devedor, ou da **filial** de empresa com sede **fora do Brasil**."
+    }
+   ]
+  },
+  {
+   "id": "rj005",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que gera **prevenção** do juízo (art. 6º, § 8º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **distribuição** do pedido de falência ou de RJ, ou a **homologação** de recuperação extrajudicial. Ela previne a jurisdição para qualquer outro pedido desses tipos relativo ao mesmo devedor."
+    }
+   ]
+  },
+  {
+   "id": "rj006",
+   "tags": [
+    "visão geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais obrigações **não são exigíveis** na RJ e na falência (art. 5º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "I – obrigações a **título gratuito**;\nII – **despesas dos credores** para participar do processo, salvo custas de litígio com o devedor."
+    }
+   ]
+  },
+  {
+   "id": "rj007",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os efeitos do **deferimento da RJ** ou da **decretação da falência** (art. 6º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Suspensão da **prescrição** das obrigações sujeitas;\n• Suspensão das **execuções** contra o devedor, inclusive dos credores particulares do **sócio solidário**;\n• **Proibição** de retenção, arresto, penhora, sequestro, busca e apreensão e qualquer constrição sobre bens do devedor por créditos sujeitos."
+    }
+   ]
+  },
+  {
+   "id": "rj008",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a duração do **stay period** na RJ (art. 6º, § 4º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**180 dias** contados do **deferimento do processamento**, prorrogável **por igual período, uma única vez**, em caráter **excepcional**, se o devedor **não concorreu** para a demora."
+    }
+   ]
+  },
+  {
+   "id": "rj009",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece se o stay period terminar **sem votação do plano** (art. 6º, § 4º-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os **credores** podem apresentar **plano alternativo em 30 dias**. Se apresentarem, o stay dura **mais 180 dias**; se não apresentarem, o stay **acaba**."
+    }
+   ]
+  },
+  {
+   "id": "rj010",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais ações **continuam andando** apesar da suspensão do art. 6º?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Ações que demandam **quantia ilíquida** (§ 1º);\n• Ações **trabalhistas**, na Justiça do Trabalho, até a apuração do crédito (§ 2º);\n• **Execuções fiscais** (§ 7º-B);\n• **Arbitragem** (§ 9º)."
+    }
+   ]
+  },
+  {
+   "id": "rj011",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Nas **execuções fiscais**, o que o juízo da RJ pode fazer (art. 6º, § 7º-B)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Apenas determinar a **substituição** de constrição sobre **bens de capital essenciais**. A execução fiscal **não se suspende**."
+    }
+   ]
+  },
+  {
+   "id": "rj012",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E quanto aos **credores não sujeitos** do art. 49, §§ 3º e 4º, durante o stay (art. 6º, § 7º-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juízo da RJ pode **suspender** constrição sobre **bens de capital essenciais** durante o stay period."
+    }
+   ]
+  },
+  {
+   "id": "rj013",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A **arbitragem** é suspensa pela RJ ou falência (art. 6º, § 9º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** é suspensa nem impedida, e o **administrador judicial não pode recusar** a convenção arbitral."
+    }
+   ]
+  },
+  {
+   "id": "rj014",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Pode o devedor **distribuir lucros ou dividendos** durante a RJ (art. 6º-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, até a **aprovação do plano**, sob pena do **crime do art. 168** (fraude a credores)."
+    }
+   ]
+  },
+  {
+   "id": "rj015",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz o **art. 6º-C** sobre terceiros?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **vedado responsabilizar terceiros** pelo **mero inadimplemento** do devedor, **salvo garantias reais e fidejussórias**."
+    }
+   ]
+  },
+  {
+   "id": "rj016",
+   "tags": [
+    "efeitos (art. 6º)"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O juiz pode **antecipar** os efeitos do deferimento do processamento (art. 6º, § 12)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, por meio de **tutela de urgência**."
+    }
+   ]
+  },
+  {
+   "id": "rj017",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Publicado o edital com a relação do devedor, qual o prazo para **habilitações ou divergências** e perante quem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**15 dias**, perante o **administrador judicial** (fase **administrativa**)."
+    }
+   ]
+  },
+  {
+   "id": "rj018",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Em quanto tempo o AJ publica **sua relação de credores**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**45 dias**."
+    }
+   ]
+  },
+  {
+   "id": "rj019",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo e quem pode **impugnar** a relação do AJ perante o juiz?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**10 dias**: o **Comitê**, **qualquer credor**, o **devedor**, seus **sócios** ou o **MP** (fase **judicial**)."
+    }
+   ]
+  },
+  {
+   "id": "rj020",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a sequência de prazos após a **impugnação** de um crédito?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O credor impugnado **contesta em 5 dias** → devedor e Comitê falam em **5 dias** → o AJ dá **parecer em 5 dias**."
+    }
+   ]
+  },
+  {
+   "id": "rj021",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece se **não houver impugnações** à relação do AJ? E qual o recurso da decisão sobre impugnação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juiz **homologa** a relação do AJ como **quadro-geral de credores (QGC)**. Da decisão sobre impugnação cabe **agravo**."
+    }
+   ]
+  },
+  {
+   "id": "rj022",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Habilitação **retardatária na RJ**: o credor vota na AGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, salvo o **credor trabalhista**."
+    }
+   ]
+  },
+  {
+   "id": "rj023",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Habilitação **retardatária na falência**: quais as consequências?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Perde os rateios** já feitos, **paga custas** e **não recebe acessórios** do período de atraso. Pode pedir **reserva**."
+    }
+   ]
+  },
+  {
+   "id": "rj024",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é processada a habilitação retardatária **antes** e **depois** da homologação do QGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Antes**: como **impugnação**.\n**Depois**: por **ação de retificação** (procedimento comum)."
+    }
+   ]
+  },
+  {
+   "id": "rj025",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na falência, qual o **prazo máximo** para habilitar crédito ou pedir reserva (art. 10, § 10)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**3 anos** da **sentença de falência**, sob pena de **decadência**."
+    }
+   ]
+  },
+  {
+   "id": "rj026",
+   "tags": [
+    "verificação de créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a ação do **art. 19**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até o **encerramento** do processo, **AJ, Comitê, credor ou MP** podem pedir **exclusão, reclassificação ou retificação** de crédito por **falsidade, dolo, simulação, fraude, erro essencial ou documento ignorado**."
+    }
+   ]
+  },
+  {
+   "id": "rj027",
+   "tags": [
+    "conciliação e mediação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Conciliação e mediação (arts. 20-A a 20-D) suspendem prazos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, salvo **acordo** ou **decisão judicial**. Devem ser incentivadas em qualquer grau de jurisdição."
+    }
+   ]
+  },
+  {
+   "id": "rj028",
+   "tags": [
+    "conciliação e mediação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Sobre o que é **vedada** a conciliação/mediação na lei?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sobre a **natureza jurídica** e a **classificação de créditos** e sobre **critérios de votação** na AGC."
+    }
+   ]
+  },
+  {
+   "id": "rj029",
+   "tags": [
+    "conciliação e mediação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **mediação antecedente** e quanto tempo pode suspender execuções?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A empresa pode obter **cautelar** que suspende execuções por **até 60 dias** (Cejusc). Esse período é **descontado do stay** do art. 6º."
+    }
+   ]
+  },
+  {
+   "id": "rj030",
+   "tags": [
+    "conciliação e mediação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Se a RJ for pedida em até **360 dias** do acordo pré-processual, o que acontece com o credor?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ele **recupera seus direitos e garantias** nas condições **originais**, deduzido o que já recebeu."
+    }
+   ]
+  },
+  {
+   "id": "rj031",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode ser **administrador judicial**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Profissional **idôneo**, preferencialmente **advogado, economista, administrador de empresas ou contador**, ou **pessoa jurídica especializada**."
+    }
+   ]
+  },
+  {
+   "id": "rj032",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Em quanto tempo o AJ assina o **termo de compromisso**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**48 horas**; senão, o juiz nomeia outro."
+    }
+   ]
+  },
+  {
+   "id": "rj033",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as funções do AJ **na RJ**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fiscaliza** o devedor e o plano, apresenta **relatório mensal** e pode **requerer a falência** por descumprimento do plano."
+    }
+   ]
+  },
+  {
+   "id": "rj034",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as funções do AJ **na falência**? Cite os prazos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Arrecada e avalia** bens, **representa a massa**, apresenta em **40 dias** (prorrogáveis) relatório sobre as **causas da falência** e **vende os bens** em até **180 dias** da juntada do auto de arrecadação."
+    }
+   ]
+  },
+  {
+   "id": "rj035",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o limite da **remuneração do AJ** e quanto fica reservado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **5%** do valor devido aos credores na **RJ** ou do valor de venda dos bens na **falência**; até **2%** para **ME/EPP** e produtor rural do art. 70-A.\n**40%** ficam **reservados** até a prestação de contas e o relatório final."
+    }
+   ]
+  },
+  {
+   "id": "rj036",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o AJ **perde a remuneração**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se **renunciar sem relevante razão**, for **destituído** por desídia, culpa, dolo ou descumprimento, ou tiver as **contas desaprovadas**."
+    }
+   ]
+  },
+  {
+   "id": "rj037",
+   "tags": [
+    "administrador judicial"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem está **impedido** de ser AJ (art. 30)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quem, nos **últimos 5 anos**, foi **destituído**, **não prestou contas** ou teve **contas desaprovadas**; **parentes ou afins até o 3º grau**, **amigo, inimigo ou dependente** do devedor e de seus administradores."
+    }
+   ]
+  },
+  {
+   "id": "rj038",
+   "tags": [
+    "comitê de credores"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O **Comitê de credores** é obrigatório? Como é constituído?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **facultativo**: constituído por deliberação de **qualquer classe** na AGC."
+    }
+   ]
+  },
+  {
+   "id": "rj039",
+   "tags": [
+    "comitê de credores"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **composição** do Comitê de credores?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Um representante (com 2 suplentes)** de cada grupo:\n• trabalhistas;\n• garantia real e privilégios especiais;\n• quirografários e privilégios gerais;\n• ME/EPP.\nPode funcionar **incompleto**."
+    }
+   ]
+  },
+  {
+   "id": "rj040",
+   "tags": [
+    "comitê de credores"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o Comitê decide? E se houver impasse ou não houver Comitê?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Decide por **maioria**; no **impasse**, decide o **AJ** (ou o juiz). **Sem Comitê**, o **AJ** exerce suas funções."
+    }
+   ]
+  },
+  {
+   "id": "rj041",
+   "tags": [
+    "comitê de credores"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os membros do Comitê são **remunerados**? Qual relatório apresentam na RJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** são remunerados pelo devedor ou pela massa; só recebem **reembolso de despesas comprovadas**. Na RJ, apresentam relatório **a cada 30 dias**."
+    }
+   ]
+  },
+  {
+   "id": "rj042",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é **convocada** a AGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **edital** com **15 dias de antecedência**; a **2ª convocação** ocorre no mínimo **5 dias** depois da 1ª."
+    }
+   ]
+  },
+  {
+   "id": "rj043",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o quórum de **instalação** da AGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1ª convocação**: credores com **mais da metade dos créditos de cada classe**.\n**2ª convocação**: com **qualquer número**."
+    }
+   ]
+  },
+  {
+   "id": "rj044",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem **preside** a AGC e quem pode pedir sua convocação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É presidida pelo **AJ**. Credores com **25%** de uma classe podem pedir a convocação."
+    }
+   ]
+  },
+  {
+   "id": "rj045",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem **não vota** na AGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Sócios, coligadas, controladoras, controladas** e **parentes** do art. 43;\n• **Credores não sujeitos** (art. 49, §§ 3º e 4º);\n• Credor cujo crédito **o plano não altera** (art. 45, § 3º)."
+    }
+   ]
+  },
+  {
+   "id": "rj046",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cabe **liminar** para suspender a AGC por discussão sobre créditos (art. 40)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**."
+    }
+   ]
+  },
+  {
+   "id": "rj047",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A AGC pode ser **substituída** (art. 39, § 4º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, por **termo de adesão**, **votação eletrônica** ou outro meio seguro."
+    }
+   ]
+  },
+  {
+   "id": "rj048",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o voto do credor é **nulo por abusividade** (art. 39, § 6º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só quando **manifestamente** exercido para obter **vantagem ilícita**."
+    }
+   ]
+  },
+  {
+   "id": "rj049",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **4 classes** de credores na AGC (art. 41)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**I** – Trabalhistas e acidente de trabalho (valor total, sem limite)\n**II** – Garantia real (até o valor do bem; o excedente vota na III)\n**III** – Quirografários, privilégio especial, privilégio geral e subordinados\n**IV** – ME e EPP"
+    }
+   ]
+  },
+  {
+   "id": "rj050",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como votam o plano as classes **I (trabalhistas)** e **IV (ME/EPP)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Maioria simples dos presentes, por cabeça**, independentemente do valor do crédito (art. 45, § 2º)."
+    }
+   ]
+  },
+  {
+   "id": "rj051",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como votam o plano as classes **II (garantia real)** e **III (quirografários)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Dupla maioria**: **mais da metade do valor** presente **e maioria simples por cabeça** (art. 45, § 1º)."
+    }
+   ]
+  },
+  {
+   "id": "rj052",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na classe II, o que acontece com o crédito com garantia real que **excede o valor do bem**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **excedente** vota na **classe III**."
+    }
+   ]
+  },
+  {
+   "id": "rj053",
+   "tags": [
+    "assembleia-geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os três **quóruns de deliberação** da AGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Regra geral** (art. 42): **mais da metade do valor** dos créditos presentes;\n• **Plano de RJ** (art. 45): aprovação **em todas as classes**;\n• **Forma alternativa de realização do ativo** na falência (art. 46): **2/3** dos créditos presentes."
+    }
+   ]
+  },
+  {
+   "id": "rj054",
+   "tags": [
+    "RJ: requisitos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **objetivo** da recuperação judicial (art. 47)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Superar a crise do devedor para **manter a fonte produtora, os empregos e os interesses dos credores**, preservando a **empresa** e sua **função social**."
+    }
+   ]
+  },
+  {
+   "id": "rj055",
+   "tags": [
+    "RJ: requisitos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **requisitos** para pedir RJ (art. 48)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Exercer **regularmente** as atividades há **mais de 2 anos** e, cumulativamente:\n• **não ser falido** (ou ter as responsabilidades extintas por sentença transitada em julgado);\n• **não ter obtido RJ há menos de 5 anos**;\n• **não ter obtido RJ pelo plano especial** (ME/EPP) há menos de 5 anos;\n• **não ter sido condenado** (nem ter administrador ou sócio controlador condenado) por **crime** da Lei 11.101."
+    }
+   ]
+  },
+  {
+   "id": "rj056",
+   "tags": [
+    "RJ: requisitos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Além do devedor, quem também pode pedir RJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Cônjuge sobrevivente**, **herdeiros**, **inventariante** ou **sócio remanescente**."
+    }
+   ]
+  },
+  {
+   "id": "rj057",
+   "tags": [
+    "RJ: requisitos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o **produtor rural** comprova os 2 anos de atividade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pessoa jurídica**: pela **ECF**.\n**Pessoa física**: pelo **LCDPR**, **DIRPF** e **balanço**."
+    }
+   ]
+  },
+  {
+   "id": "rj058",
+   "tags": [
+    "RJ: requisitos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na **companhia aberta** em RJ, o que é obrigatório (art. 48-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **conselho fiscal**."
+    }
+   ]
+  },
+  {
+   "id": "rj059",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **regra** sobre créditos sujeitos à RJ (art. 49)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sujeitam-se **todos os créditos existentes na data do pedido**, **ainda que não vencidos**. Os credores **conservam** seus direitos contra **coobrigados, fiadores e obrigados de regresso**."
+    }
+   ]
+  },
+  {
+   "id": "rj060",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais credores **não se sujeitam** à RJ pelo art. 49, § 3º?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Proprietário fiduciário**, **arrendador mercantil**, **promitente vendedor** de imóvel com cláusula de irrevogabilidade e **vendedor com reserva de domínio**."
+    }
+   ]
+  },
+  {
+   "id": "rj061",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Durante o stay, o que os credores do art. 49, § 3º **não podem** fazer?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vender ou retirar** do estabelecimento os **bens de capital essenciais** à atividade."
+    }
+   ]
+  },
+  {
+   "id": "rj062",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O **ACC** (adiantamento de contrato de câmbio para exportação) sujeita-se à RJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** (art. 49, § 4º c/c art. 86, II)."
+    }
+   ]
+  },
+  {
+   "id": "rj063",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ficam os **créditos tributários** na RJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ficam **fora** da RJ e podem ser **parcelados** (art. 68), com prazo **20% maior** para **ME/EPP**."
+    }
+   ]
+  },
+  {
+   "id": "rj064",
+   "tags": [
+    "RJ: créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na **RJ rural**, quais créditos não se sujeitam?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Créditos que **não decorram exclusivamente** da atividade rural e dívida para **aquisição de propriedade rural** contraída nos **3 anos anteriores** ao pedido."
+    }
+   ]
+  },
+  {
+   "id": "rj065",
+   "tags": [
+    "RJ: meios"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O rol de **meios de recuperação** do art. 50 é taxativo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, é **exemplificativo**. Ex.: prazos especiais de pagamento, cisão/incorporação/fusão/transformação, alteração do controle, trespasse, redução salarial por acordo coletivo, dação em pagamento, venda parcial de bens, emissão de valores mobiliários, SPE, conversão de dívida em capital, venda integral da devedora (tratada como UPI)."
+    }
+   ]
+  },
+  {
+   "id": "rj066",
+   "tags": [
+    "RJ: meios"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O plano pode **suprimir ou substituir garantia real** livremente (art. 50, § 1º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: exige **aprovação expressa do credor titular** da garantia."
+    }
+   ]
+  },
+  {
+   "id": "rj067",
+   "tags": [
+    "RJ: meios"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E a **variação cambial** em crédito em moeda estrangeira (art. 50, § 2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só é **afastada** com **aprovação expressa do credor**."
+    }
+   ]
+  },
+  {
+   "id": "rj068",
+   "tags": [
+    "RJ: meios"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Há **sucessão** do investidor, do credor que converte dívida em capital ou do novo administrador (art. 50, § 3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**."
+    }
+   ]
+  },
+  {
+   "id": "rj069",
+   "tags": [
+    "RJ: pedido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite documentos da **petição inicial** da RJ (art. 51). Qual o valor da causa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Causas da crise; demonstrações contábeis dos **3 últimos exercícios**; relação completa de credores (sujeitos ou não); relação de empregados; certidão da Junta; bens particulares de sócios controladores e administradores; extratos bancários; certidões de protesto; relação de ações e arbitragens; relatório do passivo fiscal; relação do ativo não circulante.\n**Valor da causa** = total dos créditos **sujeitos**."
+    }
+   ]
+  },
+  {
+   "id": "rj070",
+   "tags": [
+    "RJ: pedido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **constatação prévia** (art. 51-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juiz pode nomear profissional para verificar, em até **5 dias**, as **reais condições de funcionamento** e a **regularidade documental** do devedor."
+    }
+   ]
+  },
+  {
+   "id": "rj071",
+   "tags": [
+    "RJ: pedido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na constatação prévia, o juiz pode indeferir o processamento pela **viabilidade econômica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, é **vedado**. Mas **indícios contundentes de fraude** permitem **indeferir a inicial**."
+    }
+   ]
+  },
+  {
+   "id": "rj072",
+   "tags": [
+    "RJ: pedido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que determina a decisão que **defere o processamento** da RJ (art. 52)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nomeia o **AJ**; **dispensa certidões negativas** para o exercício das atividades; **suspende** ações e execuções; exige **contas mensais**; intima o **MP** e as **Fazendas**."
+    }
+   ]
+  },
+  {
+   "id": "rj073",
+   "tags": [
+    "RJ: pedido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Após o deferimento do processamento, o devedor pode **desistir** da RJ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só com **aprovação da AGC** (art. 52, § 4º)."
+    }
+   ]
+  },
+  {
+   "id": "rj074",
+   "tags": [
+    "RJ: plano"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **prazo** para apresentar o plano de RJ (art. 53) e a consequência do descumprimento?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**60 dias improrrogáveis** da **publicação da decisão que deferir o processamento**, sob pena de **convolação em falência**."
+    }
+   ]
+  },
+  {
+   "id": "rj075",
+   "tags": [
+    "RJ: plano"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que o plano de RJ deve **conter** (art. 53)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os **meios de recuperação**, a **demonstração de viabilidade econômica** e o **laudo econômico-financeiro e de avaliação de bens**."
+    }
+   ]
+  },
+  {
+   "id": "rj076",
+   "tags": [
+    "RJ: plano"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo máximo para pagar **créditos trabalhistas** no plano (art. 54)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1 ano** para os créditos vencidos até o pedido."
+    }
+   ]
+  },
+  {
+   "id": "rj077",
+   "tags": [
+    "RJ: plano"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Créditos **estritamente salariais** vencidos nos 3 meses anteriores ao pedido: como devem ser pagos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **5 salários-mínimos** por trabalhador, em até **30 dias** (art. 54, § 1º)."
+    }
+   ]
+  },
+  {
+   "id": "rj078",
+   "tags": [
+    "RJ: plano"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o prazo de 1 ano para trabalhistas pode ir a **2 anos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se, **cumulativamente**: houver **garantias suficientes** a juízo do juiz; a **classe trabalhista aprovar**; e for garantida a **integralidade** do pagamento."
+    }
+   ]
+  },
+  {
+   "id": "rj079",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo para **objeção** ao plano?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**30 dias** da publicação da relação de credores do AJ (ou do aviso do plano, se posterior). Qualquer credor pode objetar."
+    }
+   ]
+  },
+  {
+   "id": "rj080",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E se **ninguém objetar** o plano?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O plano está **aprovado tacitamente** e o juiz **concede a RJ**."
+    }
+   ]
+  },
+  {
+   "id": "rj081",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Havendo objeção, até quando deve ocorrer a AGC? E se for suspensa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em até **150 dias** do **deferimento do processamento**. Se suspensa, deve ser **encerrada em até 90 dias** da instalação."
+    }
+   ]
+  },
+  {
+   "id": "rj082",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A AGC pode **alterar o plano**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sim, com **concordância expressa do devedor**, sem reduzir direitos **exclusivamente dos ausentes**."
+    }
+   ]
+  },
+  {
+   "id": "rj083",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **termo de adesão** do art. 56-A?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **5 dias antes** da AGC, o devedor pode comprovar a aprovação por **adesão** com o quórum do art. 45. A AGC é **dispensada** e abrem-se **10 dias** para **oposições**."
+    }
+   ]
+  },
+  {
+   "id": "rj084",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Aprovado o plano, o que o devedor apresenta e o que o juiz faz?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O devedor apresenta **certidões negativas tributárias** (art. 57) e o juiz **concede a RJ** (art. 58)."
+    }
+   ]
+  },
+  {
+   "id": "rj085",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos **cumulativos** do **cram down** (art. 58, §§ 1º e 2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Na mesma assembleia:\n1. Voto favorável de **mais da metade do valor de todos os créditos presentes**, independentemente de classe;\n2. Aprovação de **3 classes** (se só houver 3 votantes, de **2**; se só houver 2, de **1**);\n3. Na classe que rejeitou, voto favorável de **mais de 1/3 dos credores**;\n4. **Ausência de tratamento diferenciado** entre os credores da classe que rejeitou."
+    }
+   ]
+  },
+  {
+   "id": "rj086",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Rejeitado o plano do devedor, o que o AJ faz (art. 56, § 4º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Põe em votação, **no ato**, a concessão de **30 dias** para os **credores apresentarem plano**. Aprovação: **mais da metade dos créditos presentes**."
+    }
+   ]
+  },
+  {
+   "id": "rj087",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as condições **cumulativas** para o **plano dos credores** ir a voto (art. 56, § 6º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Não couber** o cram down;\n• Cumprir os requisitos do **art. 53**;\n• **Apoio escrito** de credores com **mais de 25% dos créditos totais sujeitos** ou **mais de 35% dos créditos presentes** na AGC;\n• **Não impuser obrigações novas** aos sócios;\n• **Isentar as garantias pessoais** de pessoas naturais dos credores apoiadores e dos que votarem a favor;\n• Não impuser sacrifício **maior que a falência**."
+    }
+   ]
+  },
+  {
+   "id": "rj088",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O plano dos credores pode prever **capitalização de créditos** e **mudança de controle**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, com **direito de retirada** do sócio."
+    }
+   ]
+  },
+  {
+   "id": "rj089",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Rejeitado o plano e **sem cram down**, o que acontece? Qual o recurso?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juiz **convola em falência** (art. 58-A). Cabe **agravo de instrumento**."
+    }
+   ]
+  },
+  {
+   "id": "rj090",
+   "tags": [
+    "RJ: aprovação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **efeitos da concessão** da RJ (art. 59)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O plano gera **novação** dos créditos anteriores ao pedido e **obriga** o devedor e **todos os credores sujeitos**, **sem prejuízo das garantias**. A decisão é **título executivo judicial** e pode ser agravada por **qualquer credor** e pelo **MP**."
+    }
+   ]
+  },
+  {
+   "id": "rj091",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na alienação de **UPI** prevista no plano (arts. 60 e 60-A), o arrematante sucede o devedor?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: o bem é transmitido **livre de ônus**, **sem sucessão** em obrigações de **qualquer natureza** (tributárias, trabalhistas, ambientais, regulatórias, anticorrupção etc.)."
+    }
+   ]
+  },
+  {
+   "id": "rj092",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **período de fiscalização** (art. 61)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juiz pode manter o devedor em RJ até cumprir as obrigações que vencerem em até **2 anos da concessão**."
+    }
+   ]
+  },
+  {
+   "id": "rj093",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Descumprimento do plano **durante** e **depois** do período de fiscalização: consequências?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Durante**: **convolação em falência**, e os credores têm seus direitos **originais reconstituídos**.\n**Depois**: o credor pode pedir **execução específica** ou **falência pelo art. 94** (art. 62)."
+    }
+   ]
+  },
+  {
+   "id": "rj094",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se dá o **encerramento** da RJ (art. 63)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **sentença**, cumpridas as obrigações do período de fiscalização. **Não depende** da consolidação do QGC."
+    }
+   ]
+  },
+  {
+   "id": "rj095",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem **administra** a empresa durante a RJ (art. 64)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **próprio devedor** e seus administradores continuam na condução da empresa, **sob fiscalização**."
+    }
+   ]
+  },
+  {
+   "id": "rj096",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o devedor ou seus administradores são **afastados** (art. 64)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se **condenados** por crime falimentar ou contra o patrimônio; se houver **indícios veementes** de crime da lei, **dolo ou fraude** contra credores; **gastos pessoais excessivos**; **descapitalização injustificada**; **simulação de créditos**; **recusa de informações**; ou se o **plano previr**."
+    }
+   ]
+  },
+  {
+   "id": "rj097",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem substitui o devedor **afastado** (art. 65)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **gestor judicial**, **eleito pela AGC**. Até a eleição, o **AJ** exerce a função."
+    }
+   ]
+  },
+  {
+   "id": "rj098",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Após o pedido de RJ, o devedor pode **alienar ou onerar** bens do ativo não circulante (art. 66)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só com **autorização judicial** (ouvido o Comitê), **salvo se previsto no plano**. Credores com **mais de 15%** dos créditos podem pedir **AGC em 5 dias**, prestando **caução**."
+    }
+   ]
+  },
+  {
+   "id": "rj099",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a natureza das **obrigações contraídas durante a RJ** em caso de falência (art. 67)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "São **extraconcursais**. O plano pode dar **tratamento diferenciado** a fornecedores que **continuarem fornecendo**."
+    }
+   ]
+  },
+  {
+   "id": "rj100",
+   "tags": [
+    "RJ: durante"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que muda no **nome empresarial** durante a RJ (art. 69)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Passa a conter a expressão **“em Recuperação Judicial”**."
+    }
+   ]
+  },
+  {
+   "id": "rj101",
+   "tags": [
+    "RJ: DIP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **financiamento DIP** (arts. 69-A a 69-F)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Financiamento ao devedor em RJ, autorizado pelo **juiz, ouvido o Comitê**, garantido por bens do **ativo não circulante** do devedor ou de **terceiros**."
+    }
+   ]
+  },
+  {
+   "id": "rj102",
+   "tags": [
+    "RJ: DIP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a natureza do valor entregue pelo **financiador DIP**? E se a decisão for reformada?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **extraconcursal**. A **reforma** da decisão em recurso **não altera** essa natureza se o dinheiro **já foi liberado**."
+    }
+   ]
+  },
+  {
+   "id": "rj103",
+   "tags": [
+    "RJ: DIP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "No DIP, o juiz pode autorizar **garantia subordinada** sem anuência do credor original?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, limitada ao **excesso da venda do bem**. **Não vale** para **alienação ou cessão fiduciária**."
+    }
+   ]
+  },
+  {
+   "id": "rj104",
+   "tags": [
+    "RJ: DIP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Convolada a RJ **antes da liberação integral** do DIP, o que acontece?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O contrato é **rescindido**; as garantias valem **até o valor já entregue**."
+    }
+   ]
+  },
+  {
+   "id": "rj105",
+   "tags": [
+    "RJ: DIP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode ser **financiador DIP**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Qualquer pessoa**, inclusive **credores, familiares, sócios e empresas do grupo**."
+    }
+   ]
+  },
+  {
+   "id": "rj106",
+   "tags": [
+    "RJ: consolidação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **consolidação processual**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Um só processo** para devedores do mesmo **grupo sob controle comum**, com **pedido conjunto** (cada devedor junta seus documentos). Os meios são **independentes** (pode haver plano único) e as **AGCs são independentes** por devedor. **Uns podem obter RJ e outros falir**; as garantias ficam **preservadas**."
+    }
+   ]
+  },
+  {
+   "id": "rj107",
+   "tags": [
+    "RJ: consolidação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos da **consolidação substancial**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **excepcional**: **confusão patrimonial** + **ao menos 2** de: **garantias cruzadas**, **relação de controle ou dependência**, **identidade de quadro societário**, **atuação conjunta no mercado**."
+    }
+   ]
+  },
+  {
+   "id": "rj108",
+   "tags": [
+    "RJ: consolidação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na consolidação substancial, como ficam plano, AGC e resultado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ativos e passivos tratados como de **um devedor único**: **plano unitário** e **uma só AGC** com todos os credores. A **rejeição leva à falência de todos**."
+    }
+   ]
+  },
+  {
+   "id": "rj109",
+   "tags": [
+    "RJ: consolidação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na consolidação substancial, o que acontece com as **garantias**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Extingue** as **fidejussórias** e os **créditos entre os devedores**. A **garantia real** só é afetada com **aprovação do titular**."
+    }
+   ]
+  },
+  {
+   "id": "rj110",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a ME/EPP opta pelo **plano especial**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Afirmando a intenção na **petição inicial**."
+    }
+   ]
+  },
+  {
+   "id": "rj111",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais créditos o plano especial **abrange**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Todos** os créditos existentes na data do pedido, **exceto** repasse de recursos oficiais, os **fiscais** e os do **art. 49, §§ 3º e 4º**."
+    }
+   ]
+  },
+  {
+   "id": "rj112",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as condições de **pagamento** do plano especial ME/EPP (art. 71)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **36 parcelas mensais, iguais e sucessivas**, com juros pela **Selic**, admitida proposta de **abatimento**. **1ª parcela** em até **180 dias da distribuição** do pedido."
+    }
+   ]
+  },
+  {
+   "id": "rj113",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "No plano especial, o devedor pode **aumentar despesas** ou **contratar empregados** livremente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: precisa de **autorização judicial**."
+    }
+   ]
+  },
+  {
+   "id": "rj114",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O plano especial suspende a prescrição e as ações por créditos **não abrangidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**."
+    }
+   ]
+  },
+  {
+   "id": "rj115",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Há **AGC** no plano especial? Quando o juiz decreta a falência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não há AGC**. O juiz decreta a falência se houver **objeção** de credores com **mais da metade de qualquer classe** do art. 83, computados na forma do art. 45."
+    }
+   ]
+  },
+  {
+   "id": "rj116",
+   "tags": [
+    "RJ: ME/EPP"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode usar o plano especial pelo **art. 70-A**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **produtor rural pessoa física** com valor da causa de até **R$ 4,8 milhões**."
+    }
+   ]
+  },
+  {
+   "id": "rj117",
+   "tags": [
+    "convolação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as hipóteses de **convolação da RJ em falência** (art. 73)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Deliberação da **AGC** (quórum do art. 42);\n• Não apresentação do plano em **60 dias**;\n• Rejeição do plano do devedor sem plano dos credores, ou rejeição do plano dos credores;\n• **Descumprimento** do plano no **período de fiscalização**;\n• Descumprimento do **parcelamento fiscal** (art. 68) ou da **transação tributária**;\n• **Esvaziamento patrimonial** que implique liquidação substancial, em prejuízo de credores não sujeitos, inclusive Fazendas."
+    }
+   ]
+  },
+  {
+   "id": "rj118",
+   "tags": [
+    "convolação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A RJ **impede** a falência por outros motivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** impede a falência por **inadimplemento de obrigação não sujeita** à RJ (art. 94, I ou II) ou por **ato de falência** (art. 94, III)."
+    }
+   ]
+  },
+  {
+   "id": "rj119",
+   "tags": [
+    "convolação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "No **esvaziamento patrimonial**, os atos praticados são invalidados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. O juiz **bloqueia o produto das vendas** e determina a **devolução dos valores distribuídos**."
+    }
+   ]
+  },
+  {
+   "id": "rj120",
+   "tags": [
+    "convolação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os atos praticados **regularmente** durante a RJ são válidos após a falência (art. 74)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Presumem-se válidos** (administração, endividamento, oneração ou alienação)."
+    }
+   ]
+  },
+  {
+   "id": "rj121",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **objetivo** da falência (art. 75)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Afastar o devedor para **preservar e otimizar o uso dos ativos**, **liquidar com rapidez** empresas inviáveis e permitir o **retorno rápido do empreendedor** à atividade econômica. Rege-se pela **celeridade** e **economia processual**."
+    }
+   ]
+  },
+  {
+   "id": "rj122",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **juízo universal** da falência (art. 76) e quais as exceções?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O juízo da falência é **indivisível** e conhece todas as ações sobre bens, interesses e negócios do falido, **exceto**: **trabalhistas**, **fiscais** e as **não reguladas na lei** em que o falido seja **autor ou litisconsorte ativo**. Em todas, o **AJ deve ser intimado**, sob pena de **nulidade**."
+    }
+   ]
+  },
+  {
+   "id": "rj123",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece com as **dívidas** do falido com a decretação (art. 77)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vencem antecipadamente**, com **abatimento proporcional dos juros**. Créditos em **moeda estrangeira** são convertidos pelo **câmbio do dia da decisão**."
+    }
+   ]
+  },
+  {
+   "id": "rj124",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os processos de falência têm **preferência** (art. 79)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, preferem a **todos os outros**."
+    }
+   ]
+  },
+  {
+   "id": "rj125",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O **sócio ilimitadamente responsável** também tem a falência decretada (art. 81)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, inclusive o que **saiu da sociedade há menos de 2 anos**, quanto às dívidas da época."
+    }
+   ]
+  },
+  {
+   "id": "rj126",
+   "tags": [
+    "falência: geral"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Sócios **limitados**, **controladores** e **administradores**: a falência se estende a eles (arts. 82 e 82-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**É vedada a extensão** da falência. A responsabilidade pessoal é apurada **no próprio juízo da falência** (ação prescreve em **2 anos** do trânsito do encerramento). Admite-se a **desconsideração da personalidade jurídica** (art. 50 do CC + incidente do CPC, sem suspensão do processo)."
+    }
+   ]
+  },
+  {
+   "id": "rj127",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **ordem dos créditos concursais** na falência (art. 83)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**I** – Trabalhistas (até 150 SM) e acidente de trabalho\n**II** – Garantia real\n**III** – Tributários\n**IV e V** – revogados\n**VI** – Quirografários\n**VII** – Multas\n**VIII** – Subordinados\n**IX** – Juros pós-falência"
+    }
+   ]
+  },
+  {
+   "id": "rj128",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **limite** do crédito trabalhista na classe I da falência? E o de acidente de trabalho?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Trabalhistas: **150 salários-mínimos por credor**. Acidente de trabalho: **sem limite**."
+    }
+   ]
+  },
+  {
+   "id": "rj129",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Até quanto vale o crédito com **garantia real** na classe II?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até o **valor do bem gravado** (valor apurado na **venda**)."
+    }
+   ]
+  },
+  {
+   "id": "rj130",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais créditos tributários ficam na classe III?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os de **qualquer natureza e data**, **exceto** os **extraconcursais** e as **multas**."
+    }
+   ]
+  },
+  {
+   "id": "rj131",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que aconteceu com as classes de **privilégio especial e geral** (incisos IV e V)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Foram **revogadas**: deixaram de existir como classes."
+    }
+   ]
+  },
+  {
+   "id": "rj132",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que entra na classe VI (**quirografários**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Inclui o **saldo da garantia real**, o **excedente trabalhista acima de 150 SM** e créditos com **privilégio previsto em outras leis** (§ 6º)."
+    }
+   ]
+  },
+  {
+   "id": "rj133",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde ficam as **multas** (inclusive tributárias) na falência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Na classe **VII**: multas contratuais e penas pecuniárias, **incluindo multas tributárias** — depois dos quirografários."
+    }
+   ]
+  },
+  {
+   "id": "rj134",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem são os **subordinados** (classe VIII)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os previstos em **lei ou contrato**, e **sócios e administradores sem vínculo empregatício** em contratação não comutativa."
+    }
+   ]
+  },
+  {
+   "id": "rj135",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são os créditos da classe **IX**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Juros vencidos após a decretação** da falência (art. 124)."
+    }
+   ]
+  },
+  {
+   "id": "rj136",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Créditos **cedidos** mudam de classificação (art. 83, § 5º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: mantêm **natureza e classificação**. A antiga regra que tornava **quirografário** o crédito **trabalhista cedido** foi **revogada**."
+    }
+   ]
+  },
+  {
+   "id": "rj137",
+   "tags": [
+    "classificação dos créditos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O **reembolso de capital** do sócio é oponível à massa (art. 83, § 2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**."
+    }
+   ]
+  },
+  {
+   "id": "rj138",
+   "tags": [
+    "extraconcursais"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a ordem dos **créditos extraconcursais** (art. 84)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**I-A** – despesas indispensáveis (art. 150) e salários dos 3 meses antes, até 5 SM (art. 151)\n**I-B** – financiador **DIP**\n**I-C** – restituições em dinheiro (art. 86)\n**I-D** – remuneração do AJ, reembolsos do Comitê, trabalhistas pós-decretação\n**I-E** – obrigações de atos válidos na RJ (art. 67) ou pós-decretação\n**II** – quantias fornecidas à massa pelos credores\n**III** – despesas com arrecadação, administração, realização do ativo e custas\n**IV** – custas de ações em que a massa foi vencida\n**V** – tributos de fatos geradores **posteriores** à decretação"
+    }
+   ]
+  },
+  {
+   "id": "rj139",
+   "tags": [
+    "extraconcursais"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais créditos extraconcursais são pagos **assim que houver caixa** (I-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Despesas indispensáveis** à administração da falência (art. 150) e **salários vencidos nos 3 meses anteriores** à decretação, **até 5 SM** por trabalhador (art. 151)."
+    }
+   ]
+  },
+  {
+   "id": "rj140",
+   "tags": [
+    "extraconcursais"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Pagos todos os credores, para onde vai o **saldo**? E quem recebeu com má-fé?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O saldo vai ao **falido** (art. 153). Quem recebeu com **dolo ou má-fé** restitui **em dobro** (art. 152)."
+    }
+   ]
+  },
+  {
+   "id": "rj141",
+   "tags": [
+    "restituição"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode pedir **restituição** na falência (art. 85)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **proprietário** de bem **arrecadado** ou em poder do devedor na decretação. Também a coisa **vendida a crédito** e **entregue ao devedor nos 15 dias anteriores** ao requerimento da falência, se ainda não alienada."
+    }
+   ]
+  },
+  {
+   "id": "rj142",
+   "tags": [
+    "restituição"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando cabe **restituição em dinheiro** (art. 86)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se a coisa **não existir mais**; **ACC**; valores entregues por **contratante de boa-fé** em ato declarado **ineficaz**; **tributos retidos na fonte** e não recolhidos (Fazendas)."
+    }
+   ]
+  },
+  {
+   "id": "rj143",
+   "tags": [
+    "restituição"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **rito** do pedido de restituição?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Manifestações em **5 dias sucessivos**; entrega da coisa em **48 horas**; **apelação sem efeito suspensivo**. O pedido **suspende a disponibilidade** da coisa. Quando não couber restituição, cabem **embargos de terceiro**."
+    }
+   ]
+  },
+  {
+   "id": "rj144",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos da falência por **impontualidade** (art. 94, I)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não pagar, **sem relevante razão de direito**, obrigação **líquida** em **título(s) executivo(s) protestado(s)** cuja soma passe de **40 salários-mínimos**. Credores podem formar **litisconsórcio**. Exige **protesto para fim falimentar**."
+    }
+   ]
+  },
+  {
+   "id": "rj145",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a falência por **execução frustrada** (art. 94, II)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Executado por quantia líquida, o devedor **não paga, não deposita e não nomeia bens** à penhora no prazo legal. Instrui-se com **certidão do juízo da execução**."
+    }
+   ]
+  },
+  {
+   "id": "rj146",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite **atos de falência** do art. 94, III."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Liquidação precipitada** ou meio ruinoso de pagamento; **negócio simulado**; transferência do estabelecimento sem consentimento dos credores e sem bens suficientes; **simulação de transferência** do principal estabelecimento; **garantia a dívida anterior** sem bens livres; **abandono ou ocultação**; **descumprimento do plano de RJ**.\n(Salvo se previstos no plano de RJ.)"
+    }
+   ]
+  },
+  {
+   "id": "rj147",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode **requerer a falência** (art. 97)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **próprio devedor** (autofalência); **cônjuge sobrevivente, herdeiro ou inventariante**; **cotista ou acionista**; **qualquer credor**.\nO credor **empresário** prova regularidade na **Junta**; o credor **sem domicílio no Brasil** presta **caução**."
+    }
+   ]
+  },
+  {
+   "id": "rj148",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo de **contestação** ao pedido de falência? O que o devedor pode pedir nesse prazo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**10 dias** (art. 98). Nesse prazo, pode pedir **RJ** (art. 95)."
+    }
+   ]
+  },
+  {
+   "id": "rj149",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **depósito elisivo** e quando cabe?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nos pedidos dos **incisos I e II** do art. 94, o devedor **deposita o total do crédito** com **correção, juros e honorários**, no prazo da contestação; a falência **não é decretada**."
+    }
+   ]
+  },
+  {
+   "id": "rj150",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **defesas** do art. 96 contra pedido por impontualidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Falsidade** do título; **prescrição**; **nulidade**; **pagamento**; fato **extintivo ou suspensivo**; **vício no protesto**; **pedido de RJ** no prazo da contestação; **cessação das atividades há mais de 2 anos** comprovada na Junta."
+    }
+   ]
+  },
+  {
+   "id": "rj151",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando **não se decreta** a falência (pessoas)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "De **S.A. já liquidada e partilhada**, nem de **espólio após 1 ano** da morte do devedor."
+    }
+   ]
+  },
+  {
+   "id": "rj152",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Até quanto o **termo legal** pode retroagir (art. 99, II)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não mais de 90 dias** do **pedido de falência**, do **pedido de RJ** ou do **1º protesto por falta de pagamento** (excluídos os cancelados)."
+    }
+   ]
+  },
+  {
+   "id": "rj153",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite medidas da **sentença que decreta a falência** (art. 99)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fixa o **termo legal**; manda o falido apresentar **relação de credores em 5 dias**; **suspende** ações e execuções e proíbe atos de disposição; pode decretar **prisão preventiva** (com prova de crime falimentar); manda anotar **“falido”** na Junta e na Receita; nomeia o **AJ** e decide sobre **continuação provisória** ou **lacração**. O AJ apresenta o **plano de realização do ativo em até 60 dias**."
+    }
+   ]
+  },
+  {
+   "id": "rj154",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **recursos** no pedido de falência (art. 100)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Da decisão que **decreta** a falência: **agravo**.\nDa sentença de **improcedência**: **apelação**."
+    }
+   ]
+  },
+  {
+   "id": "rj155",
+   "tags": [
+    "decretação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pede falência **com dolo** responde por quê (art. 101)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Indeniza o devedor**."
+    }
+   ]
+  },
+  {
+   "id": "rj156",
+   "tags": [
+    "falido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por quanto tempo o falido fica **inabilitado** para atividade empresarial?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Desde a **decretação** até a **sentença que extingue suas obrigações**."
+    }
+   ]
+  },
+  {
+   "id": "rj157",
+   "tags": [
+    "falido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O falido perde quais poderes e o que ainda pode fazer?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Perde a **administração e a disponibilidade** dos bens, mas pode **fiscalizar** a falência e **intervir** nos processos da massa."
+    }
+   ]
+  },
+  {
+   "id": "rj158",
+   "tags": [
+    "falido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite **deveres do falido** (art. 104)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Assinar **termo de comparecimento** e prestar declarações ao AJ em até **15 dias**; **entregar** livros, bens, documentos e senhas; **não se ausentar** sem comunicar o juiz; **comparecer** aos atos; apresentar **relação de credores** em arquivo eletrônico. Descumprimento após intimação = **crime de desobediência**."
+    }
+   ]
+  },
+  {
+   "id": "rj159",
+   "tags": [
+    "falido"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem deve pedir **autofalência** (art. 105) e com quais documentos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O devedor que **não atende aos requisitos da RJ**. Instrui com **demonstrações contábeis**, **relação de credores e de bens**, **contrato social**, **livros** e relação de **administradores dos últimos 5 anos**."
+    }
+   ]
+  },
+  {
+   "id": "rj160",
+   "tags": [
+    "arrecadação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando o AJ **arrecada** os bens? Quais não são arrecadados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Logo após assinar o termo**. Bens **absolutamente impenhoráveis** **não** são arrecadados."
+    }
+   ]
+  },
+  {
+   "id": "rj161",
+   "tags": [
+    "arrecadação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo do **laudo de avaliação** se não for possível avaliar no ato?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **30 dias**."
+    }
+   ]
+  },
+  {
+   "id": "rj162",
+   "tags": [
+    "arrecadação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Bens **perecíveis** podem ser vendidos antes?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**, **antecipadamente**, com **autorização judicial**, ouvidos **Comitê e falido em 48 horas**."
+    }
+   ]
+  },
+  {
+   "id": "rj163",
+   "tags": [
+    "arrecadação"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **falência frustrada** (art. 114-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sem bens ou com bens **insuficientes**, o juiz abre **10 dias**; credores podem **custear** o prosseguimento. Se ninguém se manifestar, o AJ vende os bens em **30 dias (móveis)** ou **60 dias (imóveis)** e a falência é **encerrada**."
+    }
+   ]
+  },
+  {
+   "id": "rj164",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais direitos a falência **suspende** (art. 116)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **direito de retenção** e o **direito de retirada** dos sócios."
+    }
+   ]
+  },
+  {
+   "id": "rj165",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Contratos **bilaterais** se resolvem pela falência (art. 117)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. O AJ pode **cumpri-los**, com autorização do Comitê, se **reduzirem o passivo** ou **preservarem ativos**."
+    }
+   ]
+  },
+  {
+   "id": "rj166",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o contratante pode forçar o AJ a decidir sobre o contrato bilateral?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Interpelando** o AJ em até **90 dias** da nomeação, para que responda em **10 dias**. **Silêncio ou recusa** gera **indenização** como crédito **quirografário**."
+    }
+   ]
+  },
+  {
+   "id": "rj167",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Falência do **locador** e do **locatário**: o que acontece com a locação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Falência do **locador**: **não resolve** a locação.\nFalência do **locatário**: o AJ pode **denunciar** o contrato a qualquer tempo."
+    }
+   ]
+  },
+  {
+   "id": "rj168",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece com **mandatos** e **contas correntes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mandatos para negócios cessam**; o **mandato judicial continua** até revogação pelo AJ. **Contas correntes** encerram-se na decretação."
+    }
+   ]
+  },
+  {
+   "id": "rj169",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando há **compensação** na falência (art. 122)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dívidas **vencidas até a decretação** compensam-se com preferência, **salvo** créditos **transferidos após a falência** ou **já conhecida a crise**."
+    }
+   ]
+  },
+  {
+   "id": "rj170",
+   "tags": [
+    "efeitos nas obrigações"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os **juros vencidos após a decretação** são exigíveis (art. 124)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só se o ativo **bastar para pagar os subordinados**. Exceção: **debêntures** e **garantia real**, pagos só com o **produto do bem**."
+    }
+   ]
+  },
+  {
+   "id": "rj171",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as características da **ineficácia objetiva** (art. 129)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Independe** de conhecimento da crise ou de intenção de fraudar e pode ser **declarada de ofício**."
+    }
+   ]
+  },
+  {
+   "id": "rj172",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cite os atos **ineficazes** do art. 129."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Pagamento de dívida **não vencida** dentro do termo legal;\n• Pagamento de dívida **vencida** no termo legal de forma **diversa da contratada**;\n• **Garantia real** constituída no termo legal para **dívida anterior**;\n• Atos a **título gratuito** desde **2 anos antes** da decretação;\n• **Renúncia a herança ou legado** até 2 anos antes;\n• Venda/transferência do **estabelecimento** sem consentimento ou pagamento dos credores, sem bens suficientes (salvo ausência de oposição em 30 dias após notificação);\n• **Registros imobiliários** após a decretação, salvo prenotação anterior."
+    }
+   ]
+  },
+  {
+   "id": "rj173",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **ação revocatória** (art. 130) e quais os requisitos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ataca ato praticado com **intenção de prejudicar credores**, provados o **conluio fraudulento** e o **efetivo prejuízo**."
+    }
+   ]
+  },
+  {
+   "id": "rj174",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem propõe a revocatória, em que prazo e onde? Qual o recurso?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**AJ, credor ou MP**, em **3 anos da decretação**, no **juízo da falência**. Cabe **apelação**."
+    }
+   ]
+  },
+  {
+   "id": "rj175",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Atos do art. 129 previstos no **plano de RJ** podem ser declarados ineficazes (art. 131)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os dos incisos **I, II, III e VI**, previstos e realizados conforme plano de RJ ou extrajudicial, **não** são declarados ineficazes."
+    }
+   ]
+  },
+  {
+   "id": "rj176",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Ato baseado em **decisão judicial** pode ser declarado ineficaz (art. 138)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**."
+    }
+   ]
+  },
+  {
+   "id": "rj177",
+   "tags": [
+    "ineficácia e revocatória"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O contratante de **boa-fé** tem algum direito se o ato for ineficaz (art. 136)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**: direito à **restituição** do que entregou."
+    }
+   ]
+  },
+  {
+   "id": "rj178",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando começa a **realização do ativo**? Depende do QGC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Começa **logo após a arrecadação** e **independe** da formação do QGC."
+    }
+   ]
+  },
+  {
+   "id": "rj179",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **ordem de preferência** na venda dos bens (art. 140)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Empresa em bloco**;\n2. **Filiais ou UPIs** isoladamente;\n3. **Bens em bloco** de cada estabelecimento;\n4. **Bens individuais**."
+    }
+   ]
+  },
+  {
+   "id": "rj180",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **modalidades** de alienação (art. 142)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Leilão** eletrônico, presencial ou híbrido; **processo competitivo** organizado por agente especializado; **outra modalidade** aprovada."
+    }
+   ]
+  },
+  {
+   "id": "rj181",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam as **chamadas do leilão** na falência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1ª**: pelo **valor de avaliação**;\n**2ª**, em **15 dias**: no mínimo **50%**;\n**3ª**, em **15 dias**: **qualquer preço**.\n**Não** se aplica o conceito de **preço vil**."
+    }
+   ]
+  },
+  {
+   "id": "rj182",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **prazo** para vender os bens? Quem deve ser intimado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até **180 dias** da lavratura do **auto de arrecadação**. **MP e Fazendas** são intimados **eletronicamente**, sob pena de **nulidade**."
+    }
+   ]
+  },
+  {
+   "id": "rj183",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Há **sucessão** do arrematante na falência (art. 141)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: o bem vai **livre de ônus**, **sem sucessão tributária ou trabalhista**, **salvo** se o arrematante for **sócio da falida** ou sociedade **controlada pelo falido**, **parente até o 4º grau** do falido ou de sócio, ou **agente do falido** para fraudar. Empregados contratados pelo arrematante têm **novos contratos**."
+    }
+   ]
+  },
+  {
+   "id": "rj184",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o prazo para **impugnar a arrematação**? E se a impugnação for pelo preço (art. 143)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**48 horas** da arrematação. Se baseada no **preço**, exige **oferta firme superior** e **caução de 10%** do valor oferecido."
+    }
+   ]
+  },
+  {
+   "id": "rj185",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece com bens **sem comprador** (art. 144-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Podem ser **doados**; sem interessados, **voltam ao falido**."
+    }
+   ]
+  },
+  {
+   "id": "rj186",
+   "tags": [
+    "realização do ativo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os credores podem ficar com os bens (art. 145)? A massa precisa de certidões negativas (art. 146)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Podem **adjudicar** os bens ou adquiri-los por **sociedade, fundo ou veículo de investimento**. A massa é **dispensada** de certidões negativas."
+    }
+   ]
+  },
+  {
+   "id": "rj187",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a ordem de **pagamento** na falência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Feitas as **restituições** e pagos os **extraconcursais**, paga-se pela **ordem do art. 83**, respeitadas as reservas."
+    }
+   ]
+  },
+  {
+   "id": "rj188",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece com o credor que **não levanta** o valor do rateio?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se não levantar em **60 dias** após intimado, **perde** o valor para **rateio suplementar**."
+    }
+   ]
+  },
+  {
+   "id": "rj189",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os prazos do **encerramento** da falência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "AJ presta **contas em 30 dias** → interessados **impugnam em 10 dias** → **MP em 5 dias** → juiz julga por sentença (**apelação**). Depois, **relatório final em 10 dias** e **sentença de encerramento**, com baixa no CNPJ."
+    }
+   ]
+  },
+  {
+   "id": "rj190",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as hipóteses de **extinção das obrigações** do falido (art. 158)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Pagamento de todos** os créditos;\n• Pagamento, após realizado todo o ativo, de **mais de 25% dos quirografários** (o falido pode depositar a diferença);\n• Decurso de **3 anos da decretação** da falência, ressalvados os bens já arrecadados;\n• **Encerramento** da falência (arts. 114-A ou 156)."
+    }
+   ]
+  },
+  {
+   "id": "rj191",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se pede a **declaração de extinção** das obrigações (art. 159)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **falido requer**; credores, AJ e MP podem apontar só **inconsistências formais em 5 dias**; o juiz decide em **15 dias** e extingue **inclusive as obrigações trabalhistas**."
+    }
+   ]
+  },
+  {
+   "id": "rj192",
+   "tags": [
+    "pagamento e encerramento"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A sentença de extinção das obrigações pode ser desfeita (art. 159-A)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só por **ação rescisória**, por **sonegação de bens**, em até **2 anos do trânsito**."
+    }
+   ]
+  },
+  {
+   "id": "rj193",
+   "tags": [
+    "penal"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual sentença é **condição objetiva de punibilidade** dos crimes falimentares (art. 180)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A sentença que **decreta a falência**, **concede a RJ** ou **homologa a recuperação extrajudicial**."
+    }
+   ]
+  },
+  {
+   "id": "rj194",
+   "tags": [
+    "penal"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **ação penal** nos crimes da Lei 11.101 (art. 184)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pública incondicionada**. Cabe **ação privada subsidiária** por **credor habilitado** ou **AJ**."
+    }
+   ]
+  },
+  {
+   "id": "rj195",
+   "tags": [
+    "penal"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a pena da **fraude a credores** (art. 168) e quando aumenta?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Reclusão de 3 a 6 anos** e multa. **Aumenta** se houver **contabilidade paralela** ou **distribuição de lucros antes da aprovação do plano**."
+    }
+   ]
+  },
+  {
+   "id": "rj196",
+   "tags": [
+    "penal"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os **efeitos da condenação** (inabilitação, impedimento para cargos) são automáticos (art. 181)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. Duram até **5 anos após a extinção da punibilidade**."
+    }
+   ]
+  },
+  {
+   "id": "rj197",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como são contados os **prazos** da Lei 11.101 e qual o recurso padrão (art. 189, § 1º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em **dias corridos**; as decisões são **agraváveis por instrumento**, salvo previsão diversa."
+    }
+   ]
+  },
+  {
+   "id": "rj198",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Stay period na RJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**180 dias + 1 prorrogação de 180**\n(art. 6º, § 4º)"
+    }
+   ]
+  },
+  {
+   "id": "rj199",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Habilitações e divergências ao AJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**15 dias**\n(art. 7º, § 1º)"
+    }
+   ]
+  },
+  {
+   "id": "rj200",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Relação de credores do AJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**45 dias**\n(art. 7º, § 2º)"
+    }
+   ]
+  },
+  {
+   "id": "rj201",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Impugnação judicial da relação**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**10 dias**\n(art. 8º)"
+    }
+   ]
+  },
+  {
+   "id": "rj202",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Decadência para habilitar na falência**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**3 anos da sentença**\n(art. 10, § 10)"
+    }
+   ]
+  },
+  {
+   "id": "rj203",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Suspensão em mediação antecedente**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**até 60 dias**\n(art. 20-B, § 1º)"
+    }
+   ]
+  },
+  {
+   "id": "rj204",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Termo de compromisso do AJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**48 horas**\n(art. 33)"
+    }
+   ]
+  },
+  {
+   "id": "rj205",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Remuneração do AJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**até 5% (2% ME/EPP); 40% reservados**\n(art. 24)"
+    }
+   ]
+  },
+  {
+   "id": "rj206",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Convocação da AGC**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**15 dias de antecedência; 2ª convocação após 5 dias**\n(art. 36)"
+    }
+   ]
+  },
+  {
+   "id": "rj207",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Requisito temporal para RJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mais de 2 anos de atividade**\n(art. 48)"
+    }
+   ]
+  },
+  {
+   "id": "rj208",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Intervalo entre RJs**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**5 anos**\n(art. 48, II e III)"
+    }
+   ]
+  },
+  {
+   "id": "rj209",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Apresentação do plano de RJ**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**60 dias improrrogáveis**\n(art. 53)"
+    }
+   ]
+  },
+  {
+   "id": "rj210",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Pagamento trabalhista no plano**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1 ano (até 2 com requisitos)**\n(art. 54)"
+    }
+   ]
+  },
+  {
+   "id": "rj211",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Salários dos 3 meses, até 5 SM**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**30 dias**\n(art. 54, § 1º)"
+    }
+   ]
+  },
+  {
+   "id": "rj212",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Objeção ao plano**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**30 dias**\n(art. 55)"
+    }
+   ]
+  },
+  {
+   "id": "rj213",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Data da AGC do plano**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**até 150 dias do deferimento**\n(art. 56, § 1º)"
+    }
+   ]
+  },
+  {
+   "id": "rj214",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Prazo para plano dos credores**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**30 dias**\n(art. 56, § 4º)"
+    }
+   ]
+  },
+  {
+   "id": "rj215",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Apoio ao plano dos credores**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mais de 25% do total ou mais de 35% dos presentes**\n(art. 56, § 6º)"
+    }
+   ]
+  },
+  {
+   "id": "rj216",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Cram down na classe que rejeitou**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mais de 1/3 dos credores**\n(art. 58, § 1º, III)"
+    }
+   ]
+  },
+  {
+   "id": "rj217",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Período de fiscalização**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**até 2 anos da concessão**\n(art. 61)"
+    }
+   ]
+  },
+  {
+   "id": "rj218",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Plano especial ME/EPP**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**36 parcelas, Selic, 1ª em até 180 dias**\n(art. 71)"
+    }
+   ]
+  },
+  {
+   "id": "rj219",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Pedido de falência por impontualidade**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mais de 40 SM**\n(art. 94, I)"
+    }
+   ]
+  },
+  {
+   "id": "rj220",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Contestação ao pedido de falência**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**10 dias**\n(art. 98)"
+    }
+   ]
+  },
+  {
+   "id": "rj221",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Termo legal**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**até 90 dias antes**\n(art. 99, II)"
+    }
+   ]
+  },
+  {
+   "id": "rj222",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Plano de realização do ativo**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**60 dias**\n(art. 99, § 3º)"
+    }
+   ]
+  },
+  {
+   "id": "rj223",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Venda dos bens na falência**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**180 dias do auto de arrecadação**\n(art. 142, § 2º-A)"
+    }
+   ]
+  },
+  {
+   "id": "rj224",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Limite trabalhista na falência**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**150 SM por credor**\n(art. 83, I)"
+    }
+   ]
+  },
+  {
+   "id": "rj225",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Restituição de venda a crédito**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**entrega nos 15 dias anteriores**\n(art. 85)"
+    }
+   ]
+  },
+  {
+   "id": "rj226",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Ineficácia de atos gratuitos**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**2 anos antes**\n(art. 129, IV)"
+    }
+   ]
+  },
+  {
+   "id": "rj227",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Ação revocatória**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**3 anos da decretação**\n(art. 132)"
+    }
+   ]
+  },
+  {
+   "id": "rj228",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Impugnação da arrematação**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**48 horas**\n(art. 143)"
+    }
+   ]
+  },
+  {
+   "id": "rj229",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Extinção das obrigações**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**mais de 25% dos quirografários ou 3 anos**\n(art. 158)"
+    }
+   ]
+  },
+  {
+   "id": "rj230",
+   "tags": [
+    "prazos"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "⏱️ **Rescisória da extinção**: qual o prazo ou percentual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**2 anos**\n(art. 159-A)"
+    }
+   ]
+  },
+  {
+   "id": "rj231",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 1**\nSubmete-se ao regime da Lei 11.101/2005:\n\n(A) a sociedade de economia mista.\n(B) a cooperativa de crédito.\n(C) a sociedade seguradora.\n(D) a sociedade empresária limitada que explora comércio varejista.\n(E) a entidade de previdência complementar."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — a sociedade empresária limitada que explora comércio varejista.\n\nArt. 1º: a lei se aplica ao empresário e à sociedade empresária. As demais estão excluídas pelo art. 2º."
+    }
+   ]
+  },
+  {
+   "id": "rj232",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 2**\nÉ competente para deferir a recuperação judicial e decretar a falência o juízo:\n\n(A) do domicílio do credor que primeiro requerer.\n(B) da sede estatutária, ainda que lá não se concentrem os negócios.\n(C) do local do principal estabelecimento do devedor ou da filial de empresa com sede fora do Brasil.\n(D) federal, sempre que houver crédito da União.\n(E) do local onde está o bem de maior valor do devedor."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — do local do principal estabelecimento do devedor ou da filial de empresa com sede fora do Brasil.\n\nArt. 3º: principal estabelecimento do devedor ou filial de empresa com sede no exterior."
+    }
+   ]
+  },
+  {
+   "id": "rj233",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 3**\nSobre o prazo de suspensão (stay period) na recuperação judicial, é correto afirmar:\n\n(A) dura 180 dias do deferimento do processamento, prorrogável por igual período uma única vez, em caráter excepcional, se o devedor não concorreu para a demora.\n(B) dura 180 dias improrrogáveis em qualquer hipótese.\n(C) dura 180 dias contados da distribuição do pedido, prorrogável indefinidamente.\n(D) suspende também as execuções fiscais até a concessão da recuperação.\n(E) impede a instauração de procedimento arbitral contra o devedor."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — dura 180 dias do deferimento do processamento, prorrogável por igual período uma única vez, em caráter excepcional, se o devedor não concorreu para a demora.\n\nArt. 6º, § 4º (redação da Lei 14.112/2020). Execuções fiscais não se suspendem (§ 7º-B) e a arbitragem não é impedida (§ 9º)."
+    }
+   ]
+  },
+  {
+   "id": "rj234",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 4**\nUma sociedade empresária em atividade regular há 1 ano e 6 meses, sem outros impedimentos, quer pedir recuperação judicial. Ela:\n\n(A) pode, pois basta estar registrada na Junta Comercial.\n(B) pode, desde que opte pelo plano especial.\n(C) não pode, pois a lei exige 5 anos de atividade.\n(D) pode, desde que a assembleia de credores autorize.\n(E) não pode, pois a lei exige exercício regular das atividades há mais de 2 anos no momento do pedido."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — não pode, pois a lei exige exercício regular das atividades há mais de 2 anos no momento do pedido.\n\nArt. 48, caput: exercício regular há mais de 2 anos. Os 5 anos são o intervalo entre recuperações, não tempo de atividade."
+    }
+   ]
+  },
+  {
+   "id": "rj235",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 5**\nSobre os créditos na recuperação judicial, assinale a correta:\n\n(A) Sujeitam-se apenas os créditos vencidos na data do pedido.\n(B) O credor perde seus direitos contra fiadores e coobrigados.\n(C) O crédito do proprietário fiduciário não se submete à recuperação, mas, durante o stay, não se permite a venda ou retirada dos bens de capital essenciais à atividade.\n(D) O adiantamento de contrato de câmbio para exportação sujeita-se normalmente ao plano.\n(E) Os créditos tributários votam em classe própria na assembleia."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — O crédito do proprietário fiduciário não se submete à recuperação, mas, durante o stay, não se permite a venda ou retirada dos bens de capital essenciais à atividade.\n\nArt. 49, § 3º. Sujeitam-se créditos ainda que não vencidos (caput), os direitos contra coobrigados ficam preservados (§ 1º), o ACC não se sujeita (§ 4º) e o Fisco não vota."
+    }
+   ]
+  },
+  {
+   "id": "rj236",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 6**\nO plano de recuperação judicial deve ser apresentado:\n\n(A) em 60 dias da distribuição do pedido, prorrogáveis por igual período.\n(B) em 90 dias da concessão da recuperação.\n(C) em 30 dias da publicação da relação de credores.\n(D) em 60 dias improrrogáveis da publicação da decisão que deferir o processamento, sob pena de convolação em falência.\n(E) a qualquer tempo antes da assembleia-geral."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — em 60 dias improrrogáveis da publicação da decisão que deferir o processamento, sob pena de convolação em falência.\n\nArt. 53: 60 dias improrrogáveis da publicação da decisão de deferimento; descumprir gera convolação (art. 73, II)."
+    }
+   ]
+  },
+  {
+   "id": "rj237",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 7**\nQuanto aos créditos trabalhistas no plano de recuperação judicial:\n\n(A) o prazo de pagamento é de até 2 anos em qualquer caso.\n(B) os créditos estritamente salariais vencidos nos 3 meses anteriores ao pedido, até 5 salários-mínimos por trabalhador, devem ser pagos em até 30 dias.\n(C) podem ser pagos em até 3 anos se a classe concordar.\n(D) o plano não pode alterar créditos trabalhistas.\n(E) o prazo de 1 ano pode ser estendido para 2 anos bastando decisão do juiz."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **B** — os créditos estritamente salariais vencidos nos 3 meses anteriores ao pedido, até 5 salários-mínimos por trabalhador, devem ser pagos em até 30 dias.\n\nArt. 54, § 1º. O prazo geral é 1 ano (caput), estendível a 2 anos só com os três requisitos cumulativos do § 2º."
+    }
+   ]
+  },
+  {
+   "id": "rj238",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 8**\nNas classes dos credores trabalhistas (I) e das ME/EPP (IV), o plano é aprovado:\n\n(A) pela maioria simples dos credores presentes, independentemente do valor do crédito.\n(B) por mais da metade do valor dos créditos presentes.\n(C) por 2/3 dos créditos presentes.\n(D) pela maioria do valor e pela maioria por cabeça, cumulativamente.\n(E) por unanimidade."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — pela maioria simples dos credores presentes, independentemente do valor do crédito.\n\nArt. 45, § 2º: nas classes I e IV vota-se por cabeça. A dupla maioria (valor e cabeça) vale para as classes II e III (§ 1º)."
+    }
+   ]
+  },
+  {
+   "id": "rj239",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 9**\nNÃO é requisito para a concessão da recuperação judicial por cram down (art. 58, §§ 1º e 2º):\n\n(A) voto favorável de credores com mais da metade do valor de todos os créditos presentes, independentemente de classe.\n(B) na classe que rejeitou, voto favorável de mais de 1/3 dos credores.\n(C) ausência de tratamento diferenciado entre os credores da classe que rejeitou.\n(D) aprovação de 3 classes ou, havendo só 3 classes votantes, de 2; havendo só 2, de 1.\n(E) parecer favorável do Ministério Público."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — parecer favorável do Ministério Público.\n\nArt. 58, §§ 1º e 2º trazem as alternativas A a D. A lei não exige parecer do MP para o cram down."
+    }
+   ]
+  },
+  {
+   "id": "rj240",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 10**\nRejeitado em assembleia o plano apresentado pelo devedor, pela lei atual:\n\n(A) o juiz decreta imediatamente a falência.\n(B) o devedor ganha mais 60 dias para apresentar novo plano.\n(C) o administrador judicial submete à votação, no ato, a concessão de 30 dias para que os credores apresentem plano.\n(D) o processo é extinto sem julgamento de mérito.\n(E) o juiz concede a recuperação de ofício."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — o administrador judicial submete à votação, no ato, a concessão de 30 dias para que os credores apresentem plano.\n\nArt. 56, §§ 4º e 5º: vota-se a concessão de 30 dias para plano dos credores, aprovada por mais da metade dos créditos presentes. A falência vem só se esse caminho falhar (§ 8º)."
+    }
+   ]
+  },
+  {
+   "id": "rj241",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 11**\nSobre o plano de recuperação apresentado pelos credores, assinale a correta:\n\n(A) basta o apoio de credores com 10% dos créditos totais.\n(B) pode impor obrigações novas aos sócios do devedor.\n(C) não pode prever capitalização de créditos.\n(D) exige apoio escrito de credores com mais de 25% dos créditos totais sujeitos ou mais de 35% dos créditos presentes na assembleia.\n(E) deve manter as garantias pessoais prestadas por pessoas naturais."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — exige apoio escrito de credores com mais de 25% dos créditos totais sujeitos ou mais de 35% dos créditos presentes na assembleia.\n\nArt. 56, § 6º, III. O plano não pode criar obrigações novas aos sócios (IV), deve isentar garantias pessoais (V) e pode prever capitalização (§ 7º)."
+    }
+   ]
+  },
+  {
+   "id": "rj242",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 12**\nA ordem correta de classificação dos créditos concursais na falência é:\n\n(A) trabalhistas (até 150 SM) e acidente de trabalho; garantia real; tributários; quirografários; multas; subordinados; juros pós-falência.\n(B) tributários; trabalhistas; garantia real; quirografários.\n(C) garantia real; trabalhistas; tributários; privilégio especial; privilégio geral; quirografários.\n(D) trabalhistas; tributários; garantia real; quirografários; subordinados.\n(E) trabalhistas; garantia real; privilégio especial; tributários; quirografários."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — trabalhistas (até 150 SM) e acidente de trabalho; garantia real; tributários; quirografários; multas; subordinados; juros pós-falência.\n\nArt. 83, com os incisos IV e V (privilégios) revogados pela Lei 14.112/2020 e o inciso IX (juros pós-falência) incluído."
+    }
+   ]
+  },
+  {
+   "id": "rj243",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 13**\nUm empregado tem crédito trabalhista (não acidentário) de 200 salários-mínimos contra a massa falida. Ele recebe:\n\n(A) tudo na classe trabalhista.\n(B) tudo como quirografário.\n(C) 150 SM como trabalhista e 50 SM como subordinado.\n(D) 150 SM como trabalhista; o excedente é perdido.\n(E) 150 SM como trabalhista e 50 SM como quirografário."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — 150 SM como trabalhista e 50 SM como quirografário.\n\nArt. 83, I e VI, c: o excedente a 150 SM vira quirografário."
+    }
+   ]
+  },
+  {
+   "id": "rj244",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 14**\nPela lei atual, os créditos cedidos a terceiros:\n\n(A) tornam-se quirografários, se forem trabalhistas.\n(B) mantêm sua natureza e classificação.\n(C) tornam-se subordinados.\n(D) não podem ser cedidos durante o processo.\n(E) só podem ser cedidos após a homologação do quadro-geral."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **B** — mantêm sua natureza e classificação.\n\nArt. 83, § 5º. O antigo § 4º, que rebaixava o trabalhista cedido a quirografário, foi revogado."
+    }
+   ]
+  },
+  {
+   "id": "rj245",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 15**\nAs multas tributárias, na falência, são classificadas:\n\n(A) junto com os créditos tributários.\n(B) como extraconcursais.\n(C) após os quirografários, junto com multas contratuais e penas pecuniárias.\n(D) como créditos subordinados.\n(E) como não exigíveis da massa."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — após os quirografários, junto com multas contratuais e penas pecuniárias.\n\nArt. 83, VII: multas, inclusive tributárias, ficam depois dos quirografários; o inciso III exclui expressamente as multas."
+    }
+   ]
+  },
+  {
+   "id": "rj246",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 16**\nÉ crédito extraconcursal:\n\n(A) o valor efetivamente entregue ao devedor em recuperação pelo financiador (DIP).\n(B) o tributo de fato gerador anterior à falência.\n(C) o crédito de fornecedor anterior ao pedido de recuperação.\n(D) o crédito de sócio sem vínculo empregatício.\n(E) a multa contratual."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — o valor efetivamente entregue ao devedor em recuperação pelo financiador (DIP).\n\nArt. 84, I-B e art. 69-B. Tributo anterior à falência é concursal (art. 83, III); só o de fato gerador posterior é extraconcursal (art. 84, V)."
+    }
+   ]
+  },
+  {
+   "id": "rj247",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 17**\nO pedido de falência por impontualidade (art. 94, I) exige:\n\n(A) qualquer título protestado, independentemente do valor.\n(B) títulos de no mínimo 40 SM por credor, vedado o litisconsórcio.\n(C) dívida superior a 150 salários-mínimos.\n(D) títulos executivos protestados cuja soma ultrapasse 40 salários-mínimos na data do pedido, admitido o litisconsórcio de credores.\n(E) título executivo, dispensado o protesto."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — títulos executivos protestados cuja soma ultrapasse 40 salários-mínimos na data do pedido, admitido o litisconsórcio de credores.\n\nArt. 94, I e § 1º: soma acima de 40 SM, com litisconsórcio permitido; o protesto é obrigatório (§ 3º)."
+    }
+   ]
+  },
+  {
+   "id": "rj248",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 18**\nSobre o depósito elisivo, é correto afirmar:\n\n(A) cabe em qualquer hipótese do art. 94.\n(B) deve ser feito em 15 dias e abrange só o principal.\n(C) leva à decretação automática da falência.\n(D) só pode ser feito por terceiro.\n(E) cabe nos pedidos fundados nos incisos I e II do art. 94, no prazo da contestação, com o total do crédito, correção, juros e honorários."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — cabe nos pedidos fundados nos incisos I e II do art. 94, no prazo da contestação, com o total do crédito, correção, juros e honorários.\n\nArt. 98, parágrafo único: só para os incisos I e II, no prazo de 10 dias da contestação, com todos os acréscimos."
+    }
+   ]
+  },
+  {
+   "id": "rj249",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 19**\nO termo legal da falência:\n\n(A) pode retroagir até 2 anos.\n(B) não pode retroagir mais de 90 dias do pedido de falência, do pedido de recuperação judicial ou do 1º protesto por falta de pagamento, excluídos os cancelados.\n(C) é fixado pela assembleia-geral de credores.\n(D) corresponde a 60 dias antes da sentença.\n(E) é sempre a data do 1º protesto."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **B** — não pode retroagir mais de 90 dias do pedido de falência, do pedido de recuperação judicial ou do 1º protesto por falta de pagamento, excluídos os cancelados.\n\nArt. 99, II."
+    }
+   ]
+  },
+  {
+   "id": "rj250",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 20**\nSobre ineficácia e revogação de atos, assinale a correta:\n\n(A) A ineficácia do art. 129 depende de prova de fraude.\n(B) A ação revocatória prescreve em 5 anos.\n(C) Os atos a título gratuito praticados desde 2 anos antes da decretação são ineficazes perante a massa, independentemente da intenção do devedor ou do conhecimento do contratante.\n(D) Só o Ministério Público pode propor a revocatória.\n(E) A ineficácia não pode ser declarada de ofício."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — Os atos a título gratuito praticados desde 2 anos antes da decretação são ineficazes perante a massa, independentemente da intenção do devedor ou do conhecimento do contratante.\n\nArt. 129, IV: ineficácia objetiva, declarável de ofício (parágrafo único). A revocatória tem prazo de 3 anos e pode ser proposta por AJ, credor ou MP (art. 132)."
+    }
+   ]
+  },
+  {
+   "id": "rj251",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 21**\nOs recursos cabíveis no pedido de falência são:\n\n(A) agravo da decisão que decreta a falência e apelação da sentença de improcedência.\n(B) apelação da decisão que decreta e agravo da improcedência.\n(C) agravo em ambos os casos.\n(D) apelação em ambos os casos.\n(E) nenhum, pois as decisões são irrecorríveis."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — agravo da decisão que decreta a falência e apelação da sentença de improcedência.\n\nArt. 100."
+    }
+   ]
+  },
+  {
+   "id": "rj252",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 22**\nNa alienação por leilão na falência:\n\n(A) o bem nunca pode ser vendido abaixo da avaliação.\n(B) a 2ª chamada exige no mínimo 80% da avaliação.\n(C) a venda depende da consolidação do quadro-geral de credores.\n(D) a 1ª chamada exige o valor de avaliação, a 2ª (em 15 dias) no mínimo 50%, e a 3ª (em 15 dias) qualquer preço, sem aplicação do conceito de preço vil.\n(E) deve-se aguardar conjuntura de mercado favorável."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — a 1ª chamada exige o valor de avaliação, a 2ª (em 15 dias) no mínimo 50%, e a 3ª (em 15 dias) qualquer preço, sem aplicação do conceito de preço vil.\n\nArt. 142, § 2º-A, V e § 3º-A. A venda independe do QGC (§ 2º-A, II) e da conjuntura do mercado (§ 2º-A, I)."
+    }
+   ]
+  },
+  {
+   "id": "rj253",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 23**\nSobre a sucessão do arrematante na falência:\n\n(A) ele responde pelos débitos trabalhistas da falida.\n(B) o bem é transmitido livre de ônus e sem sucessão, salvo se o arrematante for sócio da falida ou controlada pelo falido, parente até o 4º grau do falido ou de sócio, ou agente do falido para fraudar a sucessão.\n(C) ele responde pelos tributos da falida.\n(D) os empregados mantêm os contratos antigos com o arrematante.\n(E) há sucessão sempre que se adquire uma UPI."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **B** — o bem é transmitido livre de ônus e sem sucessão, salvo se o arrematante for sócio da falida ou controlada pelo falido, parente até o 4º grau do falido ou de sócio, ou agente do falido para fraudar a sucessão.\n\nArt. 141, II e §§ 1º e 2º: sem sucessão, com as três exceções; empregados têm novos contratos."
+    }
+   ]
+  },
+  {
+   "id": "rj254",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 24**\nPela lei atual, extingue as obrigações do falido:\n\n(A) o pagamento de mais de 50% dos créditos quirografários.\n(B) o decurso de 5 anos do encerramento, sem condenação criminal.\n(C) o decurso de 10 anos do encerramento, com condenação criminal.\n(D) somente o pagamento integral dos créditos.\n(E) o pagamento, após realizado todo o ativo, de mais de 25% dos quirografários, ou o decurso de 3 anos da decretação da falência."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — o pagamento, após realizado todo o ativo, de mais de 25% dos quirografários, ou o decurso de 3 anos da decretação da falência.\n\nArt. 158, II e V (redação atual). Os percentuais de 50% e os prazos de 5 e 10 anos são da redação revogada."
+    }
+   ]
+  },
+  {
+   "id": "rj255",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 25**\nSobre a remuneração do administrador judicial:\n\n(A) é livremente fixada pelo juiz, sem limite.\n(B) é paga pelos credores, na proporção de seus créditos.\n(C) não excede 5% do valor devido aos credores na RJ ou do valor de venda dos bens na falência, cai para 2% nas ME/EPP, e 40% ficam reservados para após a prestação de contas e o relatório final.\n(D) pode chegar a 10% do passivo.\n(E) é de 5% para ME/EPP e 2% para as demais."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — não excede 5% do valor devido aos credores na RJ ou do valor de venda dos bens na falência, cai para 2% nas ME/EPP, e 40% ficam reservados para após a prestação de contas e o relatório final.\n\nArt. 24, §§ 1º, 2º e 5º. A remuneração é paga pelo devedor ou pela massa (art. 25)."
+    }
+   ]
+  },
+  {
+   "id": "rj256",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 26**\nNo plano especial para ME e EPP:\n\n(A) o pagamento ocorre em até 36 parcelas mensais, iguais e sucessivas, com juros pela Selic, primeira parcela em até 180 dias da distribuição, admitida proposta de abatimento.\n(B) os créditos fiscais são abrangidos.\n(C) a assembleia-geral é obrigatória.\n(D) suspendem-se todas as ações, inclusive por créditos não abrangidos.\n(E) a primeira parcela vence em até 360 dias."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **A** — o pagamento ocorre em até 36 parcelas mensais, iguais e sucessivas, com juros pela Selic, primeira parcela em até 180 dias da distribuição, admitida proposta de abatimento.\n\nArt. 71, I a III. Excluem-se os créditos fiscais (I), não há AGC (art. 72) e não se suspendem ações por créditos não abrangidos (art. 71, parágrafo único)."
+    }
+   ]
+  },
+  {
+   "id": "rj257",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 27**\nSobre a consolidação substancial:\n\n(A) é a regra para qualquer grupo econômico.\n(B) depende de aprovação da assembleia-geral.\n(C) basta a existência de garantias cruzadas.\n(D) é excepcional, exige confusão entre ativos ou passivos e ao menos 2 das hipóteses legais, gera plano unitário, e a rejeição leva à falência de todos os devedores.\n(E) preserva as garantias fidejussórias entre os devedores."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **D** — é excepcional, exige confusão entre ativos ou passivos e ao menos 2 das hipóteses legais, gera plano unitário, e a rejeição leva à falência de todos os devedores.\n\nArts. 69-J, 69-K e 69-L. Ela extingue as garantias fidejussórias entre os devedores (art. 69-K, § 1º) e pode ser autorizada pelo juiz sem assembleia."
+    }
+   ]
+  },
+  {
+   "id": "rj258",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 28**\nSobre o pedido de restituição, é correto afirmar:\n\n(A) só cabe se o bem ainda estiver no estabelecimento.\n(B) pode-se pedir a restituição de coisa vendida a crédito e entregue ao devedor nos 15 dias anteriores ao requerimento da falência, se ainda não alienada.\n(C) o prazo de entrega da coisa vendida a crédito é de 30 dias antes da falência.\n(D) a apelação contra a sentença tem efeito suspensivo.\n(E) não se admite restituição em dinheiro."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **B** — pode-se pedir a restituição de coisa vendida a crédito e entregue ao devedor nos 15 dias anteriores ao requerimento da falência, se ainda não alienada.\n\nArt. 85, parágrafo único. A apelação não tem efeito suspensivo (art. 90) e a restituição em dinheiro existe (art. 86)."
+    }
+   ]
+  },
+  {
+   "id": "rj259",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 29**\nApós o deferimento do processamento da recuperação judicial, a desistência do devedor:\n\n(A) é livre a qualquer tempo.\n(B) é sempre vedada.\n(C) depende de concordância do Ministério Público.\n(D) só é possível após a concessão.\n(E) depende de aprovação na assembleia-geral de credores."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **E** — depende de aprovação na assembleia-geral de credores.\n\nArt. 52, § 4º e art. 35, I, d."
+    }
+   ]
+  },
+  {
+   "id": "rj260",
+   "tags": [
+    "questões"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "📝 **Questão 30**\nNÃO é hipótese de convolação da recuperação judicial em falência prevista no art. 73:\n\n(A) não apresentação do plano no prazo do art. 53.\n(B) descumprimento de obrigação do plano durante o período de fiscalização.\n(C) divergência de um credor sobre o valor de seu crédito na relação do administrador judicial.\n(D) esvaziamento patrimonial que implique liquidação substancial, em prejuízo de credores não sujeitos.\n(E) descumprimento do parcelamento fiscal do art. 68."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "✅ **C** — divergência de um credor sobre o valor de seu crédito na relação do administrador judicial.\n\nA divergência sobre crédito é resolvida por habilitação ou impugnação (arts. 7º e 8º), não gera falência. As demais estão no art. 73, II, IV, V e VI."
+    }
+   ]
+  }
+ ]
+}
