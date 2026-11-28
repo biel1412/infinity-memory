@@ -1,0 +1,3209 @@
+{
+ "id": "quimica-completo",
+ "version": 1,
+ "section": {
+  "name": "Conhecimentos gerais",
+  "emoji": "🌍",
+  "color": 3
+ },
+ "deck": {
+  "name": "Química — do básico ao avançado",
+  "emoji": "🧪",
+  "color": 3,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qm001",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **matéria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tudo o que tem **massa** e ocupa **lugar no espaço** (volume). Ex.: ar, água, madeira."
+    }
+   ]
+  },
+  {
+   "id": "qm002",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os três **estados físicos** principais e como se comportam as partículas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sólido**: forma e volume fixos; partículas bem organizadas e vibrando.\n**Líquido**: volume fixo, forma do recipiente; partículas mais livres.\n**Gasoso**: forma e volume variáveis; partículas muito afastadas e agitadas."
+    }
+   ]
+  },
+  {
+   "id": "qm003",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Nomeie as **mudanças de estado físico**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sólido → líquido: **fusão**\nLíquido → sólido: **solidificação**\nLíquido → gás: **vaporização** (evaporação, ebulição ou calefação)\nGás → líquido: **condensação** (ou liquefação)\nSólido → gás: **sublimação**\nGás → sólido: **ressublimação** (ou deposição)"
+    }
+   ]
+  },
+  {
+   "id": "qm004",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **evaporação**, **ebulição** e **calefação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Evaporação**: lenta, na superfície, em qualquer temperatura (roupa secando).\n**Ebulição**: rápida, em todo o líquido, na temperatura de ebulição (água fervendo).\n**Calefação**: muito rápida, quando o líquido cai em superfície muito acima do seu PE (gota na chapa quente)."
+    }
+   ]
+  },
+  {
+   "id": "qm005",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **fenômeno físico** e **fenômeno químico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Físico**: não muda a composição da substância (derreter gelo, quebrar vidro, dissolver açúcar).\n**Químico**: forma **novas substâncias** (queima do papel, ferrugem, digestão, fermentação)."
+    }
+   ]
+  },
+  {
+   "id": "qm006",
+   "tags": [
+    "matéria",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Classifique: (a) amassar papel; (b) queimar papel; (c) ferver água; (d) cozinhar um ovo."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **físico** · (b) **químico** · (c) **físico** · (d) **químico** (as proteínas se transformam)."
+    }
+   ]
+  },
+  {
+   "id": "qm007",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Substância **simples**, substância **composta** e **mistura**: diferenças?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Simples**: formada por um só elemento (O₂, O₃, Fe, H₂).\n**Composta**: dois ou mais elementos (H₂O, CO₂, NaCl).\n**Mistura**: duas ou mais substâncias juntas, sem fórmula fixa (ar, água do mar)."
+    }
+   ]
+  },
+  {
+   "id": "qm008",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como diferenciar **substância pura** de **mistura** num gráfico de aquecimento?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Substância pura**: PF e PE **constantes** (patamares horizontais).\n**Mistura comum**: PF e PE **variam**.\n**Mistura eutética**: PF constante (ex.: solda).\n**Mistura azeotrópica**: PE constante (ex.: álcool 96%)."
+    }
+   ]
+  },
+  {
+   "id": "qm009",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Mistura **homogênea** vs **heterogênea**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Homogênea** (solução): uma única fase (água + açúcar dissolvido, ar filtrado, ligas metálicas).\n**Heterogênea**: duas ou mais fases visíveis (água + óleo, granito, água + areia)."
+    }
+   ]
+  },
+  {
+   "id": "qm010",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **alotropia**? Dê exemplos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um mesmo elemento formando **substâncias simples diferentes**:\n• Carbono: **diamante**, **grafite**, fulereno\n• Oxigênio: **O₂** (oxigênio) e **O₃** (ozônio)\n• Fósforo: branco e vermelho\n• Enxofre: rômbico e monoclínico"
+    }
+   ]
+  },
+  {
+   "id": "qm011",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais métodos separam misturas **heterogêneas** sólido-líquido e líquido-líquido?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sólido-líquido**: filtração, decantação, centrifugação.\n**Líquido-líquido** (imiscíveis): **funil de decantação** (água + óleo)."
+    }
+   ]
+  },
+  {
+   "id": "qm012",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como separar misturas **homogêneas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sólido dissolvido em líquido**: evaporação ou **destilação simples** (água + sal).\n**Líquidos miscíveis**: **destilação fracionada** (petróleo, água + álcool), pela diferença de PE.\n**Gases**: liquefação seguida de destilação fracionada (ar)."
+    }
+   ]
+  },
+  {
+   "id": "qm013",
+   "tags": [
+    "matéria",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como separar areia, sal e limalha de ferro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Separação magnética** (ímã) retira o ferro.\n2. Adiciona água: o sal **dissolve** (dissolução fracionada).\n3. **Filtração** separa a areia.\n4. **Evaporação** da água recupera o sal."
+    }
+   ]
+  },
+  {
+   "id": "qm014",
+   "tags": [
+    "matéria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que dizem as **leis ponderais** de Lavoisier e Proust?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Lavoisier** (conservação da massa): num sistema fechado, a massa dos reagentes é igual à dos produtos. “Na natureza nada se cria, nada se perde, tudo se transforma.”\n**Proust** (proporções definidas): uma substância tem sempre a mesma proporção em massa dos elementos (água: 1 g de H para 8 g de O)."
+    }
+   ]
+  },
+  {
+   "id": "qm015",
+   "tags": [
+    "matéria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Em sistema fechado, 12 g de carbono reagem com 32 g de oxigênio. Qual a massa de CO₂ formada? E se usarmos 24 g de carbono?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pela **Lei de Lavoisier**: 12 + 32 = **44 g** de CO₂.\nPela **Lei de Proust**, dobrando o carbono dobra tudo: 24 g C + 64 g O₂ → **88 g** de CO₂."
+    }
+   ]
+  },
+  {
+   "id": "qm016",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Resuma a evolução dos **modelos atômicos**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Dalton** (1808): esfera maciça e indivisível (“bola de bilhar”).\n**Thomson** (1897): esfera positiva com elétrons incrustados (“pudim de passas”).\n**Rutherford** (1911): núcleo pequeno, denso e positivo; elétrons ao redor (“sistema planetário”); átomo é quase todo vazio.\n**Bohr** (1913): elétrons em **órbitas de energia definida**; saltam de nível absorvendo ou emitindo energia (luz)."
+    }
+   ]
+  },
+  {
+   "id": "qm017",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual experimento levou Rutherford ao núcleo atômico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Bombardeou uma lâmina fina de **ouro** com partículas **alfa**. A maioria **atravessou** (átomo quase vazio), poucas **desviaram** e raríssimas **voltaram** (núcleo pequeno, denso e positivo)."
+    }
+   ]
+  },
+  {
+   "id": "qm018",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **partículas** do átomo e suas cargas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Prótons** (+1) e **nêutrons** (0) no **núcleo**; **elétrons** (−1) na **eletrosfera**. A massa do elétron é cerca de **1/1836** da do próton."
+    }
+   ]
+  },
+  {
+   "id": "qm019",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **número atômico (Z)** e **número de massa (A)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Z** = número de **prótons** (identifica o elemento).\n**A** = prótons + nêutrons → **A = Z + N**.\nNo átomo neutro, elétrons = prótons."
+    }
+   ]
+  },
+  {
+   "id": "qm020",
+   "tags": [
+    "átomo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos prótons, nêutrons e elétrons tem o íon ³⁵Cl⁻ (Z = 17)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Prótons = **17**\nNêutrons = 35 − 17 = **18**\nElétrons = 17 + 1 (ganhou um) = **18**"
+    }
+   ]
+  },
+  {
+   "id": "qm021",
+   "tags": [
+    "átomo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos nêutrons tem o átomo de sódio ²³Na (Z = 11)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "N = A − Z = 23 − 11 = **12 nêutrons**."
+    }
+   ]
+  },
+  {
+   "id": "qm022",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **íons**? Diferencie cátion e ânion."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Átomos que **ganharam ou perderam elétrons**.\n**Cátion** (+): perdeu elétrons (Na⁺, Ca²⁺).\n**Ânion** (−): ganhou elétrons (Cl⁻, O²⁻).\nO número de prótons **não muda**."
+    }
+   ]
+  },
+  {
+   "id": "qm023",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Isótopos**, **isóbaros** e **isótonos**: o que cada um tem igual?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Isótopos**: mesmo número de **prótons** (Z) — mesmo elemento. Ex.: ¹²C, ¹³C, ¹⁴C.\n**Isóbaros**: mesmo **número de massa** (A). Ex.: ⁴⁰K e ⁴⁰Ca.\n**Isótonos**: mesmo número de **nêutrons**. Ex.: ³⁷Cl (N = 20) e ⁴⁰Ca (N = 20).\n**Isoeletrônicos**: mesmo número de **elétrons** (Na⁺, Ne, F⁻)."
+    }
+   ]
+  },
+  {
+   "id": "qm024",
+   "tags": [
+    "átomo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O cloro natural tem 75% de ³⁵Cl e 25% de ³⁷Cl. Qual a massa atômica média?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Média ponderada:\n(35 × 75 + 37 × 25) / 100 = (2625 + 925) / 100 = **35,5 u**"
+    }
+   ]
+  },
+  {
+   "id": "qm025",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **diagrama de Linus Pauling**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os elétrons ocupam os subníveis em ordem crescente de energia, seguindo as diagonais:\n**1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p**\nCapacidade: **s = 2**, **p = 6**, **d = 10**, **f = 14**."
+    }
+   ]
+  },
+  {
+   "id": "qm026",
+   "tags": [
+    "átomo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Faça a distribuição eletrônica do **ferro** (Z = 26). Qual a camada de valência?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶**\nCamada de valência (mais externa): **4ª camada (N)**, com **2 elétrons** (4s²).\nSubnível mais energético: **3d⁶**."
+    }
+   ]
+  },
+  {
+   "id": "qm027",
+   "tags": [
+    "átomo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Faça a distribuição do íon **Fe³⁺**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os elétrons saem primeiro da **camada mais externa** (4s), depois do 3d:\nFe: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶\nFe³⁺: **1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵**"
+    }
+   ]
+  },
+  {
+   "id": "qm028",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **4 números quânticos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Principal (n)**: nível de energia (1, 2, 3…).\n**Secundário (ℓ)**: subnível (s = 0, p = 1, d = 2, f = 3).\n**Magnético (m)**: orbital (de −ℓ a +ℓ).\n**Spin (s)**: rotação do elétron (+½ ou −½).\n**Princípio de Pauli**: dois elétrons de um átomo nunca têm os 4 números iguais."
+    }
+   ]
+  },
+  {
+   "id": "qm029",
+   "tags": [
+    "átomo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **regra de Hund**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Num subnível, os elétrons ocupam **primeiro um por orbital** (todos com o mesmo spin) e só depois emparelham. Ex.: 2p³ → ↑ ↑ ↑ (e não ↑↓ ↑ _)."
+    }
+   ]
+  },
+  {
+   "id": "qm030",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a tabela periódica é organizada?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em ordem crescente de **número atômico**.\n**Períodos** (7 linhas): número de **camadas eletrônicas**.\n**Grupos/famílias** (18 colunas): mesma configuração de valência → **propriedades químicas semelhantes**."
+    }
+   ]
+  },
+  {
+   "id": "qm031",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os nomes das principais **famílias**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1**: metais alcalinos (Li, Na, K…)\n**2**: metais alcalinoterrosos (Be, Mg, Ca…)\n**13**: família do boro · **14**: do carbono · **15**: do nitrogênio\n**16**: calcogênios (O, S…)\n**17**: halogênios (F, Cl, Br, I)\n**18**: gases nobres (He, Ne, Ar…)\n**3 a 12**: metais de transição"
+    }
+   ]
+  },
+  {
+   "id": "qm032",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como descobrir o **período** e a **família** de um elemento representativo pela distribuição eletrônica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Período** = número de **camadas**.\n**Família** = número de **elétrons na camada de valência** (s e p).\nEx.: S (Z = 16): 1s² 2s² 2p⁶ **3s² 3p⁴** → 3º período, 6 elétrons de valência → grupo **16 (calcogênios)**."
+    }
+   ]
+  },
+  {
+   "id": "qm033",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Características de **metais**, **ametais** e **gases nobres**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Metais**: brilho, bons condutores, maleáveis, tendem a **perder** elétrons (cátions).\n**Ametais**: maus condutores, tendem a **ganhar** elétrons (ânions).\n**Gases nobres**: camada de valência completa, **muito estáveis**, pouco reativos."
+    }
+   ]
+  },
+  {
+   "id": "qm034",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como variam o **raio atômico** e a **energia de ionização** na tabela?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Raio atômico** cresce para **baixo** (mais camadas) e para a **esquerda** (menos prótons puxando).\n**Energia de ionização** (energia para retirar um elétron) é o **oposto**: cresce para **cima** e para a **direita**."
+    }
+   ]
+  },
+  {
+   "id": "qm035",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como variam **eletronegatividade** e **eletroafinidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Crescem para **cima** e para a **direita** (sem contar os gases nobres).\nFila de eletronegatividade: **F > O > N > Cl > Br > I > S > C > P > H**.\nO **flúor** é o mais eletronegativo."
+    }
+   ]
+  },
+  {
+   "id": "qm036",
+   "tags": [
+    "tabela periódica",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Entre Na, Mg e Cl (mesmo período), qual tem maior raio e qual tem maior energia de ionização?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Maior **raio**: **Na** (mais à esquerda).\nMaior **energia de ionização**: **Cl** (mais à direita)."
+    }
+   ]
+  },
+  {
+   "id": "qm037",
+   "tags": [
+    "tabela periódica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que o raio de um **cátion** é menor que o do átomo neutro, e o de um **ânion** é maior?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Cátion**: perde elétrons (às vezes uma camada inteira) e os prótons atraem melhor os que restam → **encolhe**.\n**Ânion**: ganha elétrons, aumenta a repulsão entre eles → **cresce**.\nEx.: Na⁺ < Na e Cl⁻ > Cl."
+    }
+   ]
+  },
+  {
+   "id": "qm038",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **regra do octeto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os átomos tendem a se ligar para ficar com **8 elétrons na camada de valência** (ou 2, no caso do H e do He), como os gases nobres."
+    }
+   ]
+  },
+  {
+   "id": "qm039",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se forma a **ligação iônica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **transferência de elétrons** de um **metal** para um **ametal**, formando íons que se atraem. Ex.: Na⁺Cl⁻.\nCompostos iônicos: sólidos, PF alto, conduzem eletricidade **fundidos ou em solução**."
+    }
+   ]
+  },
+  {
+   "id": "qm040",
+   "tags": [
+    "ligações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a fórmula do composto entre **cálcio** (grupo 2) e **cloro** (grupo 17)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ca perde 2 e⁻ → **Ca²⁺**; Cl ganha 1 e⁻ → **Cl⁻**.\nPara neutralizar: 1 Ca²⁺ para 2 Cl⁻ → **CaCl₂**.\nDica: “cruzar as cargas”."
+    }
+   ]
+  },
+  {
+   "id": "qm041",
+   "tags": [
+    "ligações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a fórmula do composto entre **alumínio** (Al³⁺) e **oxigênio** (O²⁻)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cruzando as cargas: **Al₂O₃** (2 × +3 = +6 e 3 × −2 = −6)."
+    }
+   ]
+  },
+  {
+   "id": "qm042",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se forma a **ligação covalente**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **compartilhamento de pares de elétrons**, geralmente entre **ametais** (e H). Pode ser simples (–), dupla (=) ou tripla (≡).\nEx.: H₂ (H–H), O₂ (O=O), N₂ (N≡N)."
+    }
+   ]
+  },
+  {
+   "id": "qm043",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **ligação metálica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Átomos de metal formam um retículo de **cátions** imersos num **“mar de elétrons”** livres. Explica a **condutividade**, o **brilho** e a **maleabilidade** dos metais."
+    }
+   ]
+  },
+  {
+   "id": "qm044",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como prever a **geometria molecular** (teoria VSEPR)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os pares de elétrons ao redor do átomo central se **afastam ao máximo**:\n• 2 nuvens → **linear** (CO₂)\n• 3 nuvens → **trigonal plana** (BF₃)\n• 4 nuvens → **tetraédrica** (CH₄)\n• 3 ligantes + 1 par livre → **piramidal** (NH₃)\n• 2 ligantes + 2 pares livres → **angular** (H₂O)"
+    }
+   ]
+  },
+  {
+   "id": "qm045",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando uma molécula é **polar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando os vetores de polaridade das ligações **não se anulam**, ou seja, há um lado mais negativo.\n**Apolares**: CO₂, CH₄, BF₃, O₂ (simétricas).\n**Polares**: H₂O, NH₃, HCl.\nRegra prática: “semelhante dissolve semelhante” — polar dissolve polar."
+    }
+   ]
+  },
+  {
+   "id": "qm046",
+   "tags": [
+    "ligações",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Por que o óleo não se mistura com a água?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A água é **polar** e o óleo é **apolar**. As moléculas de água se atraem fortemente entre si (ligações de hidrogênio) e “expulsam” o óleo."
+    }
+   ]
+  },
+  {
+   "id": "qm047",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **forças intermoleculares**, da mais forte para a mais fraca?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Ligação de hidrogênio**: H ligado a **F, O ou N** (água, álcool, amônia).\n2. **Dipolo-dipolo** (dipolo permanente): moléculas polares (HCl).\n3. **Dipolo induzido / London**: moléculas apolares (CH₄, O₂).\nQuanto mais forte a força, **maior o ponto de ebulição**."
+    }
+   ]
+  },
+  {
+   "id": "qm048",
+   "tags": [
+    "ligações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Por que a água (H₂O, PE 100 °C) ferve muito acima do H₂S (PE ≈ −60 °C), se o H₂S é mais pesado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A água faz **ligações de hidrogênio** (H ligado a O), bem mais fortes que as forças dipolo-dipolo do H₂S. É preciso mais energia para separar as moléculas."
+    }
+   ]
+  },
+  {
+   "id": "qm049",
+   "tags": [
+    "ligações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Além do tipo de força, o que mais aumenta o **ponto de ebulição**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **massa/tamanho** da molécula (mais superfície de contato) e, entre isômeros, cadeias **menos ramificadas** (mais contato entre moléculas). Ex.: butano (PE ≈ −0,5 °C) > metilpropano (≈ −12 °C)."
+    }
+   ]
+  },
+  {
+   "id": "qm050",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **ácidos** e **bases** segundo **Arrhenius**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ácido**: em água, libera **H⁺** (H₃O⁺) como único cátion. Ex.: HCl → H⁺ + Cl⁻.\n**Base**: em água, libera **OH⁻** como único ânion. Ex.: NaOH → Na⁺ + OH⁻."
+    }
+   ]
+  },
+  {
+   "id": "qm051",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Defina ácido e base segundo **Brønsted-Lowry** e **Lewis**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Brønsted-Lowry**: ácido **doa H⁺** (próton); base **recebe H⁺**. Formam pares conjugados (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻).\n**Lewis**: ácido **recebe par de elétrons**; base **doa par de elétrons** (BF₃ é ácido de Lewis; NH₃ é base de Lewis)."
+    }
+   ]
+  },
+  {
+   "id": "qm052",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como dar nome aos **ácidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Hidrácidos** (sem oxigênio): ácido ___**ídrico** → HCl ácido clor**ídrico**, H₂S ácido sulf**ídrico**.\n**Oxiácidos**: ácido ___**ico** (mais O) ou ___**oso** (menos O) → H₂SO₄ sulfúr**ico**, H₂SO₃ sulfur**oso**, HNO₃ nítr**ico**, HNO₂ nitr**oso**.\nAinda: **hipo___oso** (HClO) e **per___ico** (HClO₄)."
+    }
+   ]
+  },
+  {
+   "id": "qm053",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como saber se um oxiácido é **forte**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Regra prática: (nº de O) − (nº de H ionizáveis):\n**≥ 2** → forte (HClO₄, H₂SO₄, HNO₃)\n**= 1** → moderado (H₃PO₄)\n**= 0** → fraco (HClO, H₃BO₃)\nHidrácidos fortes: **HCl, HBr, HI**. O HF é moderado/fraco."
+    }
+   ]
+  },
+  {
+   "id": "qm054",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como dar nome às **bases**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Hidróxido de** + nome do cátion: NaOH hidróxido de sódio, Ca(OH)₂ hidróxido de cálcio.\nSe o metal tem mais de uma carga, indica-se com romanos: **Fe(OH)₃** hidróxido de ferro **III** (ou férrico); Fe(OH)₂ hidróxido de ferro II (ou ferroso).\n**Bases fortes**: dos metais alcalinos e alcalinoterrosos (exceto Be e Mg)."
+    }
+   ]
+  },
+  {
+   "id": "qm055",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **reação de neutralização**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ácido + base → sal + água**.\nEx.: HCl + NaOH → **NaCl** + H₂O\nH₂SO₄ + 2 NaOH → **Na₂SO₄** + 2 H₂O"
+    }
+   ]
+  },
+  {
+   "id": "qm056",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como dar nome aos **sais**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Troca-se a terminação do ácido:\n**ídrico → eto** (HCl → clor**eto**)\n**ico → ato** (H₂SO₄ → sulf**ato**)\n**oso → ito** (H₂SO₃ → sulf**ito**)\nDepois: “de” + cátion. Ex.: NaCl **cloreto de sódio**, CaCO₃ **carbonato de cálcio**, KNO₃ **nitrato de potássio**."
+    }
+   ]
+  },
+  {
+   "id": "qm057",
+   "tags": [
+    "funções inorgânicas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dê o nome: (a) Na₂SO₄ · (b) CaCO₃ · (c) KNO₂ · (d) NaHCO₃."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **sulfato de sódio**\n(b) **carbonato de cálcio**\n(c) **nitrito de potássio**\n(d) **hidrogenocarbonato de sódio** (bicarbonato de sódio)"
+    }
+   ]
+  },
+  {
+   "id": "qm058",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os tipos de **óxidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ácidos**: de ametais; com água formam ácidos (CO₂, SO₃, NO₂) → chuva ácida.\n**Básicos**: de metais alcalinos/alcalinoterrosos; com água formam bases (Na₂O, CaO).\n**Neutros**: não reagem com água, ácido ou base (CO, NO, N₂O).\n**Anfóteros**: reagem com ácidos e bases (ZnO, Al₂O₃).\n**Peróxidos**: oxigênio com Nox −1 (H₂O₂, Na₂O₂)."
+    }
+   ]
+  },
+  {
+   "id": "qm059",
+   "tags": [
+    "funções inorgânicas",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como se forma a **chuva ácida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Óxidos ácidos liberados na queima de combustíveis reagem com a água da chuva:\nSO₃ + H₂O → **H₂SO₄**\n2 NO₂ + H₂O → **HNO₃** + HNO₂\nA chuva “normal” já é levemente ácida (pH ≈ 5,6) por causa do CO₂."
+    }
+   ]
+  },
+  {
+   "id": "qm060",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o **papel de tornassol** e a **fenolftaleína** identificam ácidos e bases?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tornassol**: azul → **vermelho** em ácido; vermelho → **azul** em base.\n**Fenolftaleína**: **incolor** em ácido e neutro; **rosa** em meio básico."
+    }
+   ]
+  },
+  {
+   "id": "qm061",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os tipos clássicos de **reações químicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Síntese/adição**: A + B → AB (2 H₂ + O₂ → 2 H₂O)\n**Decomposição/análise**: AB → A + B (CaCO₃ → CaO + CO₂)\n**Simples troca/deslocamento**: A + BC → AC + B (Zn + 2 HCl → ZnCl₂ + H₂)\n**Dupla troca**: AB + CD → AD + CB (NaCl + AgNO₃ → AgCl↓ + NaNO₃)"
+    }
+   ]
+  },
+  {
+   "id": "qm062",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais sinais indicam que **ocorreu uma reação química**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Formação de **gás** (bolhas), formação de **precipitado** (sólido), **mudança de cor**, **liberação ou absorção de calor/luz**, mudança de cheiro."
+    }
+   ]
+  },
+  {
+   "id": "qm063",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **balancear** uma equação pelo método das tentativas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ordem prática: **metais → ametais → C → H → O**. Ajuste os coeficientes (nunca os índices!) até que cada elemento tenha a mesma quantidade nos dois lados."
+    }
+   ]
+  },
+  {
+   "id": "qm064",
+   "tags": [
+    "reações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Balanceie: Fe + O₂ → Fe₂O₃"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**4 Fe + 3 O₂ → 2 Fe₂O₃**\nConferindo: Fe = 4 e 4; O = 6 e 6."
+    }
+   ]
+  },
+  {
+   "id": "qm065",
+   "tags": [
+    "reações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Balanceie a combustão do propano: C₃H₈ + O₂ → CO₂ + H₂O"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O**\nC: 3 = 3 · H: 8 = 8 · O: 10 = 6 + 4"
+    }
+   ]
+  },
+  {
+   "id": "qm066",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as regras básicas do **número de oxidação (Nox)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Substância simples: **0**\n• H: **+1** (em hidretos metálicos, −1)\n• O: **−2** (peróxidos −1; OF₂ +2)\n• Metais alcalinos **+1**; alcalinoterrosos **+2**\n• Soma dos Nox: **0** na molécula e igual à **carga** no íon"
+    }
+   ]
+  },
+  {
+   "id": "qm067",
+   "tags": [
+    "reações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Calcule o Nox do enxofre em H₂SO₄ e do manganês em KMnO₄."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "H₂SO₄: 2(+1) + S + 4(−2) = 0 → **S = +6**\nKMnO₄: (+1) + Mn + 4(−2) = 0 → **Mn = +7**"
+    }
+   ]
+  },
+  {
+   "id": "qm068",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **oxidação**, **redução**, **agente oxidante** e **agente redutor**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Oxidação**: perda de elétrons → Nox **aumenta**.\n**Redução**: ganho de elétrons → Nox **diminui**.\n**Agente oxidante**: a espécie que **se reduz** (provoca a oxidação do outro).\n**Agente redutor**: a espécie que **se oxida**."
+    }
+   ]
+  },
+  {
+   "id": "qm069",
+   "tags": [
+    "reações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, quem oxida, quem reduz e quais os agentes?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Zn** vai de 0 a +2 → **oxida** → é o **agente redutor**.\n**Cu²⁺** vai de +2 a 0 → **reduz** → é o **agente oxidante**."
+    }
+   ]
+  },
+  {
+   "id": "qm070",
+   "tags": [
+    "estequiometria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **massa atômica** e **massa molecular**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Massa atômica**: massa do átomo em **u** (1 u = 1/12 do ¹²C).\n**Massa molecular**: soma das massas atômicas. Ex.: H₂O = 2(1) + 16 = **18 u**."
+    }
+   ]
+  },
+  {
+   "id": "qm071",
+   "tags": [
+    "estequiometria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **mol** e a **constante de Avogadro**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mol** é a quantidade de matéria que contém **6,02 × 10²³** entidades (átomos, moléculas, íons).\n**Massa molar (M)**: massa de 1 mol, em g/mol, numericamente igual à massa molecular (H₂O = 18 g/mol).\n**n = m / M**"
+    }
+   ]
+  },
+  {
+   "id": "qm072",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantos mols e quantas moléculas há em **36 g de água** (M = 18 g/mol)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "n = 36 / 18 = **2 mol**\nMoléculas = 2 × 6,02 × 10²³ = **1,204 × 10²⁴**"
+    }
+   ]
+  },
+  {
+   "id": "qm073",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantas moléculas há em **4,4 g de CO₂** (C = 12, O = 16)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "M(CO₂) = 12 + 2·16 = 44 g/mol\nn = 4,4 / 44 = 0,1 mol\nMoléculas = 0,1 × 6,02 × 10²³ = **6,02 × 10²²**"
+    }
+   ]
+  },
+  {
+   "id": "qm074",
+   "tags": [
+    "estequiometria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **volume molar** de um gás nas CNTP?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nas **CNTP** (0 °C e 1 atm), **1 mol de qualquer gás ocupa 22,4 L** (gás ideal)."
+    }
+   ]
+  },
+  {
+   "id": "qm075",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o volume ocupado por **88 g de CO₂** nas CNTP?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "n = 88 / 44 = 2 mol\nV = 2 × 22,4 = **44,8 L**"
+    }
+   ]
+  },
+  {
+   "id": "qm076",
+   "tags": [
+    "estequiometria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o roteiro para resolver um problema de **estequiometria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. Escreva e **balanceie** a equação.\n2. Leia a proporção em **mols** pelos coeficientes.\n3. Converta para a unidade pedida (massa, volume, moléculas).\n4. Monte a **regra de três**."
+    }
+   ]
+  },
+  {
+   "id": "qm077",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Na combustão CH₄ + 2 O₂ → CO₂ + 2 H₂O, que massa de CO₂ se forma a partir de **32 g de metano**? (C = 12, H = 1, O = 16)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1 mol CH₄ (16 g) → 1 mol CO₂ (44 g)\n32 g CH₄ → x\nx = 32 × 44 / 16 = **88 g de CO₂**"
+    }
+   ]
+  },
+  {
+   "id": "qm078",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Na reação 2 H₂ + O₂ → 2 H₂O, misturam-se **4 g de H₂** e **48 g de O₂**. Qual é o reagente limitante e quanta água se forma?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "n(H₂) = 4/2 = 2 mol · n(O₂) = 48/32 = 1,5 mol\n2 mol de H₂ precisam de só **1 mol** de O₂ → o **H₂ é o limitante** (sobram 0,5 mol = 16 g de O₂).\nÁgua: 2 mol = **36 g**."
+    }
+   ]
+  },
+  {
+   "id": "qm079",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Aquecendo **100 g de CaCO₃** (CaCO₃ → CaO + CO₂), obtiveram-se **42 g de CaO**. Qual o rendimento? (Ca = 40, C = 12, O = 16)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Teórico: 100 g CaCO₃ (1 mol) → 56 g CaO (1 mol)\nRendimento = 42 / 56 × 100 = **75%**"
+    }
+   ]
+  },
+  {
+   "id": "qm080",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um calcário tem **80%** de CaCO₃. Que massa de CO₂ se obtém de **200 g** desse calcário?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "CaCO₃ puro = 0,80 × 200 = 160 g\n100 g CaCO₃ → 44 g CO₂\n160 g → x = 160 × 44 / 100 = **70,4 g de CO₂**"
+    }
+   ]
+  },
+  {
+   "id": "qm081",
+   "tags": [
+    "estequiometria",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um composto tem **40% de C**, **6,7% de H** e **53,3% de O**. Qual a fórmula mínima?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em 100 g: C = 40/12 = 3,33 mol · H = 6,7/1 = 6,7 mol · O = 53,3/16 = 3,33 mol\nDividindo pelo menor (3,33): C = 1, H = 2, O = 1\nFórmula mínima: **CH₂O**"
+    }
+   ]
+  },
+  {
+   "id": "qm082",
+   "tags": [
+    "gases",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **transformações gasosas** e suas leis?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Isotérmica** (T constante) — Boyle: **P₁V₁ = P₂V₂**\n**Isobárica** (P constante) — Charles/Gay-Lussac: **V₁/T₁ = V₂/T₂**\n**Isocórica** (V constante): **P₁/T₁ = P₂/T₂**\n**Equação geral**: **P₁V₁/T₁ = P₂V₂/T₂**\n⚠️ Temperatura sempre em **kelvin**: T(K) = T(°C) + 273."
+    }
+   ]
+  },
+  {
+   "id": "qm083",
+   "tags": [
+    "gases",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um gás ocupa **6 L a 2 atm**. Comprimido à temperatura constante para **3 L**, qual a nova pressão?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Boyle: P₁V₁ = P₂V₂\n2 × 6 = P₂ × 3 → **P₂ = 4 atm**"
+    }
+   ]
+  },
+  {
+   "id": "qm084",
+   "tags": [
+    "gases",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um gás ocupa **2 L a 27 °C**. A pressão constante, qual o volume a **327 °C**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "T₁ = 300 K · T₂ = 600 K\nV₁/T₁ = V₂/T₂ → 2/300 = V₂/600 → **V₂ = 4 L**\n(Dobrou a temperatura **em kelvin**, dobrou o volume.)"
+    }
+   ]
+  },
+  {
+   "id": "qm085",
+   "tags": [
+    "gases",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **equação de Clapeyron**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**PV = nRT**\nCom P em atm e V em L: **R = 0,082 atm·L/(mol·K)**.\nCom P em mmHg: R = 62,3 mmHg·L/(mol·K)."
+    }
+   ]
+  },
+  {
+   "id": "qm086",
+   "tags": [
+    "gases",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a pressão de **2 mol** de gás em **8,2 L** a **27 °C**? (R = 0,082)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "T = 300 K\nP = nRT / V = 2 × 0,082 × 300 / 8,2 = 49,2 / 8,2 = **6 atm**"
+    }
+   ]
+  },
+  {
+   "id": "qm087",
+   "tags": [
+    "gases",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **lei de Dalton** das pressões parciais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Numa mistura gasosa, a pressão total é a **soma das pressões parciais**: P = p₁ + p₂ + …\nE **pᵢ = xᵢ · P**, onde xᵢ é a fração molar do gás."
+    }
+   ]
+  },
+  {
+   "id": "qm088",
+   "tags": [
+    "gases",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O ar tem cerca de 21% (em mols) de O₂. Ao nível do mar (1 atm), qual a pressão parcial do O₂?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "p(O₂) = x · P = 0,21 × 1 = **0,21 atm**"
+    }
+   ]
+  },
+  {
+   "id": "qm089",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **soluto**, **solvente** e **coeficiente de solubilidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Soluto**: o que se dissolve. **Solvente**: o que dissolve (geralmente em maior quantidade).\n**Coeficiente de solubilidade**: máximo de soluto que se dissolve numa quantidade de solvente, a uma temperatura."
+    }
+   ]
+  },
+  {
+   "id": "qm090",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Solução **insaturada**, **saturada**, **saturada com corpo de fundo** e **supersaturada**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Insaturada**: abaixo do limite.\n**Saturada**: no limite.\n**Com corpo de fundo**: passou do limite; o excesso fica no fundo.\n**Supersaturada**: acima do limite sem precipitar — **instável** (qualquer perturbação precipita o excesso)."
+    }
+   ]
+  },
+  {
+   "id": "qm091",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a temperatura afeta a solubilidade de **sólidos** e de **gases**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sólidos**: em geral a solubilidade **aumenta** com a temperatura (dissolução endotérmica).\n**Gases**: a solubilidade **diminui** com o aumento da temperatura e **aumenta** com a pressão (refrigerante perde gás quando esquenta)."
+    }
+   ]
+  },
+  {
+   "id": "qm092",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais **unidades de concentração**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Concentração comum**: C = m(soluto) / V(solução) → g/L\n**Molaridade**: M = n(soluto) / V(solução em L) → mol/L\n**Título**: τ = m(soluto) / m(solução) (× 100 = %)\n**ppm**: partes de soluto por milhão de partes de solução (1 ppm ≈ 1 mg/kg ≈ 1 mg/L em água)"
+    }
+   ]
+  },
+  {
+   "id": "qm093",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dissolvem-se **20 g de NaCl** em água até **500 mL** de solução. Qual a concentração comum?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "C = 20 g / 0,5 L = **40 g/L**"
+    }
+   ]
+  },
+  {
+   "id": "qm094",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a molaridade de **5,85 g de NaCl** (M = 58,5 g/mol) em **250 mL** de solução?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "n = 5,85 / 58,5 = 0,1 mol\nM = 0,1 / 0,25 = **0,4 mol/L**"
+    }
+   ]
+  },
+  {
+   "id": "qm095",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma solução tem **30 g de soluto** e **120 g de água**. Qual o título em porcentagem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Massa da solução = 30 + 120 = 150 g\nτ = 30 / 150 = 0,20 → **20%**"
+    }
+   ]
+  },
+  {
+   "id": "qm096",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma água tem **0,002 g de chumbo** em **1 kg**. Qual a concentração em ppm?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "0,002 g = 2 mg → 2 mg/kg = **2 ppm**"
+    }
+   ]
+  },
+  {
+   "id": "qm097",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a fórmula da **diluição**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A quantidade de soluto **não muda**:\n**C₁ · V₁ = C₂ · V₂** (vale para g/L ou mol/L)"
+    }
+   ]
+  },
+  {
+   "id": "qm098",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quanta água é preciso adicionar a **100 mL** de uma solução **2 mol/L** para que ela fique **0,5 mol/L**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "2 × 100 = 0,5 × V₂ → V₂ = **400 mL**\nÁgua a adicionar = 400 − 100 = **300 mL**"
+    }
+   ]
+  },
+  {
+   "id": "qm099",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Misturam-se **200 mL** de NaCl **1 mol/L** com **300 mL** de NaCl **2 mol/L**. Qual a molaridade final?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "n = 0,2 × 1 + 0,3 × 2 = 0,2 + 0,6 = 0,8 mol\nV = 0,5 L\nM = 0,8 / 0,5 = **1,6 mol/L**"
+    }
+   ]
+  },
+  {
+   "id": "qm100",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **propriedades coligativas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dependem do **número de partículas** de soluto, não da natureza dele:\n• **Tonoscopia**: diminui a pressão de vapor\n• **Ebulioscopia**: aumenta o ponto de **ebulição**\n• **Crioscopia**: diminui o ponto de **congelamento**\n• **Osmose**: solvente passa pela membrana do meio **menos** concentrado para o **mais** concentrado"
+    }
+   ]
+  },
+  {
+   "id": "qm101",
+   "tags": [
+    "soluções",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Dê exemplos do dia a dia das propriedades coligativas."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Sal nas estradas** no inverno: abaixa o ponto de congelamento da água (crioscopia).\n• **Aditivo no radiador**: aumenta o PE e diminui o PC.\n• **Salada murcha** com sal: a água sai das folhas por **osmose**.\n• **Carne salgada** (charque) se conserva: microrganismos perdem água."
+    }
+   ]
+  },
+  {
+   "id": "qm102",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual efeito coligativo é maior: solução 0,1 mol/L de **glicose** ou de **NaCl**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**NaCl**: ele se dissocia em Na⁺ e Cl⁻, gerando **0,2 mol/L de partículas**. A glicose não se dissocia (0,1 mol/L). O efeito do NaCl é cerca de **o dobro**."
+    }
+   ]
+  },
+  {
+   "id": "qm103",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre reação **exotérmica** e **endotérmica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Exotérmica**: **libera** calor → **ΔH < 0** (combustão, respiração).\n**Endotérmica**: **absorve** calor → **ΔH > 0** (fotossíntese, cozimento, derretimento do gelo).\nΔH = H(produtos) − H(reagentes)."
+    }
+   ]
+  },
+  {
+   "id": "qm104",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **entalpia de formação** e quanto vale para substâncias simples?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É o ΔH da formação de **1 mol** de substância a partir das **substâncias simples** no estado padrão (25 °C, 1 atm).\nSubstâncias simples no estado mais estável (O₂, H₂, C grafite) têm **ΔHf = 0**."
+    }
+   ]
+  },
+  {
+   "id": "qm105",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como calcular ΔH com **entalpias de formação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ΔH = Σ ΔHf(produtos) − Σ ΔHf(reagentes)**, multiplicando cada ΔHf pelo coeficiente da equação."
+    }
+   ]
+  },
+  {
+   "id": "qm106",
+   "tags": [
+    "termoquímica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Calcule o ΔH da combustão CH₄ + 2 O₂ → CO₂ + 2 H₂O(l), sabendo ΔHf: CH₄ = −75, CO₂ = −394, H₂O(l) = −286 kJ/mol."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Produtos: −394 + 2(−286) = −966\nReagentes: −75 + 0 = −75\nΔH = −966 − (−75) = **−891 kJ/mol** (exotérmica)"
+    }
+   ]
+  },
+  {
+   "id": "qm107",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **Lei de Hess**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O ΔH de uma reação depende só dos estados **inicial e final**, não do caminho. Por isso, podemos **somar equações** (invertendo e multiplicando quando preciso) e somar seus ΔH.\nInverter a equação → **troca o sinal** do ΔH. Multiplicar → multiplica o ΔH."
+    }
+   ]
+  },
+  {
+   "id": "qm108",
+   "tags": [
+    "termoquímica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dados:\nC + O₂ → CO₂  ΔH = −394 kJ\nCO + ½ O₂ → CO₂  ΔH = −283 kJ\nCalcule o ΔH de C + ½ O₂ → CO."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Mantém a 1ª e **inverte** a 2ª:\nC + O₂ → CO₂  ΔH = −394\nCO₂ → CO + ½ O₂  ΔH = +283\nSomando: C + ½ O₂ → CO  **ΔH = −111 kJ**"
+    }
+   ]
+  },
+  {
+   "id": "qm109",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **energias de ligação** para calcular ΔH?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Quebrar** ligações **absorve** energia (+); **formar** ligações **libera** (−).\n**ΔH = Σ(ligações quebradas) − Σ(ligações formadas)**"
+    }
+   ]
+  },
+  {
+   "id": "qm110",
+   "tags": [
+    "termoquímica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Calcule o ΔH de H₂ + Cl₂ → 2 HCl. Energias: H–H = 436, Cl–Cl = 243, H–Cl = 432 kJ/mol."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quebradas: 436 + 243 = 679 kJ\nFormadas: 2 × 432 = 864 kJ\nΔH = 679 − 864 = **−185 kJ** (exotérmica)"
+    }
+   ]
+  },
+  {
+   "id": "qm111",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **velocidade de reação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A variação da quantidade de reagente consumido (ou de produto formado) **por unidade de tempo**. Ex.: mol/(L·s)."
+    }
+   ]
+  },
+  {
+   "id": "qm112",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais condições são necessárias para uma reação ocorrer (**teoria das colisões**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As partículas precisam **colidir**, com **orientação favorável** e com energia **igual ou maior que a energia de ativação** (colisão efetiva)."
+    }
+   ]
+  },
+  {
+   "id": "qm113",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais fatores **aumentam a velocidade** de uma reação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Temperatura** maior (mais colisões e mais energéticas)\n• **Concentração** maior dos reagentes\n• **Superfície de contato** maior (comprimido em pó dissolve mais rápido que inteiro)\n• **Pressão** maior (para gases)\n• **Catalisador**"
+    }
+   ]
+  },
+  {
+   "id": "qm114",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como age um **catalisador**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Oferece um **caminho alternativo com menor energia de ativação**. Acelera a reação **sem ser consumido** e **não altera o ΔH** nem a posição do equilíbrio. Ex.: enzimas, conversor catalítico dos carros."
+    }
+   ]
+  },
+  {
+   "id": "qm115",
+   "tags": [
+    "cinética",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Por que guardamos alimentos na **geladeira**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A temperatura baixa **diminui a velocidade** das reações de decomposição e da ação dos microrganismos."
+    }
+   ]
+  },
+  {
+   "id": "qm116",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **lei de velocidade** (lei da ação das massas)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para uma etapa elementar aA + bB → produtos: **v = k [A]ᵃ [B]ᵇ**.\nOs expoentes são as **ordens** da reação. Em reações não elementares, as ordens são obtidas **experimentalmente** (etapa lenta)."
+    }
+   ]
+  },
+  {
+   "id": "qm117",
+   "tags": [
+    "cinética",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Para v = k [A]² [B], o que acontece com a velocidade ao **dobrar [A]**? E ao dobrar **[A] e [B]**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dobrando [A]: 2² = **4 vezes** maior.\nDobrando os dois: 2² × 2 = **8 vezes** maior."
+    }
+   ]
+  },
+  {
+   "id": "qm118",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que caracteriza o **equilíbrio químico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Numa reação **reversível** (⇌), a velocidade direta **iguala** a velocidade inversa. As concentrações ficam **constantes** (não necessariamente iguais). É um equilíbrio **dinâmico**: as reações continuam ocorrendo."
+    }
+   ]
+  },
+  {
+   "id": "qm119",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como escrever a **constante de equilíbrio Kc**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para aA + bB ⇌ cC + dD:\n**Kc = [C]ᶜ [D]ᵈ / ([A]ᵃ [B]ᵇ)**\nSólidos e líquidos puros **não entram**. Kc só muda com a **temperatura**.\nKc > 1 → favorece produtos; Kc < 1 → favorece reagentes."
+    }
+   ]
+  },
+  {
+   "id": "qm120",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Para N₂ + 3 H₂ ⇌ 2 NH₃, no equilíbrio: [N₂] = 0,1; [H₂] = 0,2; [NH₃] = 0,2 mol/L. Calcule Kc."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Kc = [NH₃]² / ([N₂][H₂]³)\nKc = (0,2)² / (0,1 × 0,2³) = 0,04 / (0,1 × 0,008) = 0,04 / 0,0008 = **50**"
+    }
+   ]
+  },
+  {
+   "id": "qm121",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz o **Princípio de Le Chatelier**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando um equilíbrio sofre uma perturbação, ele se **desloca no sentido que a reduz**:\n• Adicionar substância → desloca para **consumi-la**\n• Aumentar a **pressão** → lado com **menos mols de gás**\n• Aumentar a **temperatura** → sentido **endotérmico**\n• **Catalisador**: **não desloca** (só acelera a chegada ao equilíbrio)"
+    }
+   ]
+  },
+  {
+   "id": "qm122",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Para N₂ + 3 H₂ ⇌ 2 NH₃ (ΔH < 0), o que favorece a produção de **amônia**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Aumentar a pressão** (4 mols de gás → 2 mols)\n• **Diminuir a temperatura** (sentido direto é exotérmico)\n• **Adicionar N₂ ou H₂** e **retirar NH₃**\nNa indústria (processo Haber-Bosch) usa-se alta pressão, catalisador de ferro e temperatura intermediária para não ficar lento demais."
+    }
+   ]
+  },
+  {
+   "id": "qm123",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **produto iônico da água (Kw)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "H₂O ⇌ H⁺ + OH⁻\n**Kw = [H⁺][OH⁻] = 10⁻¹⁴** a 25 °C.\nNa água pura: [H⁺] = [OH⁻] = 10⁻⁷ mol/L."
+    }
+   ]
+  },
+  {
+   "id": "qm124",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se calculam **pH** e **pOH**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**pH = −log [H⁺]** · **pOH = −log [OH⁻]**\nA 25 °C: **pH + pOH = 14**.\npH < 7 ácido · pH = 7 neutro · pH > 7 básico.\nCada unidade de pH = **10 vezes** mais ou menos ácido."
+    }
+   ]
+  },
+  {
+   "id": "qm125",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o pH de uma solução de **HCl 0,01 mol/L** (ácido forte)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ionização total: [H⁺] = 0,01 = 10⁻² mol/L\npH = −log 10⁻² = **2**"
+    }
+   ]
+  },
+  {
+   "id": "qm126",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o pH de uma solução de **NaOH 0,001 mol/L** a 25 °C?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "[OH⁻] = 10⁻³ → pOH = 3\npH = 14 − 3 = **11**"
+    }
+   ]
+  },
+  {
+   "id": "qm127",
+   "tags": [
+    "equilíbrio",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Quanto o suco de limão (pH 2) é mais ácido que o tomate (pH 4)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Diferença de 2 unidades → 10² = **100 vezes** mais ácido."
+    }
+   ]
+  },
+  {
+   "id": "qm128",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como calcular o pH de um **ácido fraco**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para HA ⇌ H⁺ + A⁻, com constante **Ka**: se o ácido é pouco ionizado,\n**[H⁺] ≈ √(Ka · C)**\nGrau de ionização: α = [H⁺] / C."
+    }
+   ]
+  },
+  {
+   "id": "qm129",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um ácido fraco **0,1 mol/L** tem **Ka = 10⁻⁵**. Qual o pH e o grau de ionização?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "[H⁺] = √(10⁻⁵ × 10⁻¹) = √10⁻⁶ = 10⁻³ mol/L\n**pH = 3**\nα = 10⁻³ / 10⁻¹ = 10⁻² = **1%**"
+    }
+   ]
+  },
+  {
+   "id": "qm130",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **hidrólise salina**? Como prever o pH da solução de um sal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Íons do sal reagem com a água. Regra: **“quem é forte manda”**:\n• Ácido forte + base forte → **neutro** (NaCl)\n• Ácido fraco + base forte → **básico** (Na₂CO₃, CH₃COONa)\n• Ácido forte + base fraca → **ácido** (NH₄Cl)"
+    }
+   ]
+  },
+  {
+   "id": "qm131",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **solução tampão**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma solução que **resiste a variações de pH** ao receber pequenas quantidades de ácido ou base. Formada por **ácido fraco + sal da sua base conjugada** (ou base fraca + seu sal).\nEx.: CH₃COOH/CH₃COONa; no **sangue**, H₂CO₃/HCO₃⁻ mantém pH ≈ 7,4.\n**Henderson-Hasselbalch**: pH = pKa + log([A⁻]/[HA])"
+    }
+   ]
+  },
+  {
+   "id": "qm132",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **produto de solubilidade (Kps)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Constante de equilíbrio de um sal **pouco solúvel** com seus íons. Ex.: AgCl(s) ⇌ Ag⁺ + Cl⁻ → **Kps = [Ag⁺][Cl⁻]**.\nSe o produto das concentrações passa do Kps, **precipita**."
+    }
+   ]
+  },
+  {
+   "id": "qm133",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O Kps do AgCl é **1,0 × 10⁻¹⁰**. Qual a solubilidade (em mol/L)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "AgCl ⇌ Ag⁺ + Cl⁻ → [Ag⁺] = [Cl⁻] = s\nKps = s² = 10⁻¹⁰ → **s = 1,0 × 10⁻⁵ mol/L**"
+    }
+   ]
+  },
+  {
+   "id": "qm134",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **pilha** (célula galvânica)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um dispositivo que transforma **energia química em elétrica** por uma reação de oxirredução **espontânea**. Os elétrons fluem pelo fio do **ânodo** para o **cátodo**."
+    }
+   ]
+  },
+  {
+   "id": "qm135",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Na pilha, o que acontece no **ânodo** e no **cátodo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ânodo**: polo **negativo**, ocorre **oxidação**, o eletrodo **se desgasta**.\n**Cátodo**: polo **positivo**, ocorre **redução**, o eletrodo **ganha massa** (deposição).\nMacete: **ânodo-oxidação** (vogais), **cátodo-redução** (consoantes)."
+    }
+   ]
+  },
+  {
+   "id": "qm136",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como calcular a **ddp** de uma pilha com potenciais de redução?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**ΔE = E°(maior) − E°(menor)** = E°red(cátodo) − E°red(ânodo).\nQuem tem **maior potencial de redução** se **reduz** (cátodo).\nΔE > 0 → processo espontâneo."
+    }
+   ]
+  },
+  {
+   "id": "qm137",
+   "tags": [
+    "eletroquímica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Pilha de Daniell: E°(Zn²⁺/Zn) = −0,76 V e E°(Cu²⁺/Cu) = +0,34 V. Qual a ddp, o ânodo e o cátodo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cu tem maior E° → **reduz** → **cátodo** (+).\nZn **oxida** → **ânodo** (−).\nΔE = 0,34 − (−0,76) = **1,10 V**\nReação global: Zn + Cu²⁺ → Zn²⁺ + Cu"
+    }
+   ]
+  },
+  {
+   "id": "qm138",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve a **ponte salina**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Manter a **neutralidade elétrica** das duas soluções, permitindo a migração de íons e fechando o circuito."
+    }
+   ]
+  },
+  {
+   "id": "qm139",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **eletrólise**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma reação de oxirredução **não espontânea**, forçada por uma **fonte de corrente elétrica** (energia elétrica → química).\nNa eletrólise, o **ânodo é positivo** (oxidação) e o **cátodo é negativo** (redução) — o contrário da pilha.\nUsos: produção de alumínio, cloro, soda cáustica, **galvanoplastia** (cromação, douração)."
+    }
+   ]
+  },
+  {
+   "id": "qm140",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como calcular a massa depositada na eletrólise (**leis de Faraday**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Q = i · t** (carga em coulombs = corrente × tempo em s)\n**1 mol de elétrons = 96 500 C** (1 faraday)\nDepois, use a semirreação para relacionar mols de elétrons e mols de metal."
+    }
+   ]
+  },
+  {
+   "id": "qm141",
+   "tags": [
+    "eletroquímica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma corrente de **10 A** passa por **965 s** numa solução de Cu²⁺ (Cu = 63,5). Qual a massa de cobre depositada?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Q = 10 × 965 = 9 650 C → 9 650 / 96 500 = **0,1 mol de e⁻**\nCu²⁺ + 2 e⁻ → Cu → 0,1 mol e⁻ deposita 0,05 mol de Cu\nm = 0,05 × 63,5 = **3,175 g de cobre**"
+    }
+   ]
+  },
+  {
+   "id": "qm142",
+   "tags": [
+    "eletroquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **corrosão** e como proteger o ferro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Oxidação de metais pelo ambiente (ferrugem: Fe + O₂ + H₂O).\nProteções: **pintura**, **galvanização** (revestir com zinco), **metal de sacrifício** (Mg ou Zn, que oxidam no lugar do ferro — cascos de navio), **cromação**."
+    }
+   ]
+  },
+  {
+   "id": "qm143",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as características do **carbono** (postulados de Kekulé)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **tetravalente** (faz 4 ligações), forma **cadeias** longas e estáveis, faz ligações simples, duplas e triplas, e liga-se a H, O, N, halogênios etc."
+    }
+   ]
+  },
+  {
+   "id": "qm144",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como classificar um carbono em **primário, secundário, terciário e quaternário**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pelo número de **outros carbonos** ligados a ele:\n**Primário**: 1 (ou nenhum) · **Secundário**: 2 · **Terciário**: 3 · **Quaternário**: 4"
+    }
+   ]
+  },
+  {
+   "id": "qm145",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como classificar uma **cadeia carbônica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Aberta** (acíclica) ou **fechada** (cíclica); fechada pode ser **aromática** (anel benzênico)\n• **Normal** (reta) ou **ramificada**\n• **Saturada** (só simples) ou **insaturada** (dupla/tripla entre carbonos)\n• **Homogênea** ou **heterogênea** (heteroátomo — O, N, S — entre carbonos)"
+    }
+   ]
+  },
+  {
+   "id": "qm146",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como montar o **nome IUPAC** de um composto orgânico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Prefixo** (nº de C) + **infixo** (ligações) + **sufixo** (função)\nPrefixos: **met** 1, **et** 2, **prop** 3, **but** 4, **pent** 5, **hex** 6, **hept** 7, **oct** 8, **non** 9, **dec** 10\nInfixos: **an** (simples), **en** (dupla), **in** (tripla)\nSufixo dos hidrocarbonetos: **o** → met**an**o, et**en**o, et**in**o"
+    }
+   ]
+  },
+  {
+   "id": "qm147",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **hidrocarbonetos** e suas fórmulas gerais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Alcanos**: só ligações simples → **CₙH₂ₙ₊₂** (metano CH₄, butano C₄H₁₀)\n**Alcenos**: uma dupla → **CₙH₂ₙ** (eteno C₂H₄)\n**Alcinos**: uma tripla → **CₙH₂ₙ₋₂** (etino C₂H₂, o acetileno)\n**Ciclanos**: CₙH₂ₙ · **Aromáticos**: anel benzênico (benzeno C₆H₆)"
+    }
+   ]
+  },
+  {
+   "id": "qm148",
+   "tags": [
+    "orgânica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dê o nome IUPAC: CH₃–CH(CH₃)–CH₂–CH₃"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cadeia principal: 4 carbonos (but-) só com simples (-an-o) → butano\nRamificação metil no carbono 2\nNome: **2-metilbutano**"
+    }
+   ]
+  },
+  {
+   "id": "qm149",
+   "tags": [
+    "orgânica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dê o nome: CH₂=CH–CH₂–CH₃"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "4 carbonos, dupla começando no carbono 1 → **but-1-eno** (1-buteno)."
+    }
+   ]
+  },
+  {
+   "id": "qm150",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **grupos funcionais oxigenados** e seus sufixos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Álcool**: –OH em C saturado → **-ol** (etanol)\n**Fenol**: –OH ligado ao anel aromático\n**Aldeído**: –CHO na ponta → **-al** (etanal)\n**Cetona**: C=O no meio → **-ona** (propanona)\n**Ácido carboxílico**: –COOH → **ácido …-oico** (ácido etanoico)\n**Éster**: –COO–C → **…-ato de …-ila** (etanoato de etila)\n**Éter**: C–O–C → metoximetano"
+    }
+   ]
+  },
+  {
+   "id": "qm151",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **funções nitrogenadas** principais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Amina**: derivada da NH₃ (R–NH₂) → metilamina CH₃NH₂ (caráter **básico**).\n**Amida**: R–CO–NH₂ → etanamida. Ligações de amida unem os aminoácidos nas **proteínas** (ligação peptídica)."
+    }
+   ]
+  },
+  {
+   "id": "qm152",
+   "tags": [
+    "orgânica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Identifique a função: (a) CH₃–CH₂–OH (b) CH₃–CO–CH₃ (c) CH₃–COOH (d) CH₃–CHO (e) CH₃–O–CH₃"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **álcool** — etanol\n(b) **cetona** — propanona (acetona)\n(c) **ácido carboxílico** — ácido etanoico (acético, do vinagre)\n(d) **aldeído** — etanal\n(e) **éter** — metoximetano"
+    }
+   ]
+  },
+  {
+   "id": "qm153",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **isomeria**? Cite os tipos de isomeria **plana**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Compostos diferentes com a **mesma fórmula molecular**.\n**Plana (constitucional)**:\n• **Função**: etanol × metoximetano (C₂H₆O)\n• **Cadeia**: butano × metilpropano\n• **Posição**: propan-1-ol × propan-2-ol\n• **Compensação (metameria)**: heteroátomo em posição diferente\n• **Tautomeria**: equilíbrio enol ⇌ aldeído/cetona"
+    }
+   ]
+  },
+  {
+   "id": "qm154",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando existe **isomeria geométrica (cis-trans)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em compostos com **ligação dupla** (ou anel) em que **cada carbono da dupla tem dois ligantes diferentes**.\n**Cis**: ligantes iguais do mesmo lado; **trans**: em lados opostos.\nEx.: but-2-eno tem cis e trans; but-1-eno **não** tem."
+    }
+   ]
+  },
+  {
+   "id": "qm155",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **isomeria óptica** e **carbono quiral**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ocorre em moléculas **assimétricas**, geralmente com **carbono quiral** (assimétrico): ligado a **4 grupos diferentes**.\nOs isômeros (**enantiômeros**) são imagens especulares não sobreponíveis e desviam a luz polarizada para lados opostos (dextrogiro +, levogiro −).\nMistura 50/50: **racêmica** (opticamente inativa).\nNº de isômeros ópticos ativos = **2ⁿ** (n = carbonos quirais diferentes)."
+    }
+   ]
+  },
+  {
+   "id": "qm156",
+   "tags": [
+    "orgânica",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · O ácido lático (CH₃–CH(OH)–COOH) tem isomeria óptica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**: o carbono do meio está ligado a 4 grupos diferentes (CH₃, OH, H e COOH) → é **quiral**. Há 2 enantiômeros (D e L)."
+    }
+   ]
+  },
+  {
+   "id": "qm157",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Que tipo de reação é típico dos **alcanos**, **alcenos** e **aromáticos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Alcanos**: **substituição** (halogenação com luz): CH₄ + Cl₂ → CH₃Cl + HCl.\n**Alcenos/alcinos**: **adição** na dupla/tripla (hidrogenação, halogenação, adição de HX e de água).\n**Aromáticos**: **substituição** no anel (nitração, halogenação, alquilação), pois o anel é muito estável."
+    }
+   ]
+  },
+  {
+   "id": "qm158",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **regra de Markovnikov**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Na adição de HX (ou H₂O) a um alceno assimétrico, o **H entra no carbono da dupla mais hidrogenado** e o X no menos hidrogenado.\nEx.: CH₂=CH–CH₃ + HBr → CH₃–**CHBr**–CH₃ (2-bromopropano)."
+    }
+   ]
+  },
+  {
+   "id": "qm159",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **esterificação** e **saponificação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Esterificação**: ácido carboxílico + álcool ⇌ **éster** + água (reversível, catalisada por ácido). Ésteres dão aroma de frutas.\n**Saponificação**: éster (gordura) + base forte → **sal de ácido graxo (sabão)** + álcool (glicerol)."
+    }
+   ]
+  },
+  {
+   "id": "qm160",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece na **oxidação de álcoois**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Álcool primário** → aldeído → ácido carboxílico\n**Álcool secundário** → cetona\n**Álcool terciário** → não oxida (em condições brandas)\nEx.: etanol → etanal → ácido acético (vinho virando vinagre)."
+    }
+   ]
+  },
+  {
+   "id": "qm161",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Combustão **completa** vs **incompleta**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Completa**: com oxigênio suficiente → **CO₂ + H₂O** (chama azul).\n**Incompleta**: pouco oxigênio → **CO** (tóxico) e/ou **C** (fuligem) + H₂O (chama amarelada)."
+    }
+   ]
+  },
+  {
+   "id": "qm162",
+   "tags": [
+    "orgânica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre polímeros de **adição** e de **condensação**? Dê exemplos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Adição**: monômeros com dupla se unem sem perder átomos → **polietileno**, **PVC**, **teflon**, poliestireno.\n**Condensação**: a união libera uma molécula pequena (geralmente água) → **náilon**, **PET**, poliésteres.\n**Naturais**: amido, celulose, proteínas, borracha natural."
+    }
+   ]
+  },
+  {
+   "id": "qm163",
+   "tags": [
+    "radioatividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **emissões radioativas** e o que acontece com o núcleo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Alfa (α)**: núcleo de hélio (2 prótons + 2 nêutrons) → **Z diminui 2** e **A diminui 4**.\n**Beta (β⁻)**: um elétron sai do núcleo (um nêutron vira próton) → **Z aumenta 1**, A não muda.\n**Gama (γ)**: onda eletromagnética → **não altera** Z nem A.\nPoder de penetração: **γ > β > α**."
+    }
+   ]
+  },
+  {
+   "id": "qm164",
+   "tags": [
+    "radioatividade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O ²³⁸U (Z = 92) emite uma partícula **alfa**. Qual o núcleo formado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A: 238 − 4 = **234** · Z: 92 − 2 = **90** → **²³⁴Th** (tório)."
+    }
+   ]
+  },
+  {
+   "id": "qm165",
+   "tags": [
+    "radioatividade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quantas emissões α e β levam do ²³⁸U (Z = 92) ao ²⁰⁶Pb (Z = 82)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Só a alfa muda A: (238 − 206) / 4 = **8 alfas**.\n8 alfas baixariam Z em 16 (de 92 para 76), mas o Z final é 82 → faltam 6 → **6 betas** (cada uma aumenta Z em 1)."
+    }
+   ]
+  },
+  {
+   "id": "qm166",
+   "tags": [
+    "radioatividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **meia-vida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O tempo para **metade** dos núcleos radioativos de uma amostra se desintegrar.\nApós n meias-vidas: **m = m₀ / 2ⁿ**.\nEx.: **carbono-14** tem meia-vida de cerca de **5 730 anos** (datação de fósseis)."
+    }
+   ]
+  },
+  {
+   "id": "qm167",
+   "tags": [
+    "radioatividade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma amostra de **80 g** de um isótopo com meia-vida de **5 dias**. Quanto resta após **20 dias**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "20 / 5 = **4 meias-vidas**\n80 → 40 → 20 → 10 → **5 g**"
+    }
+   ]
+  },
+  {
+   "id": "qm168",
+   "tags": [
+    "radioatividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **fissão** e **fusão** nuclear?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fissão**: um núcleo **pesado** se divide em menores (²³⁵U), liberando muita energia e nêutrons → **reação em cadeia** → usinas nucleares e bomba atômica.\n**Fusão**: núcleos **leves** se unem (hidrogênio → hélio), liberando ainda mais energia → **estrelas/Sol**, bomba de hidrogênio."
+    }
+   ]
+  }
+ ]
+}

@@ -17,6 +17,15 @@
       "section": "Direito",
       "cards": 260,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "quimica-completo",
+      "version": 1,
+      "file": "inbox/quimica-completo.json",
+      "title": "Química — do básico ao avançado",
+      "section": "Conhecimentos gerais",
+      "cards": 168,
+      "updated": "2026-11-28"
     }
   ]
 }
