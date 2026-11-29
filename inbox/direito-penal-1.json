@@ -1,0 +1,2240 @@
+{
+ "id": "direito-penal-1",
+ "version": 1,
+ "section": {
+  "name": "Direito Penal",
+  "emoji": "⚖️",
+  "color": 7
+ },
+ "deck": {
+  "name": "Direito Penal I",
+  "emoji": "⚖️",
+  "color": 7,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "dp001",
+   "tags": [
+    "introdução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **direito penal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ramo do **direito público** que define as **condutas criminosas** e as **penas** correspondentes, tutelando as ofensas mais graves aos **bens jurídicos**."
+    }
+   ]
+  },
+  {
+   "id": "dp002",
+   "tags": [
+    "introdução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **direito penal objetivo** e **subjetivo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Objetivo**: o **conjunto de normas** penais vigentes no país.\n**Subjetivo**: o **direito de punir** do Estado (*jus puniendi*)."
+    }
+   ]
+  },
+  {
+   "id": "dp003",
+   "tags": [
+    "introdução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **funções** do direito penal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Proteção dos bens jurídicos** (vida, dignidade, patrimônio, meio ambiente)\n• **Garantia**: segurança e legalidade para o cidadão\n• **Simbólica**: a falsa sensação de que criar crimes e leis resolve a criminalidade (função criticada)\n• **Redução da violência estatal**: limitar o arbítrio do Estado"
+    }
+   ]
+  },
+  {
+   "id": "dp004",
+   "tags": [
+    "introdução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **fontes materiais** do direito penal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "São as **fontes de produção** — quem faz a norma.\nCompete **privativamente à União** legislar sobre direito penal (**art. 22, I, CF**). Lei complementar pode autorizar os estados a legislar sobre questões específicas."
+    }
+   ]
+  },
+  {
+   "id": "dp005",
+   "tags": [
+    "introdução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **fontes formais** do direito penal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fontes de conhecimento**:\n• **Imediata**: a **lei** (Código Penal e leis extravagantes) — a única que cria crimes e penas\n• **Mediatas**:\n– **costume**: não cria crime nem revoga lei, só auxilia na interpretação\n– **atos administrativos**: complementam a lei penal (ex.: portaria da Anvisa que lista as drogas)\n– **jurisprudência**: interpretação, especialmente as súmulas vinculantes"
+    }
+   ]
+  },
+  {
+   "id": "dp006",
+   "tags": [
+    "introdução",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O desuso de uma lei penal, ou um costume contrário a ela, pode revogá-la?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. Pelo **princípio da continuidade das leis**, uma lei só é revogada por **outra lei**. Nem o desuso, nem o costume, nem uma decisão judicial revogam lei."
+    }
+   ]
+  },
+  {
+   "id": "dp007",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da reserva legal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Art. 1º do CP** e **art. 5º, XXXIX, da CF**: “Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.”\nSó a **lei** (em sentido estrito) pode criar crimes e definir penas."
+    }
+   ]
+  },
+  {
+   "id": "dp008",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **fundamentos** da reserva legal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Jurídico**: **taxatividade** (certeza, determinação) — a lei deve descrever com **precisão** a conduta criminosa\n• **Político**: proteção do ser humano contra o **arbítrio do Estado**\n• **Democrático/popular**: a criação de crimes reflete a **vontade do povo**, por meio de seus representantes"
+    }
+   ]
+  },
+  {
+   "id": "dp009",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Há diferença entre a **legalidade do CP** e a **da CF**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **conteúdo é o mesmo**: o art. 1º do CP reproduz o art. 5º, XXXIX, da CF.\nA diferença está na **hierarquia**: na CF, ela é **direito fundamental** e **cláusula pétrea**, e não pode ser suprimida nem por emenda.\nPara boa parte da doutrina, **legalidade = reserva legal + anterioridade**."
+    }
+   ]
+  },
+  {
+   "id": "dp010",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da anterioridade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A lei penal deve ser **anterior ao fato** que se pretende punir (art. 1º CP; art. 5º, XXXIX, CF).\nConsequência: **irretroatividade** da lei penal — ela não volta no tempo, **salvo para beneficiar o réu** (art. 5º, XL, CF)."
+    }
+   ]
+  },
+  {
+   "id": "dp011",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da alteridade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não há crime na conduta que prejudica **somente quem a praticou**: o direito penal **não pune a autolesão**.\nExceções aparentes: a autolesão para **fraudar seguro** (o crime é a fraude contra a seguradora — art. 171, §2º, V) e a criação de incapacidade para **fugir do serviço militar** (Código Penal Militar)."
+    }
+   ]
+  },
+  {
+   "id": "dp012",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as duas faces da **proporcionalidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Proibição do excesso**: não punir **mais** que o necessário. Ex.: o STF declarou inconstitucional a pena de **10 a 15 anos** do **art. 273** do CP (importação de medicamento sem registro).\n• **Proibição da proteção deficiente**: não punir **menos** que o necessário. Ex.: a importunação ofensiva ao pudor era só contravenção; a **Lei 13.718/2018** criou o crime de **importunação sexual** (**art. 215-A**)."
+    }
+   ]
+  },
+  {
+   "id": "dp013",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da intervenção mínima** e seus desdobramentos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O direito penal só deve atuar quando os outros ramos do direito **não bastarem**. Desdobra-se em:\n• **Fragmentariedade**: protege só os bens **mais importantes**, contra as ofensas **intoleráveis**\n• **Subsidiariedade**: é o **último recurso** (*ultima ratio*)"
+    }
+   ]
+  },
+  {
+   "id": "dp014",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da insignificância (bagatela)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Condutas que **não ofendem de forma relevante** o bem jurídico não são crime: há **tipicidade formal**, mas falta **tipicidade material** (o fato é **atípico**).\nNão está escrito na lei nem na CF; é criação da doutrina e da jurisprudência, orientada pela intervenção mínima."
+    }
+   ]
+  },
+  {
+   "id": "dp015",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **4 vetores** do STF para aplicar a insignificância?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**MARI**:\n• **M**ínima ofensividade da conduta\n• **A**usência de periculosidade social da ação\n• **R**eduzidíssimo grau de reprovabilidade do comportamento\n• **I**nexpressividade da lesão jurídica"
+    }
+   ]
+  },
+  {
+   "id": "dp016",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são os princípios da **responsabilidade penal subjetiva** e da **ofensividade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Responsabilidade subjetiva**: ninguém responde penalmente sem **dolo ou culpa** (é vedada a responsabilidade objetiva, baseada só em conduta, resultado e nexo).\n**Ofensividade (lesividade)**: só há crime se a conduta **lesar** ou ao menos **expuser a perigo** o bem jurídico."
+    }
+   ]
+  },
+  {
+   "id": "dp017",
+   "tags": [
+    "lei penal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **preceito primário** e **preceito secundário**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Primário**: descreve a **conduta** (“matar alguém”).\n**Secundário**: define a **pena** (“reclusão, de 6 a 20 anos”)."
+    }
+   ]
+  },
+  {
+   "id": "dp018",
+   "tags": [
+    "lei penal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **norma penal em branco**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Norma cujo **preceito secundário está completo**, mas o **primário precisa de complemento**.\n• **Homogênea (sentido lato)**: o complemento é outra **lei**\n– **homovitelina**: complemento na **mesma** lei\n– **heterovitelina**: complemento em lei **diferente**\n• **Heterogênea (sentido estrito)**: o complemento é um **ato administrativo** (ex.: art. 33 da Lei de Drogas + portaria da Anvisa)"
+    }
+   ]
+  },
+  {
+   "id": "dp019",
+   "tags": [
+    "lei penal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **norma penal em branco ao avesso** (inversa)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **preceito primário está completo**, mas o **secundário** (a pena) depende de complemento. Esse complemento precisa ser uma **lei** — um ato administrativo não pode definir pena."
+    }
+   ]
+  },
+  {
+   "id": "dp020",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **ab-rogação** e **derrogação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ab-rogação**: revogação **total** de uma lei.\n**Derrogação**: revogação **parcial**."
+    }
+   ]
+  },
+  {
+   "id": "dp021",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a regra geral da lei penal no tempo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "***Tempus regit actum***: aplica-se a lei em vigor **ao tempo do crime**.\nExceção: a lei posterior **benéfica retroage** em favor do réu."
+    }
+   ]
+  },
+  {
+   "id": "dp022",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é ***abolitio criminis*** (art. 2º do CP)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A lei nova **deixa de considerar crime** um fato que era crime. Efeitos:\n• **extingue a punibilidade** (art. 107, III)\n• cessam a **execução** e os **efeitos penais** da sentença (quem está preso é solto; não gera reincidência)\n• **subsistem os efeitos civis** (ex.: dever de indenizar)"
+    }
+   ]
+  },
+  {
+   "id": "dp023",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **requisitos** da *abolitio criminis*?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dois requisitos **cumulativos**:\n• **revogação formal** do tipo penal\n• **supressão material** do fato criminoso\nSe a conduta só **migrou** para outro artigo, **não há** *abolitio*: aplica-se o **princípio da continuidade normativo-típica**."
+    }
+   ]
+  },
+  {
+   "id": "dp024",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é ***novatio legis in mellius*** (*lex mitior*)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O fato **continua sendo crime**, mas a lei nova **favorece** o réu (pena menor, regime melhor).\n• **Retroage automaticamente**, mesmo após o **trânsito em julgado** (art. 2º, parágrafo único)\n• A lei anterior mais benéfica tem **ultra-atividade**: continua sendo aplicada aos fatos ocorridos na sua vigência, mesmo depois de revogada"
+    }
+   ]
+  },
+  {
+   "id": "dp025",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A lei penal benéfica retroage durante a ***vacatio legis***?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Há divergência:\n• **Rogério Greco**: **sim**, retroage mesmo durante a vacatio\n• **Cleber Masson**: **não** — se ainda não está em vigor, ela não produz efeitos, inclusive o de retroagir"
+    }
+   ]
+  },
+  {
+   "id": "dp026",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são ***novatio legis incriminadora*** e ***novatio legis in pejus***?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Incriminadora**: lei nova que **cria um crime** — só vale para fatos **futuros**.\n***In pejus* (*lex gravior*)**: lei que **de qualquer modo prejudica** o réu — **não retroage**.\nEx.: o **Pacote Anticrime (Lei 13.964/2019)** aumentou de 30 para **40 anos** o limite de cumprimento de pena do **art. 75**."
+    }
+   ]
+  },
+  {
+   "id": "dp027",
+   "tags": [
+    "lei penal no tempo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são a **lei temporária** e a **lei excepcional** (art. 3º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Temporária**: tem **prazo de vigência** definido (autorrevogável). Ex.: Lei Geral da Copa.\n**Excepcional**: vigora enquanto durar uma **situação de anormalidade** (guerra, calamidade).\nAmbas têm **ultra-atividade**: aplicam-se aos fatos praticados durante a vigência, mesmo depois de encerradas."
+    }
+   ]
+  },
+  {
+   "id": "dp028",
+   "tags": [
+    "lei penal no tempo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Ana praticou um crime com pena de 2 a 6 anos. Antes da sentença, uma lei nova reduziu a pena para 1 a 4 anos. Qual se aplica? E se a lei nova aumentasse a pena?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se reduz: aplica-se a **lei nova** (*novatio legis in mellius* retroage).\nSe aumenta: aplica-se a **lei antiga** (*in pejus* não retroage; a lei anterior tem **ultra-atividade**)."
+    }
+   ]
+  },
+  {
+   "id": "dp029",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **princípio da territorialidade** (art. 5º do CP)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Aplica-se a lei penal brasileira aos crimes cometidos **no território nacional**, sem prejuízo de tratados e convenções (territorialidade **temperada**).\nTerritório: solo, subsolo, rios, lagos, ilhas, **mar territorial** e o **espaço aéreo** correspondente."
+    }
+   ]
+  },
+  {
+   "id": "dp030",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as faixas do mar brasileiro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Mar territorial**: até **12 milhas** — é **território** e importa para o direito penal\n• **Zona contígua**: de 12 a **24 milhas** — fiscalização (não é território)\n• **Zona econômica exclusiva**: até **200 milhas** — exploração econômica (não é território)"
+    }
+   ]
+  },
+  {
+   "id": "dp031",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **território brasileiro por extensão** (art. 5º, §1º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Embarcações e aeronaves públicas** ou a serviço do governo brasileiro, **onde quer que estejam**\n• **Embarcações e aeronaves brasileiras privadas** (mercantes), quando em **alto-mar** ou no espaço aéreo correspondente"
+    }
+   ]
+  },
+  {
+   "id": "dp032",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais crimes estão sujeitos à **extraterritorialidade incondicionada** (art. 7º, I)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Aplica-se a lei brasileira **sem nenhuma condição**, mesmo que o agente tenha sido julgado no exterior:\n• contra a **vida ou a liberdade do Presidente**\n• contra o **patrimônio ou a fé pública** da União, estados, DF, municípios e entidades da administração indireta\n• contra a **administração pública**, por quem está a seu serviço\n• de **genocídio**, quando o agente é **brasileiro ou domiciliado** no Brasil"
+    }
+   ]
+  },
+  {
+   "id": "dp033",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais crimes estão sujeitos à **extraterritorialidade condicionada** (art. 7º, II)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Crimes que o Brasil se obrigou a reprimir por **tratado ou convenção**\n• Crimes praticados **por brasileiro**\n• Crimes praticados em **aeronaves ou embarcações brasileiras privadas** em território estrangeiro, quando **lá não forem julgados** (princípio da **representação** ou **da bandeira**)"
+    }
+   ]
+  },
+  {
+   "id": "dp034",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **condições** da extraterritorialidade condicionada (art. 7º, §2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Todas **cumulativas**:\n• o agente **entrar** no território nacional\n• o fato ser **punível também no país** onde foi praticado\n• o crime estar entre os que a lei brasileira **autoriza extradição**\n• o agente **não ter sido absolvido** no estrangeiro nem ter **cumprido a pena** lá\n• o agente **não ter sido perdoado** no estrangeiro nem estar **extinta a punibilidade**"
+    }
+   ]
+  },
+  {
+   "id": "dp035",
+   "tags": [
+    "lei penal no espaço",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um policial inglês atira num brasileiro em Londres. A lei brasileira pode ser aplicada?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sim, por **extraterritorialidade condicionada** (art. 7º, §3º — crime de estrangeiro contra brasileiro fora do Brasil). Além das condições do §2º, exige-se que **não tenha sido pedida ou tenha sido negada a extradição** e que haja **requisição do Ministro da Justiça**."
+    }
+   ]
+  },
+  {
+   "id": "dp036",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **intraterritorialidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A aplicação da **lei penal estrangeira** a fatos ocorridos **dentro do Brasil** — ex.: crimes cometidos por **diplomatas**, que respondem pela lei do seu país (imunidade diplomática)."
+    }
+   ]
+  },
+  {
+   "id": "dp037",
+   "tags": [
+    "lei penal no espaço",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual teoria o CP adota para o **tempo do crime** e para o **lugar do crime**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Macete **LUTA**:\n• **L**ugar → **U**biquidade (art. 6º): o crime ocorre tanto onde houve a **ação ou omissão** quanto onde se produziu ou **deveria produzir o resultado** (importante nos **crimes a distância**)\n• **T**empo → **A**tividade (art. 4º): considera-se praticado no momento da **ação ou omissão**, ainda que outro seja o momento do resultado"
+    }
+   ]
+  },
+  {
+   "id": "dp038",
+   "tags": [
+    "lei penal no espaço",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Em janeiro, aos 17 anos, João envenena a vítima, que morre em março, quando ele já tem 18 anos. Ele responde como imputável?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. Pela **teoria da atividade** (art. 4º), o crime foi praticado na data da **conduta** (janeiro), quando ele era **menor de 18**. Ele responde pelo ECA."
+    }
+   ]
+  },
+  {
+   "id": "dp039",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **conflito aparente de normas** e quais seus requisitos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um **único fato** a que parecem aplicar-se **várias normas**.\nRequisitos: **unidade de fato**, **pluralidade de normas** e **vigência simultânea** delas.\nFinalidade da solução: evitar o ***bis in idem*** (dupla punição) e manter a coerência do sistema."
+    }
+   ]
+  },
+  {
+   "id": "dp040",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **princípio da especialidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **lei especial** prevalece sobre a geral. A especial contém **todos os elementos** da geral **mais** elementos **especializantes**.\nEx.: **infanticídio** (art. 123) = matar alguém + a própria mãe + o filho + durante ou logo após o parto + sob influência do estado puerperal."
+    }
+   ]
+  },
+  {
+   "id": "dp041",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **princípio da subsidiariedade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A norma **primária** (fato mais grave) prevalece sobre a **subsidiária** (fato menos grave), que só se aplica quando a primária não incide (“soldado de reserva”).\n• **Expressa**: a própria lei avisa (“se o fato não constitui crime mais grave”)\n• **Tácita**: extraída da interpretação. Ex.: o **roubo** (primário) contém o **furto** (subsidiário)."
+    }
+   ]
+  },
+  {
+   "id": "dp042",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **princípio da consunção**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O fato **mais amplo** (norma **consuntiva**) absorve o fato **menos amplo** (norma **consumida**), que foi meio ou etapa dele.\nHipóteses: **crime progressivo**, **progressão criminosa** e **atos impuníveis** (anteriores, simultâneos e posteriores)."
+    }
+   ]
+  },
+  {
+   "id": "dp043",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **crime progressivo** e **progressão criminosa**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Crime progressivo**: desde o início o agente quer o crime **mais grave** e, para chegar a ele, passa necessariamente por um menos grave (para matar, precisa lesionar).\n**Progressão criminosa**: o agente **muda de dolo** no meio do caminho — queria o crime menos grave e decide praticar o mais grave (queria lesionar e resolve matar).\nEm ambos responde só pelo **mais grave**."
+    }
+   ]
+  },
+  {
+   "id": "dp044",
+   "tags": [
+    "conflito aparente de normas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são os **atos impuníveis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Anteriores (prévios)**: meio de preparação do crime principal. Ex.: **violar domicílio** (art. 150) para **furtar** (art. 155)\n• **Simultâneos (concomitantes)**: praticados junto com o crime principal. Ex.: ato obsceno durante um estupro\n• **Posteriores**: mero exaurimento do crime. Ex.: furtar um objeto e depois **destruí-lo**"
+    }
+   ]
+  },
+  {
+   "id": "dp045",
+   "tags": [
+    "classificação dos crimes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre crime **doloso**, **culposo** e **preterdoloso**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Doloso** (art. 18, I): o agente **quis** o resultado ou **assumiu o risco** de produzi-lo\n• **Culposo** (art. 18, II): não quis, mas deu causa por **imprudência, negligência ou imperícia**\n• **Preterdoloso**: **dolo** na conduta (antecedente) e **culpa** no resultado mais grave (consequente)"
+    }
+   ]
+  },
+  {
+   "id": "dp046",
+   "tags": [
+    "classificação dos crimes",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Dê um exemplo de crime **preterdoloso**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Estupro com resultado morte** (art. 213, §2º): o agente quer o estupro (dolo), mas não quer a morte, que ocorre por culpa.\nPena: reclusão de **12 a 30 anos** (o estupro simples é de **6 a 10**)."
+    }
+   ]
+  },
+  {
+   "id": "dp047",
+   "tags": [
+    "classificação dos crimes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre crime **comissivo**, **omissivo próprio** e **omissivo impróprio**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Comissivo**: praticado por uma **ação** (fazer). Ex.: estupro, homicídio\n• **Omissivo próprio**: a **omissão está descrita no tipo**. Ex.: **omissão de socorro** (art. 135)\n• **Omissivo impróprio (comissivo por omissão)**: o tipo descreve uma ação, mas o agente responde porque tinha o **dever jurídico de agir** e se omitiu (**art. 13, §2º**)"
+    }
+   ]
+  },
+  {
+   "id": "dp048",
+   "tags": [
+    "classificação dos crimes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre crime **material**, **formal** e **de mera conduta**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Material**: o tipo prevê um resultado que **precisa ocorrer** para a consumação. Ex.: homicídio (art. 121)\n• **Formal**: o resultado está previsto, mas **não precisa ocorrer** — consuma-se com a conduta. Ex.: **extorsão mediante sequestro** (art. 159); **oferecer** propina\n• **De mera conduta**: o tipo **nem prevê** resultado. Ex.: violação de domicílio"
+    }
+   ]
+  },
+  {
+   "id": "dp049",
+   "tags": [
+    "classificação dos crimes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre crime **comum**, **próprio** e **de mão própria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Comum**: pode ser praticado por **qualquer pessoa**\n• **Próprio**: exige uma **qualidade especial** do agente, mas admite **coautoria e participação**. Ex.: **peculato** (art. 312), praticado por funcionário público\n• **De mão própria**: só o próprio autor pode executá-lo **pessoalmente** — não admite coautoria (só participação). Ex.: **falso testemunho** (art. 342)"
+    }
+   ]
+  },
+  {
+   "id": "dp050",
+   "tags": [
+    "classificação dos crimes",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um particular ajuda um funcionário público a se apropriar de dinheiro da repartição, sabendo da condição dele. Por qual crime o particular responde?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **peculato** (art. 312), em concurso com o funcionário: a condição de funcionário público é **elementar** do crime e **se comunica** ao particular que a conhece (art. 30)."
+    }
+   ]
+  },
+  {
+   "id": "dp051",
+   "tags": [
+    "conceito de crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **conceitos de crime**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Material**: toda ação humana que **lesa ou expõe a perigo** bens jurídicos penalmente protegidos\n• **Legal**: o da **Lei de Introdução ao Código Penal** (Decreto-Lei **3.914/1941**)\n• **Analítico**: decompõe o crime nos seus elementos — no Brasil, prevalece a teoria **tripartida**: **fato típico + ilícito + culpável**"
+    }
+   ]
+  },
+  {
+   "id": "dp052",
+   "tags": [
+    "conceito de crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a diferença legal entre **crime** e **contravenção penal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Crime**: pena de **reclusão ou detenção**, isolada, alternativa ou cumulativamente com **multa**.\n**Contravenção**: pena de **prisão simples** ou **multa**, isoladamente, ou ambas, alternativa ou cumulativamente.\n(Art. 1º da Lei de Introdução ao CP — **sistema dicotômico**: infração penal = crime/delito + contravenção.)"
+    }
+   ]
+  },
+  {
+   "id": "dp053",
+   "tags": [
+    "conceito de crime",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “Delito” e “crime” são a mesma coisa no Brasil?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**. O Brasil adota o sistema **dicotômico**: infração penal é gênero, com duas espécies — **crime (= delito)** e **contravenção**."
+    }
+   ]
+  },
+  {
+   "id": "dp054",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **elementos do fato típico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Conduta**\n• **Resultado**\n• **Nexo de causalidade**\n• **Tipicidade** (formal + material)\n(Resultado e nexo são exigidos nos crimes **materiais**.)"
+    }
+   ]
+  },
+  {
+   "id": "dp055",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **conduta** para o direito penal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ação ou omissão **humana**, **consciente** e **voluntária**, dirigida a uma finalidade.\n• Não há crime sem conduta — não existe “crime de suspeita”\n• Pensamentos e ideias não são punidos; só atos projetados no mundo exterior\n• A **pessoa jurídica** só pratica crime **ambiental**\n(O art. 25 da Lei de Contravenções, que punia por mera suspeita, foi considerado **não recepcionado** pelo STF.)"
+    }
+   ]
+  },
+  {
+   "id": "dp056",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Características do **crime omissivo próprio**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Omissão descrita **no próprio tipo** (art. 135, omissão de socorro; art. 269, omissão de notificação de doença)\n• Em regra, crime **comum**\n• **Não admite tentativa** (unissubsistente)\n• Em regra, de **mera conduta**"
+    }
+   ]
+  },
+  {
+   "id": "dp057",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Características do **crime omissivo impróprio**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• O tipo descreve uma **ação**, mas o agente responde por não ter evitado o resultado quando **devia e podia** agir (**art. 13, §2º**)\n• Crime **próprio** (só quem tem o dever de agir)\n• **Admite tentativa** (plurissubsistente)\n• É crime **material** (exige resultado)"
+    }
+   ]
+  },
+  {
+   "id": "dp058",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem tem o **dever jurídico de agir** (art. 13, §2º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quem:\n**a)** tenha por **lei** obrigação de cuidado, proteção ou vigilância (pais, policiais)\n**b)** de outra forma **assumiu a responsabilidade** de impedir o resultado (babá, salva-vidas contratado)\n**c)** com seu **comportamento anterior** criou o risco do resultado (**ingerência**)\nA omissão é relevante pela **teoria normativa**: é não fazer o que a lei manda fazer."
+    }
+   ]
+  },
+  {
+   "id": "dp059",
+   "tags": [
+    "fato típico",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma mãe deixa, de propósito, o filho bebê sem alimentação até ele morrer. Que crime ela pratica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Homicídio doloso** (art. 121), na forma **omissiva imprópria**: ela tinha o **dever legal** de cuidado (art. 13, §2º, *a*). Não é mera omissão de socorro."
+    }
+   ]
+  },
+  {
+   "id": "dp060",
+   "tags": [
+    "fato típico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é crime de **conduta mista**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Crime com uma fase inicial por **ação** e uma fase final por **omissão**.\nEx.: **apropriação de coisa achada** (art. 169, parágrafo único, II): o agente acha a coisa (ação) e **não a devolve** no prazo (omissão)."
+    }
+   ]
+  },
+  {
+   "id": "dp061",
+   "tags": [
+    "dolo e culpa",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **dolo direto de 1º e de 2º grau**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1º grau**: o resultado é o **objetivo** do agente. Ex.: A mata B por vingança.\n**2º grau (de consequências necessárias)**: o agente quer um resultado e sabe que **outros resultados ocorrerão com certeza**, e os aceita. Ex.: bomba no avião para matar B — a morte dos demais passageiros é dolo de 2º grau."
+    }
+   ]
+  },
+  {
+   "id": "dp062",
+   "tags": [
+    "dolo e culpa",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **dolo geral** (*aberratio causae*)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O agente, achando que **já alcançou** o resultado, pratica um **segundo ato**, e é este que realmente produz o resultado.\nEx.: A atira em B, pensa que ele morreu e joga o “corpo” no lago; B morre **afogado**. A responde por **homicídio doloso consumado**."
+    }
+   ]
+  },
+  {
+   "id": "dp063",
+   "tags": [
+    "dolo e culpa",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os elementos do **dolo eventual**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Previsão** concreta do resultado\n• **Indiferença/consentimento** quanto a ele\n• **Assunção do risco**: “**dê no que der**, eu vou agir”\nResponde pelas penas do crime **doloso**."
+    }
+   ]
+  },
+  {
+   "id": "dp064",
+   "tags": [
+    "dolo e culpa",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **modalidades de culpa**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Imprudência**: **fazer** o que a cautela manda não fazer (culpa positiva). Ex.: dirigir em alta velocidade\n• **Negligência**: **não fazer** o que a cautela manda fazer (culpa negativa). Ex.: não revisar os freios\n• **Imperícia**: falta de **aptidão técnica** para a profissão ou atividade"
+    }
+   ]
+  },
+  {
+   "id": "dp065",
+   "tags": [
+    "dolo e culpa",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **culpa inconsciente** e **culpa consciente**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Inconsciente (comum)**: o agente **não prevê** o resultado, embora ele fosse **previsível**.\n**Consciente**: o agente **prevê** o resultado, mas **sinceramente acredita** que conseguirá evitá-lo com suas habilidades."
+    }
+   ]
+  },
+  {
+   "id": "dp066",
+   "tags": [
+    "dolo e culpa",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dolo eventual × culpa consciente: qual a diferença?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nos dois o agente **prevê** o resultado.\n• **Dolo eventual**: ele **aceita** o resultado — “dane-se”\n• **Culpa consciente**: ele **não aceita** e confia que o evitará — “não vai acontecer, eu sou bom nisso”"
+    }
+   ]
+  },
+  {
+   "id": "dp067",
+   "tags": [
+    "exclusão da conduta",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais situações **excluem a conduta** (fato atípico)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Faltam consciência ou vontade:\n• **Caso fortuito e força maior**\n• **Movimentos reflexos** (reação fisiológica incontrolável)\n• **Sonambulismo e hipnose**\n• **Coação física irresistível** (*vis absoluta*)"
+    }
+   ]
+  },
+  {
+   "id": "dp068",
+   "tags": [
+    "exclusão da conduta",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Movimento reflexo** × **ação em curto-circuito**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Reflexo**: reação puramente fisiológica, **sem vontade** → **exclui** a conduta.\n**Curto-circuito**: reação **emocional e impulsiva** repentina, mas ainda **controlável** pela vontade → **não exclui** a conduta."
+    }
+   ]
+  },
+  {
+   "id": "dp069",
+   "tags": [
+    "exclusão da conduta",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · **Coação física** × **coação moral irresistível**: o que cada uma exclui?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Física** (*vis absoluta*): não há vontade → **exclui a conduta** → fato **atípico**.\n**Moral** (*vis compulsiva*, art. 22): o fato é típico e ilícito, mas **exclui a culpabilidade** (inexigibilidade de conduta diversa); só o **coator** responde."
+    }
+   ]
+  },
+  {
+   "id": "dp070",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **resultado jurídico** e **resultado naturalístico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Jurídico (normativo)**: a lesão ou perigo de lesão ao bem jurídico — **todo crime** tem.\n**Naturalístico (material)**: a **modificação do mundo exterior** (a pessoa morta no chão) — só os crimes **materiais consumados** têm.\nCrimes **formais** e crimes materiais **tentados** não têm resultado naturalístico."
+    }
+   ]
+  },
+  {
+   "id": "dp071",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual teoria do **nexo causal** o CP adota como regra (art. 13, *caput*)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Teoria da equivalência dos antecedentes** (*conditio sine qua non*): causa é **todo fato sem o qual o resultado não teria ocorrido** como e quando ocorreu.\nNão diferencia causa, condição e ocasião. A relação de causalidade só importa nos crimes **materiais** (de resultado)."
+    }
+   ]
+  },
+  {
+   "id": "dp072",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se identifica a causa pelo **método de eliminação hipotética** (Thyrén)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Retira-se mentalmente o fato da cadeia de acontecimentos:\n• se o resultado **desaparece** → o fato **é causa**\n• se o resultado **continua** → o fato **não é causa**"
+    }
+   ]
+  },
+  {
+   "id": "dp073",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se evita o ***regressus ad infinitum***?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A teoria da equivalência levaria a punir até o fabricante da arma. A solução: exigir, além da **causalidade física**, a **causalidade psíquica** (dolo ou culpa).\nEx.: o vendedor da arma só responde se **sabia** do propósito criminoso do comprador."
+    }
+   ]
+  },
+  {
+   "id": "dp074",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **concausas absolutamente independentes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Causas que **não têm origem** na conduta do agente e produzem **sozinhas** o resultado:\n• **Preexistentes**: a vítima já tinha sido envenenada por outro e morre do veneno, não do tiro\n• **Concomitantes**: no momento do tiro, a vítima morre fulminada por um raio\n• **Supervenientes**: depois do envenenamento, um terceiro mata a vítima com um tiro antes de o veneno agir\nEfeito: **rompem o nexo** — o agente responde só pelos **atos praticados** (tentativa)."
+    }
+   ]
+  },
+  {
+   "id": "dp075",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o efeito das concausas **relativamente independentes preexistentes e concomitantes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não rompem o nexo**: o agente **responde pelo resultado**.\n• Preexistente: a vítima **diabética** leva uma facada, que se agrava e causa a morte\n• Concomitante: a vítima, fugindo dos tiros, **é atropelada**"
+    }
+   ]
+  },
+  {
+   "id": "dp076",
+   "tags": [
+    "resultado e nexo causal",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "E as concausas **relativamente independentes supervenientes** (art. 13, §1º)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Depende:\n• **Não produzem sozinhas** o resultado (desdobramento normal): **infecção hospitalar**, **erro médico** → **o agente responde pelo resultado**\n• **Produzem por si sós** o resultado (fora do desdobramento normal): a **ambulância bate**, o **hospital pega fogo** → **rompe-se o nexo**; o agente responde só pelos atos anteriores (**tentativa**)\nNessa segunda hipótese, o CP adota a **teoria da causalidade adequada**."
+    }
+   ]
+  },
+  {
+   "id": "dp077",
+   "tags": [
+    "resultado e nexo causal",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · A esfaqueia B com intenção de matar. A caminho do hospital, a ambulância capota e B morre do acidente. Por que crime A responde? E se B morresse de infecção hospitalar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Acidente da ambulância**: causa superveniente que **por si só** produziu o resultado → rompe o nexo → **tentativa de homicídio**.\n**Infecção hospitalar**: desdobramento normal da conduta → **homicídio consumado**."
+    }
+   ]
+  },
+  {
+   "id": "dp078",
+   "tags": [
+    "tipicidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **tipicidade penal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tipicidade formal + tipicidade material**.\n• **Formal**: o fato se **encaixa** na descrição do tipo penal (juízo de subsunção)\n• **Material**: há **lesão ou perigo relevante** ao bem jurídico protegido"
+    }
+   ]
+  },
+  {
+   "id": "dp079",
+   "tags": [
+    "tipicidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **adequação típica imediata** e **mediata**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Imediata**: o fato se encaixa **diretamente** no tipo (A mata B → art. 121).\n**Mediata**: é preciso usar uma **norma de extensão** para enquadrar o fato. Ex.: **tentativa** (art. 14, II) e **participação** (art. 29)."
+    }
+   ]
+  },
+  {
+   "id": "dp080",
+   "tags": [
+    "tipicidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais situações **excluem a tipicidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Princípio da insignificância** (exclui a tipicidade material)\n• **Adequação social** da conduta (trotes acadêmicos moderados, circuncisão religiosa)\n• **Imunidade parlamentar material** (art. 53, CF) — opiniões, palavras e votos"
+    }
+   ]
+  },
+  {
+   "id": "dp081",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **ilicitude** (antijuridicidade)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **contrariedade** entre o fato típico e o **ordenamento jurídico**.\n• **Formal**: mera oposição entre o fato e a norma (prevalece no Brasil)\n• **Material**: o caráter **antissocial e injusto** do fato — é ela que permite criar causas **supralegais** de exclusão da ilicitude"
+    }
+   ]
+  },
+  {
+   "id": "dp082",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **teoria indiciária** (*ratio cognoscendi*)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A tipicidade é **indício** da ilicitude: se o fato é típico, **presume-se ilícito**. A presunção é **relativa** — pode ser afastada provando-se uma excludente."
+    }
+   ]
+  },
+  {
+   "id": "dp083",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Eximentes** × **dirimentes**: não confunda!"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Eximentes** (justificantes, descriminantes, tipos permissivos): excluem a **ilicitude**.\n**Dirimentes**: excluem a **culpabilidade**."
+    }
+   ]
+  },
+  {
+   "id": "dp084",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **excludentes genéricas de ilicitude** (art. 23)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não há crime quando o agente pratica o fato em:\n• **estado de necessidade**\n• **legítima defesa**\n• **estrito cumprimento de dever legal**\n• **exercício regular de direito**\nO agente responde pelo **excesso** doloso ou culposo (parágrafo único)."
+    }
+   ]
+  },
+  {
+   "id": "dp085",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Dê exemplos de **excludentes específicas** de ilicitude."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Previstas na parte especial do CP ou em leis extravagantes, só para aquele crime. Ex.: **aborto legal** (art. 128) praticado por médico:\n• **I — necessário**: não há outro meio de salvar a vida da gestante\n• **II — gravidez resultante de estupro**, com consentimento da gestante"
+    }
+   ]
+  },
+  {
+   "id": "dp086",
+   "tags": [
+    "ilicitude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos do **consentimento do ofendido** (causa supralegal)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• O bem jurídico deve ser **disponível**\n• O ofendido deve ser **capaz** (maior de 18 anos)\n• Consentimento **livre** e **expresso**\n• Dado **antes ou durante** o fato (o posterior não exclui a ilicitude)\n• Compatível com a moral e os bons costumes"
+    }
+   ]
+  },
+  {
+   "id": "dp087",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **estado de necessidade** (art. 24)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pratica o fato em estado de necessidade quem age para salvar de **perigo atual**, que **não provocou por sua vontade** nem podia de outro modo evitar, **direito próprio ou alheio**, cujo sacrifício, nas circunstâncias, **não era razoável exigir-se**.\nHá **colisão de interesses lícitos** de titulares diversos."
+    }
+   ]
+  },
+  {
+   "id": "dp088",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Teoria unitária** × **teoria diferenciadora** do estado de necessidade."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Unitária (adotada pelo CP)**: o estado de necessidade sempre **exclui a ilicitude**, se o bem sacrificado tiver valor **igual ou inferior** ao preservado. Se o sacrificado valer **mais**, há crime, com **redução de pena de 1 a 2/3** (art. 24, §2º).\n**Diferenciadora (alemã, adotada pelo CPM)**:\n• **justificante** (exclui a ilicitude): sacrifica bem de **menor** valor (art. 43 CPM)\n• **exculpante** (exclui a culpabilidade): sacrifica bem de valor **igual ou superior** (art. 39 CPM)"
+    }
+   ]
+  },
+  {
+   "id": "dp089",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos da **situação de necessidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Perigo atual** (de natureza, animal ou ação humana), real e comprovado\n• **Não provocado voluntariamente** pelo agente\n• Ameaça a **direito próprio ou alheio** (não exige parentesco)\n• **Ausência do dever legal de enfrentar o perigo** (bombeiro e policial não podem invocá-lo para fugir do risco)"
+    }
+   ]
+  },
+  {
+   "id": "dp090",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O perigo **iminente**, **futuro** ou **passado** autoriza estado de necessidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Iminente**: há divergência — a 1ª posição diz que **não** (o CP só fala em perigo **atual**; “iminente” ficou para a legítima defesa); a 2ª admite\n• **Futuro/remoto** e **passado**: **não** autorizam (posição pacífica)"
+    }
+   ]
+  },
+  {
+   "id": "dp091",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem provoca **culposamente** o perigo pode alegar estado de necessidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Há divergência:\n• **Sim**: “voluntariamente” indica **dolo**; quem criou o perigo por culpa pode invocá-lo\n• **Não**: quem cria o perigo, por dolo **ou** culpa, não pode invocá-lo"
+    }
+   ]
+  },
+  {
+   "id": "dp092",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos do **fato necessitado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Inevitabilidade** do perigo por outro modo (o sacrifício é a última alternativa)\n• **Proporcionalidade**: o bem preservado deve valer **igual ou mais** que o sacrificado"
+    }
+   ]
+  },
+  {
+   "id": "dp093",
+   "tags": [
+    "estado de necessidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **espécies** de estado de necessidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Real** × **putativo** (imaginário — tratado como erro, art. 20, §1º)\n• **Próprio** × **de terceiro**\n• **Recíproco**: duas pessoas em estado de necessidade uma contra a outra (náufragos e uma só boia)\n• **Agressivo**: sacrifica bem de **terceiro inocente** — deve indenizar, com direito de regresso contra o causador do perigo\n• **Defensivo**: sacrifica bem do **próprio causador** do perigo"
+    }
+   ]
+  },
+  {
+   "id": "dp094",
+   "tags": [
+    "estado de necessidade",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Para fugir de um cão que o ataca, Pedro pega o carro do vizinho sem autorização. Há crime?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: **estado de necessidade agressivo** — sacrificou um bem de terceiro inocente (uso do carro) para salvar a integridade física. Pedro deverá **reparar** eventuais danos ao vizinho, com regresso contra o dono do cão."
+    }
+   ]
+  },
+  {
+   "id": "dp095",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **estrito cumprimento de dever legal** (art. 23, III)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Seria contraditório o direito impor um dever e punir quem o cumpre.\n• **Dever legal**: decorre da lei em sentido amplo (lei, decreto, regulamento, ordem judicial)\n• **Estrito**: dentro dos limites — o **excesso** é punido\n• Destinatários: **funcionários públicos** (art. 327) e, excepcionalmente, **particulares** com dever legal\n• Natureza **objetiva**: comunica-se a quem colabora (o terceiro que ajuda o policial a arrombar a porta numa busca judicial)"
+    }
+   ]
+  },
+  {
+   "id": "dp096",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **exercício regular de direito**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O exercício de um direito previsto no ordenamento **não pode ser ilícito** (art. 23, III).\nEx.: lesões em **esportes** dentro das regras, intervenções médicas consentidas, o desforço imediato na defesa da posse."
+    }
+   ]
+  },
+  {
+   "id": "dp097",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os requisitos da **legítima defesa** (art. 25)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quanto à **agressão**:\n• **injusta**\n• **atual ou iminente**\n• contra **direito próprio ou alheio**\nQuanto à **reação**:\n• uso dos **meios necessários**\n• uso **moderado** desses meios"
+    }
+   ]
+  },
+  {
+   "id": "dp098",
+   "tags": [
+    "outras excludentes",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Cabe legítima defesa contra o ataque de um **animal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em regra **não**: há **estado de necessidade**, pois o animal não pratica “agressão injusta”.\n**Exceção**: se o animal é **usado como instrumento** por uma pessoa (o dono atiça o cão), há **legítima defesa** contra o dono."
+    }
+   ]
+  },
+  {
+   "id": "dp099",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O meio necessário pode ser **desproporcional** à agressão?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sim, se for o **único meio disponível** naquele momento. Mas o uso precisa ser **moderado** — por exemplo, buscar primeiro um tiro de advertência ou na perna, se for possível."
+    }
+   ]
+  },
+  {
+   "id": "dp100",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **espécies** de legítima defesa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Agressiva/ativa**: a reação é um fato típico (lesionar o agressor) × **defensiva/passiva**: apenas imobilizar\n• **Própria** × **de terceiro** (inclusive de **pessoa jurídica** e do **feto**)\n• **Real** × **putativa** (imaginária — tratada como erro, art. 20, §1º)\n• **Sucessiva**: reação **contra o excesso** de quem estava em legítima defesa"
+    }
+   ]
+  },
+  {
+   "id": "dp101",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Existe **legítima defesa presumida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. Ela precisa ser **provada** no caso concreto; pela teoria indiciária, o fato típico se presume ilícito até prova da excludente."
+    }
+   ]
+  },
+  {
+   "id": "dp102",
+   "tags": [
+    "outras excludentes",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "É possível agir em legítima defesa de terceiro **contra o próprio titular** do bem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**. Ex.: impedir à força que uma pessoa drogada e descontrolada tente se matar.\nSe o bem for **disponível** (patrimônio), a defesa de terceiro depende do **consentimento** dele."
+    }
+   ]
+  },
+  {
+   "id": "dp103",
+   "tags": [
+    "outras excludentes",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Atacado com uma faca num bar, João quebra a vitrine do bar para pegar uma garrafa e acerta o agressor. Que excludentes há?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em relação ao **dono do bar** (vitrine quebrada): **estado de necessidade** — sacrificou bem de terceiro inocente.\nEm relação ao **agressor**: **legítima defesa**.\nAs duas excludentes podem **coexistir** no mesmo contexto."
+    }
+   ]
+  },
+  {
+   "id": "dp104",
+   "tags": [
+    "outras excludentes",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Legítima defesa e estado de necessidade são compatíveis com o **erro na execução** (*aberratio ictus*, art. 73)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sim**. Ex.: ao atirar no agressor (ou no cão que o ataca), o agente erra e atinge um pedestre. Ele responde como se tivesse atingido o alvo pretendido, e a excludente continua aplicável (com eventual dever civil de indenizar o terceiro)."
+    }
+   ]
+  },
+  {
+   "id": "dp105",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **culpabilidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **juízo de reprovação** sobre o autor de um fato típico e ilícito, que **podia e devia** ter agido conforme o direito.\nElementos (teoria finalista): **imputabilidade**, **potencial consciência da ilicitude** e **exigibilidade de conduta diversa**."
+    }
+   ]
+  },
+  {
+   "id": "dp106",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **coculpabilidade** (Zaffaroni)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A ideia de que o **Estado divide a responsabilidade** pelo crime quando falhou em dar oportunidades ao agente, permitindo **reduzir a reprovação** de quem vive em exclusão social.\nCrítica correlata: a **seletividade penal** pune mais os pobres; por isso, defende-se reprovação **mais severa** nos crimes econômicos praticados por quem tem mais instrução."
+    }
+   ]
+  },
+  {
+   "id": "dp107",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual critério de **inimputabilidade** o CP adota?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Doença mental ou desenvolvimento mental incompleto/retardado** (art. 26): critério **biopsicológico** — a causa biológica **e** a incapacidade de entender o caráter ilícito ou de se determinar, **no momento** da ação ou omissão\n• **Menores de 18 anos** (art. 27): critério **biológico** — basta a idade"
+    }
+   ]
+  },
+  {
+   "id": "dp108",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **dirimentes da imputabilidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Menoridade** (menos de 18 anos)\n• **Doença mental**\n• **Desenvolvimento mental incompleto ou retardado**\n• **Embriaguez completa** decorrente de **caso fortuito ou força maior**"
+    }
+   ]
+  },
+  {
+   "id": "dp109",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **efeitos** da inimputabilidade e da semi-imputabilidade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Inimputável** por doença mental: **absolvição imprópria**, com **medida de segurança** (art. 386, parágrafo único, III, CPP). A inimputabilidade se prova por **perícia médica**.\n• **Semi-imputável** (art. 26, parágrafo único): **não** é dirimente — é **condenado** com pena **reduzida de 1 a 2/3** (ou medida de segurança, se necessário)"
+    }
+   ]
+  },
+  {
+   "id": "dp110",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Emoção, paixão** e **embriaguez** excluem a imputabilidade (art. 28)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Emoção e paixão**: **não** excluem\n• Embriaguez **voluntária ou culposa**: **não** exclui\n• Embriaguez **completa por caso fortuito ou força maior**: **isenta** de pena (§1º)\n• Embriaguez **incompleta** por caso fortuito ou força maior: **reduz** a pena de 1 a 2/3 (§2º)"
+    }
+   ]
+  },
+  {
+   "id": "dp111",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a teoria da ***actio libera in causa***?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A imputabilidade é analisada no momento em que o agente, **livremente**, se colocou em estado de inimputabilidade.\nEx.: quem se embriaga de propósito para criar coragem de cometer um crime responde normalmente pelo crime."
+    }
+   ]
+  },
+  {
+   "id": "dp112",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **potencial consciência da ilicitude**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **possibilidade** de o agente conhecer o caráter ilícito do fato — não se exige que conheça a lei.\nAvalia-se pela **valoração paralela na esfera do profano**: um juízo **leigo**, considerando escolaridade, estilo de vida e contexto do agente.\nSua falta é o **erro de proibição** (art. 21): se **inevitável**, isenta de pena; se **evitável**, reduz de 1/6 a 1/3."
+    }
+   ]
+  },
+  {
+   "id": "dp113",
+   "tags": [
+    "culpabilidade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as dirimentes da **exigibilidade de conduta diversa** (art. 22)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Coação moral irresistível**\n• **Obediência hierárquica** a ordem **não manifestamente ilegal**\nEfeito: exclui a culpabilidade do coagido ou subordinado; **só o coator** ou **o autor da ordem** responde."
+    }
+   ]
+  },
+  {
+   "id": "dp114",
+   "tags": [
+    "teorias do crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a **teoria causal/clássica** (Liszt–Beling) organiza o crime?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Inspirada no positivismo, busca uma ciência exata do crime.\n• **Fato típico**: puramente **objetivo** (conduta, resultado, nexo, tipicidade formal)\n• **Ilicitude**: objetiva\n• **Culpabilidade**: **psicológica** — imputabilidade + **dolo e culpa**\nAnalisa primeiro a conduta, depois a vontade."
+    }
+   ]
+  },
+  {
+   "id": "dp115",
+   "tags": [
+    "teorias do crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que mudou com a **teoria neoclássica** (Mezger)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A culpabilidade passou a ser **psicológico-normativa**: além da imputabilidade e do **dolo e culpa (que ainda ficam nela)**, entra a **exigibilidade de conduta diversa** (juízo de reprovação).\nO tipo passou a admitir elementos normativos e subjetivos."
+    }
+   ]
+  },
+  {
+   "id": "dp116",
+   "tags": [
+    "teorias do crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que mudou com a **teoria finalista** (Hans Welzel)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Toda conduta humana é **dirigida a uma finalidade**, por isso **dolo e culpa saem da culpabilidade** e vão para o **fato típico** (na conduta).\n• **Culpabilidade normativa pura**: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa\n• Welzel também propôs a **adequação social** (muito criticada na época)\nÉ a teoria que inspirou a reforma do CP de **1984**."
+    }
+   ]
+  },
+  {
+   "id": "dp117",
+   "tags": [
+    "teorias do crime",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que propõe o **funcionalismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O direito penal deve ser pensado a partir da sua **função** na sociedade.\n• **Roxin** (teleológico): proteger **bens jurídicos** — daí a **imputação objetiva** e o **princípio da insignificância**\n• **Jakobs** (sistêmico): proteger a **vigência da norma**"
+    }
+   ]
+  }
+ ]
+}

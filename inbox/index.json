@@ -44,6 +44,15 @@
       "section": "Inglês",
       "cards": 103,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "direito-penal-1",
+      "version": 1,
+      "file": "inbox/direito-penal-1.json",
+      "title": "Direito Penal I",
+      "section": "Direito Penal",
+      "cards": 117,
+      "updated": "2026-11-29"
     }
   ]
 }
