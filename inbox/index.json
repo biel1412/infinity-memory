@@ -53,6 +53,15 @@
       "section": "Direito Penal",
       "cards": 117,
       "updated": "2026-11-29"
+    },
+    {
+      "id": "vocabulario-portugues",
+      "version": 1,
+      "file": "inbox/vocabulario-portugues.json",
+      "title": "Vocabulário",
+      "section": "Geral e outros",
+      "cards": 195,
+      "updated": "2026-11-30"
     }
   ]
 }

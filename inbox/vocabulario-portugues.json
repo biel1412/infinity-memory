@@ -1,0 +1,3722 @@
+{
+ "id": "vocabulario-portugues",
+ "version": 1,
+ "section": {
+  "name": "Geral e outros",
+  "emoji": "🗂️",
+  "color": 3
+ },
+ "deck": {
+  "name": "Vocabulário",
+  "emoji": "📖",
+  "color": 3,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "vp001",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sucinto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Breve, resumido**, dito em poucas palavras.\n\n*Fez um relato sucinto do ocorrido.*"
+    }
+   ]
+  },
+  {
+   "id": "vp002",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prolixo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que usa **palavras demais**; longo e cansativo. (Oposto: *conciso*.)\n\n*O parecer era prolixo e repetitivo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp003",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lacônico**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que fala ou escreve **muito pouco**, de forma seca.\n\n*Respondeu de modo lacônico: “Não.”*"
+    }
+   ]
+  },
+  {
+   "id": "vp004",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**perspicaz**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **percebe as coisas com rapidez** e agudeza; sagaz.\n\n*Uma analista perspicaz identificou a fraude.*"
+    }
+   ]
+  },
+  {
+   "id": "vp005",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**acurado**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Feito com **cuidado e precisão**.\n\n*Após exame acurado dos autos…*"
+    }
+   ]
+  },
+  {
+   "id": "vp006",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**efêmero**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Passageiro**, que dura pouco. (Oposto: *perene*.)\n\n*O sucesso foi efêmero.*"
+    }
+   ]
+  },
+  {
+   "id": "vp007",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**perene**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Duradouro, permanente**, contínuo.\n\n*Um rio perene não seca na estiagem.*"
+    }
+   ]
+  },
+  {
+   "id": "vp008",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ubíquo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que está **em toda parte** ao mesmo tempo; onipresente.\n\n*O celular tornou-se ubíquo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp009",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inócuo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **não produz efeito**; inofensivo.\n\n*A medida mostrou-se inócua.*"
+    }
+   ]
+  },
+  {
+   "id": "vp010",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**profícuo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Proveitoso, útil**, que dá bons resultados.\n\n*Tivemos uma reunião profícua.*"
+    }
+   ]
+  },
+  {
+   "id": "vp011",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**exíguo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Muito pequeno, escasso**, insuficiente.\n\n*O prazo é exíguo para tantas tarefas.*"
+    }
+   ]
+  },
+  {
+   "id": "vp012",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**parco**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Escasso, limitado**; moderado.\n\n*Vivia com parcos recursos.*"
+    }
+   ]
+  },
+  {
+   "id": "vp013",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inefável**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **não se pode descrever** com palavras (geralmente algo belo ou bom).\n\n*Sentiu uma alegria inefável.*"
+    }
+   ]
+  },
+  {
+   "id": "vp014",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**peremptório**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Decisivo, terminante**, que não admite contestação. No direito, *prazo peremptório* é o **fatal, improrrogável**.\n\n*Deu uma resposta peremptória.*"
+    }
+   ]
+  },
+  {
+   "id": "vp015",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**tácito**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Implícito**, subentendido, não declarado expressamente.\n\n*Houve consentimento tácito.*"
+    }
+   ]
+  },
+  {
+   "id": "vp016",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**intrínseco**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que é **próprio da essência** de algo; inerente. (Oposto: *extrínseco*.)\n\n*O risco é intrínseco à atividade.*"
+    }
+   ]
+  },
+  {
+   "id": "vp017",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**imprescindível**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Indispensável**, de que não se pode abrir mão.\n\n*A assinatura é imprescindível.*"
+    }
+   ]
+  },
+  {
+   "id": "vp018",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**incólume**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ileso**, sem dano; intacto.\n\n*Saiu incólume do acidente.*"
+    }
+   ]
+  },
+  {
+   "id": "vp019",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inconteste**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Indiscutível**, que não se contesta.\n\n*A autoria do crime é inconteste.*"
+    }
+   ]
+  },
+  {
+   "id": "vp020",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**insólito**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Incomum, extraordinário**, fora do habitual.\n\n*Um episódio insólito marcou a sessão.*"
+    }
+   ]
+  },
+  {
+   "id": "vp021",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**recôndito**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Escondido, oculto**; íntimo.\n\n*Guardava o segredo no recôndito da alma.*"
+    }
+   ]
+  },
+  {
+   "id": "vp022",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pujante**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vigoroso, poderoso**, cheio de força.\n\n*Uma economia pujante.*"
+    }
+   ]
+  },
+  {
+   "id": "vp023",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**vicissitude**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mudança de situação**, geralmente para pior; revés.\n\n*Enfrentou as vicissitudes da vida com coragem.*"
+    }
+   ]
+  },
+  {
+   "id": "vp024",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**alvissareiro**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **traz boas notícias**; promissor.\n\n*Os resultados são alvissareiros.*"
+    }
+   ]
+  },
+  {
+   "id": "vp025",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**auspicioso**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Promissor**, de bom presságio.\n\n*Um início auspicioso.*"
+    }
+   ]
+  },
+  {
+   "id": "vp026",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**anuência**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Consentimento, concordância**, aprovação. (Sinônimo: *aquiescência*.)\n\n*A venda dependia da anuência do sócio.*"
+    }
+   ]
+  },
+  {
+   "id": "vp027",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**precípuo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Principal, essencial**.\n\n*A função precípua do STF é guardar a Constituição.*"
+    }
+   ]
+  },
+  {
+   "id": "vp028",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**deletério**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Nocivo, prejudicial**, que destrói. (Sinônimos: *nefasto*, *pernicioso*.)\n\n*Os efeitos deletérios do cigarro.*"
+    }
+   ]
+  },
+  {
+   "id": "vp029",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**salutar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Benéfico**, saudável, que faz bem.\n\n*Uma crítica salutar.*"
+    }
+   ]
+  },
+  {
+   "id": "vp030",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**verossímil**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **parece verdadeiro**; plausível.\n\n*A versão da testemunha é verossímil.*"
+    }
+   ]
+  },
+  {
+   "id": "vp031",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**idiossincrasia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Maneira peculiar** de ser, de reagir ou de pensar de alguém.\n\n*Cada juiz tem suas idiossincrasias.*"
+    }
+   ]
+  },
+  {
+   "id": "vp032",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inexorável**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **não se pode evitar** ou que não se deixa comover; implacável.\n\n*A passagem do tempo é inexorável.*"
+    }
+   ]
+  },
+  {
+   "id": "vp033",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**paradigma**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Modelo, padrão** de referência.\n\n*A decisão tornou-se paradigma para casos semelhantes.*"
+    }
+   ]
+  },
+  {
+   "id": "vp034",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dicotomia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Divisão em duas partes**, geralmente opostas.\n\n*A dicotomia entre público e privado.*"
+    }
+   ]
+  },
+  {
+   "id": "vp035",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**hegemonia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Supremacia, predomínio** de um sobre outros.\n\n*A hegemonia econômica de um país.*"
+    }
+   ]
+  },
+  {
+   "id": "vp036",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sofisma**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Argumento **falso com aparência de verdadeiro**, feito para enganar.\n\n*O discurso estava cheio de sofismas.*"
+    }
+   ]
+  },
+  {
+   "id": "vp037",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**verborragia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Excesso de palavras** sem conteúdo.\n\n*Evite a verborragia nas petições.*"
+    }
+   ]
+  },
+  {
+   "id": "vp038",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**loquaz**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Falante**, que fala muito e com facilidade. (Oposto: *taciturno*.)\n\n*Um professor loquaz e carismático.*"
+    }
+   ]
+  },
+  {
+   "id": "vp039",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**taciturno**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Calado, tristonho**, introspectivo.\n\n*Ficou taciturno depois da notícia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp040",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**circunspecto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sério, prudente**, que age com cautela e reserva.\n\n*Manteve postura circunspecta durante a audiência.*"
+    }
+   ]
+  },
+  {
+   "id": "vp041",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**parcimônia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Moderação**, economia no uso ou nos gastos.\n\n*Use os recursos com parcimônia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp042",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**perdulário**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **gasta demais**, esbanjador.\n\n*Um herdeiro perdulário.*"
+    }
+   ]
+  },
+  {
+   "id": "vp043",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pusilânime**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Covarde**, fraco de ânimo. (Oposto: *magnânimo*.)\n\n*Uma atitude pusilânime.*"
+    }
+   ]
+  },
+  {
+   "id": "vp044",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**magnânimo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Generoso**, nobre, que perdoa com grandeza.\n\n*Foi magnânimo com os adversários.*"
+    }
+   ]
+  },
+  {
+   "id": "vp045",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**empáfia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Arrogância**, orgulho vazio, soberba.\n\n*Falava com empáfia aos subordinados.*"
+    }
+   ]
+  },
+  {
+   "id": "vp046",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**açodado**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Apressado, precipitado**.\n\n*Uma decisão açodada pode gerar nulidades.*"
+    }
+   ]
+  },
+  {
+   "id": "vp047",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**contumaz**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Obstinado, persistente**; que reincide (devedor contumaz).\n\n*Um infrator contumaz.*"
+    }
+   ]
+  },
+  {
+   "id": "vp048",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**recalcitrante**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que **resiste, teima**, não obedece. (Sinônimo: *renitente*.)\n\n*O devedor recalcitrante foi intimado.*"
+    }
+   ]
+  },
+  {
+   "id": "vp049",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**idôneo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Apto, adequado**; honesto, de boa reputação.\n\n*Exige-se testemunha idônea.*"
+    }
+   ]
+  },
+  {
+   "id": "vp050",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**probo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Honesto, íntegro**. (Oposto: *ímprobo* — daí *improbidade*.)\n\n*Um administrador probo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp051",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**fidedigno**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Digno de fé**, confiável.\n\n*Os dados vêm de fonte fidedigna.*"
+    }
+   ]
+  },
+  {
+   "id": "vp052",
+   "tags": [
+    "palavras cultas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**abjeto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Desprezível**, vil, baixo.\n\n*Um crime abjeto.*"
+    }
+   ]
+  },
+  {
+   "id": "vp053",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dirimir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Resolver, esclarecer** (uma dúvida, um conflito).\n\n*O tribunal dirimiu a controvérsia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp054",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**elidir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Eliminar, suprimir**, afastar.\n\n*A prova elidiu a responsabilidade do réu.*"
+    }
+   ]
+  },
+  {
+   "id": "vp055",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**coibir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Reprimir, impedir**, conter.\n\n*A lei busca coibir abusos.*"
+    }
+   ]
+  },
+  {
+   "id": "vp056",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**corroborar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Confirmar, reforçar** (uma afirmação, uma prova).\n\n*Os documentos corroboram a versão do autor.*"
+    }
+   ]
+  },
+  {
+   "id": "vp057",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**refutar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Contestar com argumentos**, rebater.\n\n*A defesa refutou todas as acusações.*"
+    }
+   ]
+  },
+  {
+   "id": "vp058",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**elucidar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Esclarecer, explicar**.\n\n*A perícia elucidou a causa do incêndio.*"
+    }
+   ]
+  },
+  {
+   "id": "vp059",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dissuadir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Convencer alguém a não fazer** algo; desaconselhar. (Oposto: *persuadir*.)\n\n*Tentou dissuadi-lo de vender a casa.*"
+    }
+   ]
+  },
+  {
+   "id": "vp060",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**procrastinar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Adiar, protelar**, deixar para depois.\n\n*Procrastinou a entrega até o último dia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp061",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**arrefecer**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Esfriar, diminuir** de intensidade.\n\n*Os ânimos arrefeceram após o acordo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp062",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**recrudescer**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Intensificar-se, agravar-se novamente**.\n\n*A violência recrudesceu na região.*"
+    }
+   ]
+  },
+  {
+   "id": "vp063",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**exacerbar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Agravar, intensificar**, tornar mais forte.\n\n*A declaração exacerbou a crise.*"
+    }
+   ]
+  },
+  {
+   "id": "vp064",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**obliterar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Apagar, destruir**, fazer desaparecer.\n\n*O tempo obliterou as inscrições.*"
+    }
+   ]
+  },
+  {
+   "id": "vp065",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**locupletar-se**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Enriquecer**, em geral **ilicitamente** ou à custa de outro.\n\n*Ninguém pode locupletar-se à custa alheia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp066",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prevaricar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Faltar ao dever. No direito penal (art. 319 do CP), é o funcionário que **retarda, deixa de praticar ou pratica indevidamente** ato de ofício para satisfazer **interesse ou sentimento pessoal**.\n\n*O servidor prevaricou ao engavetar o processo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp067",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pugnar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Lutar, defender** com empenho; no meio jurídico, **requerer**.\n\n*A defesa pugna pela absolvição.*"
+    }
+   ]
+  },
+  {
+   "id": "vp068",
+   "tags": [
+    "verbos cultos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lavrar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Redigir oficialmente** (um documento, uma ata, uma escritura, um auto).\n\n*O escrivão lavrou o auto de prisão em flagrante.*"
+    }
+   ]
+  },
+  {
+   "id": "vp069",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**outrossim**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Além disso, igualmente, também**.\n\n*Outrossim, requer a juntada dos documentos.*"
+    }
+   ]
+  },
+  {
+   "id": "vp070",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**destarte**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Assim, dessa forma, portanto**.\n\n*Destarte, a ação deve ser julgada procedente.*"
+    }
+   ]
+  },
+  {
+   "id": "vp071",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**porquanto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Porque, visto que**, uma vez que.\n\n*O pedido foi negado, porquanto intempestivo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp072",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**conquanto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Embora, ainda que**.\n\n*Conquanto difícil, a tarefa foi concluída.*"
+    }
+   ]
+  },
+  {
+   "id": "vp073",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mormente**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Principalmente, sobretudo**.\n\n*A regra vale para todos, mormente para os servidores.*"
+    }
+   ]
+  },
+  {
+   "id": "vp074",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**amiúde**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Frequentemente, muitas vezes**.\n\n*Ele comparecia amiúde ao fórum.*"
+    }
+   ]
+  },
+  {
+   "id": "vp075",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**deveras**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Verdadeiramente, muito**, realmente.\n\n*A situação é deveras grave.*"
+    }
+   ]
+  },
+  {
+   "id": "vp076",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**doravante**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Daqui em diante**, a partir de agora.\n\n*Doravante, os prazos serão contados em dias úteis.*"
+    }
+   ]
+  },
+  {
+   "id": "vp077",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**alhures**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Em outro lugar**.\n\n*Como já mencionado alhures…*"
+    }
+   ]
+  },
+  {
+   "id": "vp078",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ínterim**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Intervalo** de tempo entre dois fatos (“nesse ínterim”).\n\n*Nesse ínterim, o réu mudou de endereço.*"
+    }
+   ]
+  },
+  {
+   "id": "vp079",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**haja vista**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tendo em vista, considerando**. A forma consagrada é **invariável**: *haja vista os fatos*.\n\n*O pedido foi deferido, haja vista as provas apresentadas.*"
+    }
+   ]
+  },
+  {
+   "id": "vp080",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**em que pese**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Embora, apesar de** (valor concessivo).\n\n*Em que pese o esforço da defesa, o réu foi condenado.*"
+    }
+   ]
+  },
+  {
+   "id": "vp081",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**não obstante**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Apesar de, contudo**.\n\n*Não obstante as advertências, ele insistiu.*"
+    }
+   ]
+  },
+  {
+   "id": "vp082",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**no que tange a**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**No que diz respeito a, quanto a**.\n\n*No que tange aos honorários, nada há a reformar.*"
+    }
+   ]
+  },
+  {
+   "id": "vp083",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**à luz de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Com base em, considerando**.\n\n*À luz da Constituição, a norma é inválida.*"
+    }
+   ]
+  },
+  {
+   "id": "vp084",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**à guisa de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**À maneira de, a título de**.\n\n*À guisa de conclusão, resumo os pontos principais.*"
+    }
+   ]
+  },
+  {
+   "id": "vp085",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ao alvedrio de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ao arbítrio, à vontade** de alguém.\n\n*A escolha não fica ao alvedrio do administrador.*"
+    }
+   ]
+  },
+  {
+   "id": "vp086",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ao arrepio da lei**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Contra a lei**, em desacordo com ela.\n\n*A demissão ocorreu ao arrepio da lei.*"
+    }
+   ]
+  },
+  {
+   "id": "vp087",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sob a égide de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sob a proteção, a vigência ou a orientação** de.\n\n*Contrato firmado sob a égide do Código anterior.*"
+    }
+   ]
+  },
+  {
+   "id": "vp088",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**na esteira de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Seguindo, na mesma linha** de.\n\n*Na esteira da jurisprudência do STJ, decido…*"
+    }
+   ]
+  },
+  {
+   "id": "vp089",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**a teor de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Conforme o que dispõe**, nos termos de.\n\n*A teor do art. 5º da CF, todos são iguais perante a lei.*"
+    }
+   ]
+  },
+  {
+   "id": "vp090",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dar azo a**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Dar ocasião, motivo ou pretexto** a.\n\n*A omissão deu azo a novas fraudes.*"
+    }
+   ]
+  },
+  {
+   "id": "vp091",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**é mister**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**É necessário**, é preciso.\n\n*É mister ressaltar que o prazo já se esgotou.*"
+    }
+   ]
+  },
+  {
+   "id": "vp092",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**óbice**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Obstáculo, impedimento**.\n\n*Não há óbice ao prosseguimento do feito.*"
+    }
+   ]
+  },
+  {
+   "id": "vp093",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**escopo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Objetivo, finalidade**; alcance.\n\n*O escopo da lei é proteger o consumidor.*"
+    }
+   ]
+  },
+  {
+   "id": "vp094",
+   "tags": [
+    "conectivos formais",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**cerne**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**O ponto central, a essência** de uma questão. (Sinônimo: *âmago*.)\n\n*O cerne da discussão é a validade do contrato.*"
+    }
+   ]
+  },
+  {
+   "id": "vp095",
+   "tags": [
+    "conectivos formais",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Reescreva em linguagem formal: “Além disso, apesar do esforço, a ação foi negada porque chegou atrasada.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sugestão: “**Outrossim**, **em que pese** o esforço, a ação foi rejeitada, **porquanto** intempestiva.”"
+    }
+   ]
+  },
+  {
+   "id": "vp096",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**eminente × iminente**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Eminente**: ilustre, elevado (o eminente ministro).\n**Iminente**: prestes a acontecer (perigo iminente)."
+    }
+   ]
+  },
+  {
+   "id": "vp097",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ratificar × retificar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ratificar**: **confirmar** (ratifico o que disse).\n**Retificar**: **corrigir** (retificar o erro no registro)."
+    }
+   ]
+  },
+  {
+   "id": "vp098",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**infligir × infringir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Infligir**: **aplicar** pena ou castigo (infligir uma multa).\n**Infringir**: **violar, desrespeitar** (infringir a lei)."
+    }
+   ]
+  },
+  {
+   "id": "vp099",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**descriminar × discriminar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Descriminar**: **deixar de considerar crime** (descriminalizar).\n**Discriminar**: **distinguir** ou **tratar com preconceito**."
+    }
+   ]
+  },
+  {
+   "id": "vp100",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**deferir × diferir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Deferir**: **atender, conceder** (o juiz deferiu o pedido).\n**Diferir**: **adiar** ou **ser diferente** (diferir o pagamento; as opiniões diferem)."
+    }
+   ]
+  },
+  {
+   "id": "vp101",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mandado × mandato**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mandado**: **ordem judicial** escrita (mandado de prisão, de segurança).\n**Mandato**: **procuração/representação** ou **período de um cargo eletivo** (mandato de deputado)."
+    }
+   ]
+  },
+  {
+   "id": "vp102",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**incipiente × insipiente**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Incipiente**: que está **começando**, inicial (uma empresa incipiente).\n**Insipiente**: **ignorante**, sem sabedoria."
+    }
+   ]
+  },
+  {
+   "id": "vp103",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**vultoso × vultuoso**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vultoso**: **volumoso, de grande valor** (quantia vultosa).\n**Vultuoso**: rosto **inchado e avermelhado** (termo médico).\n⚠️ “Investimento vultuoso” está errado."
+    }
+   ]
+  },
+  {
+   "id": "vp104",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**despercebido × desapercebido**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Despercebido**: **não notado** (o erro passou despercebido).\n**Desapercebido**: tradicionalmente, **desprevenido, desprovido** (estava desapercebido de dinheiro)."
+    }
+   ]
+  },
+  {
+   "id": "vp105",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**flagrante × fragrante**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Flagrante**: **evidente**, ou o ato sendo praticado (prisão em flagrante).\n**Fragrante**: **perfumado**."
+    }
+   ]
+  },
+  {
+   "id": "vp106",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**tráfego × tráfico**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Tráfego**: **trânsito**, fluxo de veículos ou dados.\n**Tráfico**: **comércio**, em geral ilegal (tráfico de drogas)."
+    }
+   ]
+  },
+  {
+   "id": "vp107",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sessão × seção × cessão**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sessão**: **reunião**, período (sessão do júri, de cinema).\n**Seção** (ou secção): **divisão, setor** (seção eleitoral).\n**Cessão**: **ato de ceder** (cessão de crédito, de direitos)."
+    }
+   ]
+  },
+  {
+   "id": "vp108",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**censo × senso**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Censo**: **recenseamento**, contagem (censo do IBGE).\n**Senso**: **juízo, discernimento** (bom senso, senso crítico)."
+    }
+   ]
+  },
+  {
+   "id": "vp109",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**emergir × imergir**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Emergir**: **vir à tona**, sair de dentro (o submarino emergiu).\n**Imergir**: **mergulhar**, afundar."
+    }
+   ]
+  },
+  {
+   "id": "vp110",
+   "tags": [
+    "palavras que se confundem",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**intercessão × interseção**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Intercessão**: ato de **interceder**, pedir por alguém.\n**Interseção**: **ponto de cruzamento** (interseção de duas retas)."
+    }
+   ]
+  },
+  {
+   "id": "vp111",
+   "tags": [
+    "palavras que se confundem",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija: “O juiz deferiu o julgamento para a próxima semana e infringiu ao réu uma pena vultuosa.”"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“O juiz **diferiu** (adiou) o julgamento para a próxima semana e **infligiu** ao réu uma pena **vultosa**.”"
+    }
+   ]
+  },
+  {
+   "id": "vp112",
+   "tags": [
+    "palavras que se confundem",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete: (a) O perigo era ___ (eminente/iminente). (b) O ___ de prisão foi expedido (mandado/mandato). (c) A ___ do crédito foi registrada (sessão/seção/cessão)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **iminente** (b) **mandado** (c) **cessão**"
+    }
+   ]
+  },
+  {
+   "id": "vp113",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**a priori × a posteriori**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**A priori**: **antes da experiência**, de antemão, previamente.\n**A posteriori**: **depois da experiência**, com base nos fatos.\n\n*A priori, não há motivo para desconfiar.*"
+    }
+   ]
+  },
+  {
+   "id": "vp114",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ad hoc**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Para isto, para este caso específico**; designado só para aquele ato.\n\n*Foi nomeado um defensor ad hoc para a audiência.*"
+    }
+   ]
+  },
+  {
+   "id": "vp115",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**in loco**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**No próprio local**.\n\n*O juiz fez uma inspeção in loco.*"
+    }
+   ]
+  },
+  {
+   "id": "vp116",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sine qua non**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Indispensável** (“sem a qual não”). Condição sine qua non = condição essencial.\n\n*A citação é condição sine qua non para a validade do processo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp117",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**status quo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**O estado atual** das coisas; a situação como está.\n\n*O acordo manteve o status quo.*"
+    }
+   ]
+  },
+  {
+   "id": "vp118",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**data venia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Com a devida licença** — fórmula educada para **discordar**. Mais enfático: *data maxima venia*.\n\n*Data venia, o entendimento do relator não deve prevalecer.*"
+    }
+   ]
+  },
+  {
+   "id": "vp119",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ipsis litteris**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Com as mesmas letras**, literalmente, palavra por palavra. (Semelhante: *ipsis verbis*.)\n\n*Transcrevo ipsis litteris o depoimento.*"
+    }
+   ]
+  },
+  {
+   "id": "vp120",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mutatis mutandis**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mudando o que deve ser mudado**; feitas as devidas adaptações.\n\n*O raciocínio aplica-se, mutatis mutandis, ao caso presente.*"
+    }
+   ]
+  },
+  {
+   "id": "vp121",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ex officio (de ofício)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Por iniciativa própria** da autoridade, **sem provocação** das partes.\n\n*O juiz pode reconhecer a prescrição de ofício.*"
+    }
+   ]
+  },
+  {
+   "id": "vp122",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**erga omnes × inter partes**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Erga omnes**: efeitos **contra todos**.\n**Inter partes**: efeitos **só entre as partes** do processo.\n\n*A decisão em ADI tem eficácia erga omnes.*"
+    }
+   ]
+  },
+  {
+   "id": "vp123",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ex tunc × ex nunc**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ex tunc**: efeitos **retroativos** (“desde então”).\n**Ex nunc**: efeitos **daqui para frente** (“desde agora”).\nMacete: **tunc = trás**; **nunc = não volta**."
+    }
+   ]
+  },
+  {
+   "id": "vp124",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lato sensu × stricto sensu**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Lato sensu**: em **sentido amplo**.\n**Stricto sensu**: em **sentido estrito**. (Na pós-graduação: lato sensu = especialização; stricto sensu = mestrado e doutorado.)"
+    }
+   ]
+  },
+  {
+   "id": "vp125",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prima facie**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**À primeira vista**.\n\n*Prima facie, o contrato parece válido.*"
+    }
+   ]
+  },
+  {
+   "id": "vp126",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**modus operandi**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Modo de agir**, de operar.\n\n*Os crimes seguiam o mesmo modus operandi.*"
+    }
+   ]
+  },
+  {
+   "id": "vp127",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**persona non grata**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pessoa não bem-vinda** (em diplomacia, a que o país não aceita)."
+    }
+   ]
+  },
+  {
+   "id": "vp128",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ab initio**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Desde o início**.\n\n*O ato era nulo ab initio.*"
+    }
+   ]
+  },
+  {
+   "id": "vp129",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**caput × in fine**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Caput**: a **cabeça** do artigo, o enunciado principal (antes dos parágrafos e incisos).\n**In fine**: **no final** (do artigo ou parágrafo).\n\n*Conforme o art. 5º, caput, da CF…*"
+    }
+   ]
+  },
+  {
+   "id": "vp130",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sub judice**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sob julgamento**, ainda pendente de decisão judicial.\n\n*Não comento casos sub judice.*"
+    }
+   ]
+  },
+  {
+   "id": "vp131",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**vacatio legis**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Período entre a publicação** de uma lei **e a sua entrada em vigor**.\n\n*O novo código teve vacatio legis de um ano.*"
+    }
+   ]
+  },
+  {
+   "id": "vp132",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**e.g. × i.e.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**e.g.** (*exempli gratia*) = **por exemplo**. (Semelhante: *v.g.*, *verbi gratia*.)\n**i.e.** (*id est*) = **isto é**."
+    }
+   ]
+  },
+  {
+   "id": "vp133",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**et al.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**E outros** — usado em citações com vários autores.\n\n*Silva et al. (2020).*"
+    }
+   ]
+  },
+  {
+   "id": "vp134",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**[sic]**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“**Assim mesmo**”: indica que o erro ou a estranheza está **no original** citado.\n\n*O bilhete dizia: “Volto logo, não esperem [sic].”*"
+    }
+   ]
+  },
+  {
+   "id": "vp135",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**supra × infra**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Supra**: **acima**, mencionado antes no texto.\n**Infra**: **abaixo**, mencionado adiante.\n\n*Conforme exposto supra…*"
+    }
+   ]
+  },
+  {
+   "id": "vp136",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pro rata**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Proporcionalmente**.\n\n*As despesas serão divididas pro rata.*"
+    }
+   ]
+  },
+  {
+   "id": "vp137",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**quórum**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Número mínimo** de membros presentes ou de votos para uma deliberação ser válida.\n\n*Não houve quórum para a votação.*"
+    }
+   ]
+  },
+  {
+   "id": "vp138",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**mea culpa**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Admissão da própria culpa**.\n\n*O diretor fez um mea culpa público.*"
+    }
+   ]
+  },
+  {
+   "id": "vp139",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**in limine**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**No início, liminarmente**, logo de entrada.\n\n*A petição foi indeferida in limine.*"
+    }
+   ]
+  },
+  {
+   "id": "vp140",
+   "tags": [
+    "expressões latinas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ad referendum**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sujeito à aprovação posterior** de outra autoridade ou órgão.\n\n*O presidente aprovou a medida ad referendum do conselho.*"
+    }
+   ]
+  },
+  {
+   "id": "vp141",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**in dubio pro reo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Na dúvida, a favor do réu**. Se as provas não forem suficientes, o réu deve ser absolvido."
+    }
+   ]
+  },
+  {
+   "id": "vp142",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**pacta sunt servanda**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Os pactos devem ser cumpridos**: o contrato faz lei entre as partes."
+    }
+   ]
+  },
+  {
+   "id": "vp143",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**rebus sic stantibus**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Estando assim as coisas**: o contrato pode ser revisto se as circunstâncias mudarem de forma imprevisível e grave (teoria da imprevisão)."
+    }
+   ]
+  },
+  {
+   "id": "vp144",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dura lex, sed lex**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**A lei é dura, mas é a lei**: deve ser cumprida mesmo quando severa."
+    }
+   ]
+  },
+  {
+   "id": "vp145",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ne bis in idem**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não duas vezes pelo mesmo**: ninguém pode ser punido ou processado **duas vezes pelo mesmo fato**."
+    }
+   ]
+  },
+  {
+   "id": "vp146",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**nemo tenetur se detegere**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ninguém é obrigado a produzir prova contra si mesmo** (direito à não autoincriminação)."
+    }
+   ]
+  },
+  {
+   "id": "vp147",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**nullum crimen, nulla poena sine lege**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não há crime nem pena sem lei** anterior que os defina (princípio da legalidade penal)."
+    }
+   ]
+  },
+  {
+   "id": "vp148",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**venire contra factum proprium**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Proibição de comportamento contraditório**: ninguém pode agir contra a conduta que ele mesmo adotou antes, frustrando a confiança alheia (boa-fé objetiva)."
+    }
+   ]
+  },
+  {
+   "id": "vp149",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**fumus boni iuris × periculum in mora**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fumus boni iuris**: “**fumaça do bom direito**” — probabilidade de que o direito exista.\n**Periculum in mora**: “**perigo da demora**” — risco de dano se a decisão demorar.\nSão os requisitos clássicos das **tutelas de urgência**."
+    }
+   ]
+  },
+  {
+   "id": "vp150",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**inaudita altera pars**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sem ouvir a outra parte** — decisão (geralmente liminar) tomada antes de a parte contrária se manifestar."
+    }
+   ]
+  },
+  {
+   "id": "vp151",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**dies a quo × dies ad quem**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Dies a quo**: o **dia inicial** de um prazo.\n**Dies ad quem**: o **dia final**."
+    }
+   ]
+  },
+  {
+   "id": "vp152",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ultra, extra e citra petita**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Vícios da sentença:\n• **Ultra petita**: concede **mais** do que foi pedido\n• **Extra petita**: concede **coisa diversa** do pedido\n• **Citra (infra) petita**: deixa de apreciar um pedido (**aquém**)"
+    }
+   ]
+  },
+  {
+   "id": "vp153",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**animus necandi**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Intenção de matar**. (Também: *animus laedendi*, intenção de ferir; *animus domini*, intenção de ser dono.)"
+    }
+   ]
+  },
+  {
+   "id": "vp154",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**jus postulandi**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Capacidade de postular em juízo** — em regra, é do advogado; excepcionalmente, a própria parte pode atuar sem advogado (juizados especiais, Justiça do Trabalho)."
+    }
+   ]
+  },
+  {
+   "id": "vp155",
+   "tags": [
+    "brocardos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**procuração ad judicia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Procuração que dá ao advogado **poderes gerais para o foro**, para atuar em processos judiciais."
+    }
+   ]
+  },
+  {
+   "id": "vp156",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Termos em que pede deferimento.**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fecho tradicional** de petições: o requerente pede que o juiz atenda (defira) o pedido. Variante: “Nestes termos, pede deferimento.”"
+    }
+   ]
+  },
+  {
+   "id": "vp157",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**salvo melhor juízo (s.m.j.)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ressalva usada em **pareceres**: a opinião vale **a menos que** se chegue a um entendimento melhor."
+    }
+   ]
+  },
+  {
+   "id": "vp158",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**no caso em tela**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**No caso em exame**, que está sendo analisado. (Também: *in casu*, *no caso vertente*, *na espécie*.)"
+    }
+   ]
+  },
+  {
+   "id": "vp159",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**em sede de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**No âmbito de, na fase de**. (Expressão do jargão forense; textos mais elegantes preferem “em”.)\n\n*Em sede de recurso, a parte inovou nos argumentos.*"
+    }
+   ]
+  },
+  {
+   "id": "vp160",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**a contrario sensu**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Em sentido contrário**: conclusão tirada pelo inverso do que a norma diz.\n\n*Se o menor não pode votar, a contrario sensu, o maior pode.*"
+    }
+   ]
+  },
+  {
+   "id": "vp161",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**fazer jus a**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ter direito a**, merecer.\n\n*O servidor faz jus ao adicional.*"
+    }
+   ]
+  },
+  {
+   "id": "vp162",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**à revelia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sem o conhecimento ou a participação** de alguém; no processo, quando o réu **não contesta**.\n\n*O réu foi julgado à revelia.*"
+    }
+   ]
+  },
+  {
+   "id": "vp163",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**de praxe**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**De costume**, habitual.\n\n*Cumpridas as formalidades de praxe…*"
+    }
+   ]
+  },
+  {
+   "id": "vp164",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**por oportuno**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Por ser conveniente** (mencionar algo neste momento).\n\n*Por oportuno, registro que o prazo foi cumprido.*"
+    }
+   ]
+  },
+  {
+   "id": "vp165",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sob pena de**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Com a consequência (sanção) de**, caso não se cumpra.\n\n*Intime-se o réu para pagar em 15 dias, sob pena de multa.*"
+    }
+   ]
+  },
+  {
+   "id": "vp166",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ad cautelam**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Por cautela**, por precaução.\n\n*Juntou os documentos ad cautelam.*"
+    }
+   ]
+  },
+  {
+   "id": "vp167",
+   "tags": [
+    "expressões forenses",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Egrégio, Colendo e Excelso**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tratamentos de deferência a tribunais, por costume forense:\n• **Excelso**: geralmente o **STF**\n• **Colendo**: tribunais superiores e órgãos colegiados (câmaras, turmas)\n• **Egrégio**: tribunais de segunda instância (TJ, TRF)\nO uso varia; na dúvida, “Egrégio” é o mais comum."
+    }
+   ]
+  },
+  {
+   "id": "vp168",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**autos**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **conjunto das peças** de um processo (petições, documentos, decisões).\n\n*Os autos foram conclusos ao juiz.*"
+    }
+   ]
+  },
+  {
+   "id": "vp169",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**lide**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **conflito de interesses** levado ao Judiciário; a disputa. (Sinônimo: *litígio*.)"
+    }
+   ]
+  },
+  {
+   "id": "vp170",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**petição inicial (exordial)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **peça que inicia** o processo, em que o autor faz o pedido. (Sinônimos: *exordial*, *peça vestibular*.)"
+    }
+   ]
+  },
+  {
+   "id": "vp171",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**parquet**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **Ministério Público**.\n\n*O parquet opinou pela absolvição.*"
+    }
+   ]
+  },
+  {
+   "id": "vp172",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**causídico**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Advogado**."
+    }
+   ]
+  },
+  {
+   "id": "vp173",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**requerente × requerido**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Requerente**: quem **pede**. **Requerido**: contra quem se pede.\nOutros pares: **autor × réu**; **exequente × executado** (execução); **impetrante × impetrado** (mandado de segurança); **apelante × apelado** (recurso)."
+    }
+   ]
+  },
+  {
+   "id": "vp174",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**outorgante × outorgado**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Outorgante**: quem **dá** a procuração (o cliente).\n**Outorgado**: quem **recebe** os poderes (o advogado)."
+    }
+   ]
+  },
+  {
+   "id": "vp175",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**despacho × decisão interlocutória × sentença × acórdão**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Despacho**: mero impulso do processo, sem conteúdo decisório (“intime-se”)\n• **Decisão interlocutória**: resolve uma **questão no curso** do processo\n• **Sentença**: do juiz de **1º grau**, encerra a fase de conhecimento ou a execução\n• **Acórdão**: decisão **colegiada** de um tribunal"
+    }
+   ]
+  },
+  {
+   "id": "vp176",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ementa**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Resumo** de uma decisão de tribunal ou de uma lei, que vem no início do texto."
+    }
+   ]
+  },
+  {
+   "id": "vp177",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**jurisdição × competência**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Jurisdição**: o **poder** do Estado de dizer o direito no caso concreto.\n**Competência**: a **medida/limite** dessa jurisdição — qual juiz ou tribunal julga cada caso."
+    }
+   ]
+  },
+  {
+   "id": "vp178",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**comarca**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Território** em que atua o juiz de 1º grau da **Justiça Estadual** (na Federal, fala-se em seção e subseção judiciária)."
+    }
+   ]
+  },
+  {
+   "id": "vp179",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**trânsito em julgado**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando a decisão **não admite mais recurso** e se torna definitiva — forma-se a **coisa julgada**."
+    }
+   ]
+  },
+  {
+   "id": "vp180",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**preclusão**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Perda de uma faculdade processual**:\n• **temporal**: por perder o prazo\n• **lógica**: por praticar ato incompatível\n• **consumativa**: por já ter praticado o ato"
+    }
+   ]
+  },
+  {
+   "id": "vp181",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**prescrição × decadência**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Prescrição**: perda da **pretensão** (o direito de exigir em juízo) pelo decurso do prazo.\n**Decadência**: perda do **próprio direito** (potestativo) não exercido no prazo."
+    }
+   ]
+  },
+  {
+   "id": "vp182",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**litispendência × coisa julgada**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Repetição de uma ação **idêntica** (mesmas partes, causa de pedir e pedido):\n• **Litispendência**: a primeira ação **ainda está em curso**\n• **Coisa julgada**: a primeira **já foi decidida definitivamente**\nEm ambos os casos, o segundo processo é extinto."
+    }
+   ]
+  },
+  {
+   "id": "vp183",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**revelia**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando o réu, citado, **não contesta** a ação. Efeito principal: os fatos alegados pelo autor **presumem-se verdadeiros** (presunção relativa)."
+    }
+   ]
+  },
+  {
+   "id": "vp184",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**liminar**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Decisão dada **no início** do processo (ou antes de ouvir a outra parte), em caráter **provisório e urgente**."
+    }
+   ]
+  },
+  {
+   "id": "vp185",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**embargos de declaração**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Recurso para corrigir **obscuridade, contradição, omissão ou erro material** numa decisão. Prazo: **5 dias** (CPC, art. 1.023)."
+    }
+   ]
+  },
+  {
+   "id": "vp186",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**apelação × agravo de instrumento**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Apelação**: recurso contra a **sentença** (15 dias úteis).\n**Agravo de instrumento**: recurso contra certas **decisões interlocutórias** (CPC, art. 1.015), também em 15 dias úteis."
+    }
+   ]
+  },
+  {
+   "id": "vp187",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**sucumbência**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **derrota** no processo. A parte **sucumbente** (vencida) paga as custas e os **honorários sucumbenciais** do advogado da parte vencedora."
+    }
+   ]
+  },
+  {
+   "id": "vp188",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**ônus da prova**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **encargo de provar** o que se alega. Em regra, cabe ao autor provar os fatos que constituem seu direito, e ao réu, os que o impedem, modificam ou extinguem (CPC, art. 373)."
+    }
+   ]
+  },
+  {
+   "id": "vp189",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**litisconsórcio**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pluralidade de partes** no mesmo polo do processo (vários autores ou vários réus)."
+    }
+   ]
+  },
+  {
+   "id": "vp190",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**alvará**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Documento** expedido por autoridade que **autoriza** algo (alvará de soltura, de funcionamento, para levantar valores)."
+    }
+   ]
+  },
+  {
+   "id": "vp191",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**comodato × mútuo**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Comodato**: empréstimo **gratuito** de coisa **infungível** — devolve-se **a mesma coisa** (emprestar um carro).\n**Mútuo**: empréstimo de coisa **fungível** — devolve-se coisa do **mesmo gênero, qualidade e quantidade** (emprestar dinheiro)."
+    }
+   ]
+  },
+  {
+   "id": "vp192",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**esbulho × turbação**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Esbulho**: **perda total** da posse → ação de **reintegração** de posse.\n**Turbação**: **perturbação parcial** da posse → ação de **manutenção** de posse.\n**Ameaça** de ofensa → **interdito proibitório**."
+    }
+   ]
+  },
+  {
+   "id": "vp193",
+   "tags": [
+    "termos jurídicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**usufruto**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Direito real de **usar e fruir** (perceber os frutos) de coisa alheia. O dono passa a ser o **nu-proprietário**."
+    }
+   ]
+  },
+  {
+   "id": "vp194",
+   "tags": [
+    "termos jurídicos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o nome da decisão colegiada de um tribunal? E da peça que inicia o processo? E do Ministério Público, no jargão forense?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Acórdão**; **petição inicial (exordial)**; **parquet**."
+    }
+   ]
+  },
+  {
+   "id": "vp195",
+   "tags": [
+    "termos jurídicos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O juiz concedeu R$ 50 mil quando o autor pediu R$ 30 mil. Que vício é esse?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Sentença **ultra petita** (além do pedido) — o excesso deve ser decotado."
+    }
+   ]
+  }
+ ]
+}
