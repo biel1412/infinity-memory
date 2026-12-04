@@ -1,0 +1,1415 @@
+{
+ "id": "projeto-qsmart",
+ "version": 1,
+ "section": {
+  "name": "Projetos",
+  "emoji": "🚀",
+  "color": 4
+ },
+ "deck": {
+  "name": "QSmart",
+  "emoji": "🔷",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qs001",
+   "tags": [
+    "visão geral",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **QSmart**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **plataforma de qualidade da Insi**: reúne decisões, inspeções, pareceres, operação, coordenação de equipes e relacionamento com as cooperativas num só lugar.\nÉ a evolução para a web do antigo painel **Qualidade Geral**, feito em Python (PySide6), mantendo os mesmos cálculos, regras de leitura de planilhas, relatórios e exportações."
+    }
+   ]
+  },
+  {
+   "id": "qs002",
+   "tags": [
+    "visão geral",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde o QSmart roda e onde está publicado?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "No **navegador**, como site estático no **GitHub Pages**: `biel1412.github.io/QSmart/`.\nHá também uma versão de **teste** em `/QSmart/teste/`, publicada a partir da branch `alteracoes`."
+    }
+   ]
+  },
+  {
+   "id": "qs003",
+   "tags": [
+    "visão geral",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **grupos do menu** do QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Decisões · Inspeção · Conformidade · Operação · Coordenação · Relacionamento e cooperativas · Extensão · Ferramentas**.\nCada grupo tem uma cor própria no menu lateral, que pode ser recolhido. Há também um menu inicial com a busca “O que você quer fazer?”."
+    }
+   ]
+  },
+  {
+   "id": "qs004",
+   "tags": [
+    "visão geral",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que a regra “**mesmas funcionalidades do original**” garante?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A lógica foi conferida contra o programa em Python: com as **mesmas planilhas de teste**, os números de todas as abas, as exportações em Excel e os relatórios em PDF **batem**. Mudaram só a tecnologia, o lugar onde roda, o menu e a identidade visual."
+    }
+   ]
+  },
+  {
+   "id": "qs005",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **tecnologia principal** do QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**C#** com **ASP.NET Core Blazor WebAssembly** no **.NET 8** (`global.json` fixa o SDK 8.0.100, com `rollForward: latestFeature`).\nO C# é compilado para **WebAssembly** e roda **dentro do navegador**, sem servidor de aplicação."
+    }
+   ]
+  },
+  {
+   "id": "qs006",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a solução está dividida em **projetos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **QSmart.Core**: lógica em **C# puro, sem dependências** — leitores de xlsx/csv, cálculos de cada aba, gravador de Excel e gerador de PDF\n• **QSmart.UI**: interface em **componentes Razor** (menu, páginas, gráficos, tabelas, diálogos, tema)\n• **QSmart.Web**: o app **Blazor WebAssembly** que é publicado\n• **tools/DevHost**: servidor local de desenvolvimento (**Blazor Server**), não publicado\n• **tools/proxy-portal**: o servidor intermediário (**Cloudflare Worker**)\n• **tests/**: testes das regras (C#) e do servidor (Node)"
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "src/\n  QSmart.Core/   lógica (C# puro)\n  QSmart.UI/     componentes Razor\n  QSmart.Web/    app Blazor WebAssembly\ntools/DevHost/   Blazor Server local\ntools/proxy-portal/worker.js\ntests/"
+    }
+   ]
+  },
+  {
+   "id": "qs007",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a compilação **AOT** no QSmart e por que ela existe?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Na publicação (Release), o C# é compilado **antecipadamente** para **WebAssembly nativo**, em vez de interpretado. Resultado: a leitura de **planilhas grandes fica muitas vezes mais rápida**."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<RunAOTCompilation Condition=\"'$(Configuration)' == 'Release'\">true</RunAOTCompilation>"
+    }
+   ]
+  },
+  {
+   "id": "qs008",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais bibliotecas de terceiros o QSmart usa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Poucas, e só no navegador:\n• **pdf-lib** (MIT): juntar PDFs\n• **PDF.js** (Apache-2.0): ler o texto de PDFs de pareceres\n• Fonte **Inter** (OFL)\nO leitor de **xlsx**, o gravador de Excel, o gerador de **PDF** e o comparador de textos (**difflib** portado do Python) foram escritos **do zero** em C#."
+    }
+   ]
+  },
+  {
+   "id": "qs009",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart lê um arquivo **.xlsx** sem biblioteca?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um .xlsx é um **ZIP de arquivos XML**. O `LeitorXlsx` abre o arquivo com `ZipArchive` (System.IO.Compression), lê as planilhas e as strings compartilhadas e converte cada célula. Tudo acontece **na memória do navegador**."
+    }
+   ]
+  },
+  {
+   "id": "qs010",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Pacote Smart** em termos técnicos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Editores próprios, escritos no QSmart, que abrem e salvam formatos do Office:\n• **Smart Write** → `.docx` (como o Word)\n• **Smart Math** → `.xlsx`, com **motor de fórmulas** próprio (`Formula.cs`, `Funcoes.cs`), várias abas e gráficos\n• **Smart Screen** → `.pptx`, com temas, transições e modo apresentação\n• **Smart Note** → cadernos como o OneNote\n• **Smart Talent** → painéis de resultados para apresentar no Teams"
+    }
+   ]
+  },
+  {
+   "id": "qs011",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **Cloudflare Worker** (`proxy-portal/worker.js`)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É o **back-end** do QSmart (plano gratuito da Cloudflare):\n1. **Intermediário do Portal da Transparência**, que bloqueia chamadas diretas do navegador (**CORS**)\n2. **Intermediário da IA (Groq)**: a chave fica no servidor, sem configurar cada máquina\n3. **API das contas e dos dados compartilhados**: login, One a One, férias, day off, Smart Note, feed, chat, notificações, Downloads e Pacote Smart"
+    }
+   ]
+  },
+  {
+   "id": "qs012",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **segredos** o Worker guarda?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **CHAVE_PORTAL**: chave da API do Portal da Transparência\n• **CHAVE_GROQ**: chave da IA\n• **CHAVE_DADOS**: chave **AES-GCM** que cifra os dados sensíveis gravados no banco\nOs segredos ficam **no Worker**, nunca no código publicado nem no navegador."
+    }
+   ]
+  },
+  {
+   "id": "qs013",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **serviços de IA** o QSmart usa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Groq** (modelo `openai/gpt-oss-120b`), pelo Worker: análise do Serviços 3069, parecer do Radar Smart360 e a Estratégia do dia escrita pelo Mr. Smart\n• **Google Gemini** (`gemini-2.5-flash`): “Gerar com IA” do Smart Talent, com a **chave do próprio usuário**\nO suporte básico do Mr. Smart (perguntas e respostas prontas) roda **no navegador**, sem IA externa."
+    }
+   ]
+  },
+  {
+   "id": "qs014",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é o **deploy** do QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Todo push na `main` (oficial) ou na `alteracoes` (teste) dispara o **GitHub Actions** “Publicar no GitHub Pages”:\n1. roda os **testes das regras** (C#) e os **testes do servidor** (Node) — se algum falhar, **não publica**\n2. instala o `wasm-tools` e faz o `dotnet publish` com **AOT**\n3. ajusta o `<base href>` e coloca a versão do commit no endereço do CSS/JS (evita misturar cache velho)\n4. grava o site na branch **`gh-pages`**, preservando a outra versão (oficial ou teste)"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "dotnet run --project tests/QSmart.Testes -c Release\nnode --test \"tests/servidor/*.test.mjs\"\ndotnet workload install wasm-tools\ndotnet publish src/QSmart.Web/QSmart.Web.csproj -c Release -o publicado"
+    }
+   ]
+  },
+  {
+   "id": "qs015",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como rodar o QSmart **localmente**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Requer o **SDK do .NET 8**."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "# versão WebAssembly (igual à publicada)\ndotnet run --project src/QSmart.Web\n\n# servidor local de desenvolvimento (Blazor Server)\ndotnet run --project tools/DevHost -p:QSmartLocal=true"
+    }
+   ]
+  },
+  {
+   "id": "qs016",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam os **testes automáticos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **tests/QSmart.Testes**: programa C# **sem pacotes externos** que testa as regras de férias, One a One, evolução e textos; sai com código 1 se algo falhar\n• **tests/servidor**: testes do Worker com `node --test`, usando um **D1 de mentira** sobre `node:sqlite` em memória, um **R2 de mentira** e chaves de teste (login, bloqueios, grupos, auditoria)"
+    }
+   ]
+  },
+  {
+   "id": "qs017",
+   "tags": [
+    "tecnologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **cores e a tipografia** da marca QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Gradiente da marca: **Índigo Insi `#4F46E5` → Azul `#4361EE` → Ciano Smart `#06B6D4`**; menu escuro `#0E1230`\n• Cores de dados (herdadas do original): aprovação `#16A34A`, reprovação `#DC2626`, Interno `#0EA5E9`, Externo `#D97706`, Chamados `#8B5CF6`\n• Fonte **Inter**, com números tabulares\n• Símbolo: um **Q** com um **check** dentro e uma faísca, que também lembra uma lupa"
+    }
+   ]
+  },
+  {
+   "id": "qs018",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o caminho de uma **planilha** dentro do QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. O usuário escolhe o arquivo (ex.: “Anexar compilado”)\n2. O **navegador** lê os bytes — **nada é enviado** para servidor\n3. O **QSmart.Core** (C# em WebAssembly) interpreta o xlsx/csv e calcula os indicadores\n4. A **UI** desenha gráficos, tabelas e KPIs\n5. Exportações (Excel, PDF) são **geradas no próprio navegador** e baixadas"
+    }
+   ]
+  },
+  {
+   "id": "qs019",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **Depurador de leitura**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Mostra, **linha a linha e coluna a coluna**, o que cada leitor aproveita de uma planilha, o que fica de fora, além de alertas e inconsistências de preenchimento. Ajuda a descobrir por que um número não bateu."
+    }
+   ]
+  },
+  {
+   "id": "qs020",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o navegador **conversa com o Worker**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por HTTPS, em rotas `/api/...`. Depois do login, cada pedido leva o token da sessão no cabeçalho **`X-QSmart-Sessao`**. O Worker só aceita as **origens permitidas** (o GitHub Pages e o localhost de desenvolvimento); qualquer outra origem recebe **403**."
+    }
+   ]
+  },
+  {
+   "id": "qs021",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **intermediário da IA**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O navegador chama `/groq/openai/v1/chat/completions` no Worker. O Worker confere a **sessão** (sem login → **401**), coloca a **chave do servidor** e repassa o pedido ao Groq. Também mede o uso (pedidos e tokens) e lê os limites que restam nos cabeçalhos `x-ratelimit-*` da Groq."
+    }
+   ]
+  },
+  {
+   "id": "qs022",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Mr. Smart**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O assistente do QSmart, com duas partes:\n• **Suporte**: uma base de perguntas e respostas prontas (`MrSmart.cs`), que roda **no navegador** e pode abrir a aba certa\n• **IA (Groq)**: analisa respostas do Serviços 3069, escreve a Estratégia do dia e dá o parecer do Radar Smart360\nO limite gratuito da Groq é **dividido entre todos**; se aparecer “limite atingido”, basta esperar um minuto."
+    }
+   ]
+  },
+  {
+   "id": "qs023",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart mede o **uso do sistema**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O Worker conta pedidos por rota, linhas lidas e gravadas no banco, chamadas e tokens da IA e arquivos. O **painel de uso** (só para o administrador) mostra isso, junto com pessoas ativas no dia, na semana e no mês. O uso registrado também alimenta as **conquistas** (níveis, medalhas e troféus)."
+    }
+   ]
+  },
+  {
+   "id": "qs024",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o “**ver como**”?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Recurso do **administrador** para dar suporte: ele abre a conta de outra pessoa **só para leitura**. Nesse modo, qualquer gravação é recusada (“Modo visualização: nada é salvo”, **403**), e o acesso fica **registrado na auditoria**."
+    }
+   ]
+  },
+  {
+   "id": "qs025",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam as **notificações (sininho)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ficam na tabela `notificacoes` do banco. Avisam, por exemplo, sobre um **login de navegador novo**, curtidas e comentários no feed, pedidos de day off e arquivos do Pacote Smart que **serão apagados em 3 dias**."
+    }
+   ]
+  },
+  {
+   "id": "qs026",
+   "tags": [
+    "funcionamento interno",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart reconhece um **navegador novo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cada navegador guarda um código próprio (`disp`). No login, o Worker grava o **hash SHA-256** desse código na tabela `aparelhos`. Se for um aparelho novo e a pessoa já tiver outros, cria um aviso no sininho com o aparelho e o local aproximado."
+    }
+   ]
+  },
+  {
+   "id": "qs027",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **papéis (perfis)** do QSmart?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Administrador** (`admin`)\n• **Coordenador** (`coordenador`)\n• **Liderança** (`lideranca`)\n• **Inspetor** (`inspetor`)\n• **Usuário** (`usuario`) — o padrão de quem se cadastra"
+    }
+   ]
+  },
+  {
+   "id": "qs028",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que cada papel **vê no menu**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Usuário**: Inspeção, Conformidade, Extensão e Ferramentas\n• **Inspetor**: Decisões, Inspeção, Extensão, Relacionamento e cooperativas e Ferramentas\n• **Liderança**: tudo, **menos a Coordenação**, e mais o “Pedir day off”\n• **Coordenador** e **Administrador**: tudo, incluindo a **Coordenação** (One a One, Férias, Day off, Pontos de ação)"
+    }
+   ]
+  },
+  {
+   "id": "qs029",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **cadastro** de uma conta?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A pessoa escolhe usuário (3 a 30 caracteres: letras sem acento, números, ponto, traço ou sublinhado), nome, sobrenome e senha (**mínimo de 8 caracteres**). Recebe um **código de recuperação**.\n• A **primeira conta** do sistema vira **administrador**, já ativa\n• As demais ficam **pendentes** até o administrador **aprovar**"
+    }
+   ]
+  },
+  {
+   "id": "qs030",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que o **administrador** pode fazer?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Aprovar, bloquear e excluir contas\n• Mudar papel e equipe de cada pessoa\n• Montar as **equipes** (liderança → coordenação)\n• Ver o **registro de auditoria** e o **painel de uso**\n• “**Ver como**” outra pessoa (só leitura)\n• Publicar em **Downloads**\n• Ligar e pausar o **tema sazonal** e as animações dele"
+    }
+   ]
+  },
+  {
+   "id": "qs031",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como a **coordenação** de cada pessoa é definida?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pela coluna **“Coordenação”** da planilha base do One a One. Ela é ligada à conta do coordenador pelo **nome dele** (ou pelo nome que o administrador escreveu no campo “Equipe”). A comparação ignora acentos, maiúsculas e espaços extras."
+    }
+   ]
+  },
+  {
+   "id": "qs032",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem pode ver o quê nas **equipes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Liderança**: a própria equipe\n• **Coordenador**: as equipes da coordenação dele\n• **Administrador**: tudo\n• **Grupos de chat**: só os membros\n• **Painéis do Smart Talent**: só quem os criou"
+    }
+   ]
+  },
+  {
+   "id": "qs033",
+   "tags": [
+    "usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **day off**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **liderança pede** o day off de alguém da equipe (até **5 pessoas por dia**) e acompanha os pedidos do mês. A **coordenação aprova ou reprova** (e pode remarcar). O calendário dos day offs aprovados é visível a todas as coordenações."
+    }
+   ]
+  },
+  {
+   "id": "qs034",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que fazem as abas de **Decisões**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Resumo**: aprovações × reprovações, motivos e devolutivas por segmento, com filtros (usuários, segmentos, dias), classificação de procedimentos e relatório em PDF\n• **Usuários**: ranking de quem mais devolve, com busca e ordenação"
+    }
+   ]
+  },
+  {
+   "id": "qs035",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que fazem as abas de **Inspeção**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Evolução**: desvios **Interno × Externo × Chamados** por autorização e por inspetor, por cooperativa e por colaborador; relatório PDF e gravação do mês no histórico\n• **Inspeção**: inspeções do tipo Interno por inspetor e por dia, com matriz **inspetor × dia** e exportação para Excel\n• **Histórico**: meses gravados, filtros, evolução mês a mês e **mensagem pronta para o Teams**"
+    }
+   ]
+  },
+  {
+   "id": "qs036",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que faz a aba **Pareceres** (Conformidade)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Confere as **justificativas** com os **pareceres padrão** (documento .docx ou .pdf), aponta divergências, **sugere o padrão mais próximo** e exporta o resultado. A semelhança entre textos usa o **difflib** portado do Python."
+    }
+   ]
+  },
+  {
+   "id": "qs037",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que fazem as abas de **Operação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Volume por usuário**: cruza o compilado com uma lista de usuários\n• **Monitor de ociosidade**: tempo ocioso por colaborador e por dia, a partir das finalizações\n• **Corredor**: une compilados (sem linhas repetidas, com divisão em abas) e junta PDFs\n• **Estratégia do dia**: serviços, **SLA** e volume do dia, com a mensagem da estratégia pronta para o Teams\n• **Pedir day off** (liderança)"
+    }
+   ]
+  },
+  {
+   "id": "qs038",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart calcula o **SLA do dia**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Usa só os fluxos com **início e fim no mesmo dia**. Para cada um, calcula fim − início e tira a **média**, cortando os segundos quebrados (sem arredondar).\nNa Estratégia do dia, as páginas da Centralizada e da Autorizar viram fluxos multiplicando por **15**."
+    }
+   ]
+  },
+  {
+   "id": "qs039",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que fazem as abas de **Coordenação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Day off**: aprovar ou reprovar pedidos e ver o calendário geral\n• **Férias**: férias de cada pessoa por liderança, **choques de datas**, sugestões de novas datas (seguindo regras da CLT e feriados) e quanto o impacto diminuiu\n• **Pontos de ação mensal**: média diária de ações por usuário, com painel de quem fica **abaixo de 150**\n• **One a One**: esteira dos 1:1 — quem está **em dia, chegando ou atrasado**, com o registro de cada conversa"
+    }
+   ]
+  },
+  {
+   "id": "qs040",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Serviços 3069**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fica em Relacionamento e cooperativas. A pessoa cola a **pergunta da 3069** e a **nossa resposta**; a IA avalia se responde a pergunta, a objetividade, discordâncias, pontos contestáveis, tom e escrita. Dá **nota de 0 a 100**, marca os trechos com sugestões (aplicar/ignorar), prevê a reação da 3069 e sugere uma resposta reescrita."
+    }
+   ]
+  },
+  {
+   "id": "qs041",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Radar Smart360**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma **ficha 360 de um CNPJ**: cadastro, sócios, linha do tempo, Junta Comercial e checagens públicas, com parecer da IA e relatório em PDF.\nTambém faz **análise de CPF**, mas só com **finalidade obrigatória**, número **mascarado** e **sem salvar nada**.\nFontes públicas: BrasilAPI (CNPJ), Portal da Transparência, certidões do TCU, Querido Diário, entre outras."
+    }
+   ]
+  },
+  {
+   "id": "qs042",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são as **Ferramentas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Downloads**: automações, modelos e materiais para baixar (o administrador publica)\n• **Depurador de leitura**\n• Atalhos para sistemas irmãos, que abrem em nova aba: **InsiTalent**, **Mesa de Inspeção (Pulso)** e **Selo Qualidade** (gerador de certificados)"
+    }
+   ]
+  },
+  {
+   "id": "qs043",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais recursos **sociais e de comunicação** o QSmart tem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Chat**: conversas e **grupos**, com presença online\n• **Feed**: publicações com imagens, curtidas e comentários\n• **Smart Note**: cadernos compartilhados com membros (editor) e **links públicos** de leitura\n• **Sininho** de notificações\n• **Conquistas**: níveis, medalhas e troféus pelo uso"
+    }
+   ]
+  },
+  {
+   "id": "qs044",
+   "tags": [
+    "funcionalidades",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **configurações** o usuário tem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Modo **claro/escuro** e menu recolhível\n• **Desativar abas** que não usa\n• Escolher a **pasta de dados** e a **pasta de backup**\n• **Backup automático** e exportar/importar dados\n• **Perfil**: foto, senha, aparelhos conectados e o aviso de privacidade\n• Layout para **celular**"
+    }
+   ]
+  },
+  {
+   "id": "qs045",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como as **senhas** são guardadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nunca em texto: o Worker guarda só o **hash PBKDF2-SHA-256** com **sal aleatório de 16 bytes** e **100 mil iterações** (o máximo aceito pelo PBKDF2 do Workers). O **código de recuperação** é guardado do mesmo jeito. Nem o administrador consegue lê-los."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const chave = await crypto.subtle.importKey(\"raw\", enc.encode(senha), \"PBKDF2\", false, [\"deriveBits\"]);\nconst bits = await crypto.subtle.deriveBits(\n  { name: \"PBKDF2\", hash: \"SHA-256\", salt: sal, iterations: 100000 }, chave, 256);"
+    }
+   ]
+  },
+  {
+   "id": "qs046",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **sessão** de login?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "No login, o Worker gera um **token aleatório de 32 bytes** e devolve ao navegador. No banco, grava só o **SHA-256 do token** (quem roubar o banco não consegue usar as sessões).\n• A sessão **expira em 12 horas**\n• Sem uso por **25 minutos**, a tela **trava** e pede a senha de novo (o servidor também trava, mesmo com o navegador fechado)"
+    }
+   ]
+  },
+  {
+   "id": "qs047",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais proteções contra **tentativas de senha** existem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **5 senhas erradas** na mesma conta → conta **bloqueada por 10 minutos**\n• **30 falhas** da mesma rede (IP) em **15 minutos**, somando todas as contas → a rede é bloqueada\n• **10 cadastros por hora** da mesma rede, no máximo\n• Mensagem **genérica** (“usuário ou senha incorretos”) e cálculo de hash mesmo quando o usuário não existe, para **não revelar** quais usuários existem"
+    }
+   ]
+  },
+  {
+   "id": "qs048",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece ao **recuperar a senha** com o código?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A senha é trocada, um **novo código de recuperação** é gerado (o antigo deixa de valer), o contador de falhas zera e **todas as sessões** daquela conta são **encerradas**. Tudo fica registrado na auditoria."
+    }
+   ]
+  },
+  {
+   "id": "qs049",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **registro de auditoria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma tabela que guarda as ações de segurança: login, falhas, bloqueios, cadastro, recuperação de senha, tela travada, mudanças feitas pelo administrador, “ver como”.\nCada registro tem data, usuário, **IP**, **local aproximado** e **aparelho**; o **detalhe vai cifrado**. Só o administrador vê, e o registro é mantido por **180 dias (6 meses)**."
+    }
+   ]
+  },
+  {
+   "id": "qs050",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **cabeçalhos de segurança** o Worker envia?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **CORS** só para as origens permitidas (GitHub Pages e localhost)\n• `X-Content-Type-Options: nosniff`\n• `Referrer-Policy: no-referrer`\n• `Cache-Control: no-store` nas rotas `/api/` (dados não ficam em cache)"
+    }
+   ]
+  },
+  {
+   "id": "qs051",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como as **chaves das APIs** ficam protegidas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As chaves do Portal da Transparência e da Groq ficam como **segredos do Worker**. Os intermediários só funcionam para quem tem **sessão válida** — sem login, a resposta é **401** (“Entre no QSmart para usar esta consulta”), para as chaves não ficarem abertas a qualquer um."
+    }
+   ]
+  },
+  {
+   "id": "qs052",
+   "tags": [
+    "segurança",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Se alguém copiasse o banco D1 inteiro, conseguiria entrar nas contas ou ler o One a One?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** diretamente:\n• senhas e códigos estão só em **hash PBKDF2** com sal\n• os tokens de sessão estão em **hash SHA-256**\n• nomes, mensagens e registros das equipes estão **cifrados com AES-GCM**, e a chave (`CHAVE_DADOS`) fica no **Worker**, não no banco"
+    }
+   ]
+  },
+  {
+   "id": "qs053",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart atende a **LGPD** (Lei 13.709/2018)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com um **aviso de privacidade** que explica o que é guardado, para quê, onde, por quanto tempo, quem vê e quais são os direitos do titular. Ele aparece **uma vez por pessoa** após o primeiro acesso (é preciso clicar em “**Li e entendi**”), fica disponível no Perfil e na tela de entrada e volta a aparecer quando a **versão do texto** muda."
+    }
+   ]
+  },
+  {
+   "id": "qs054",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **dados pessoais** o QSmart guarda?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Conta**: nome, usuário, foto, papel e equipe\n• **Senha e código de recuperação**: só em hash\n• **Equipes**: nome, admissão e nascimento dos colaboradores, registros do One a One, férias e day off\n• **O que a pessoa escreve**: mensagens, grupos, Smart Notes e publicações do feed\n• **Pacote Smart**: documentos, planilhas, apresentações e painéis do Smart Talent\nNada disso é vendido ou repassado a terceiros."
+    }
+   ]
+  },
+  {
+   "id": "qs055",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **prazos de retenção** dos dados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Conversas**: 10 dias\n• **Grupos**: somem ao vencer, em até 5 dias\n• **Smart Write, Math, Screen e Talent**: 30 dias após a última edição (com aviso 3 dias antes)\n• **Smart Note**: até o usuário apagar\n• **Auditoria**: 6 meses\n• **Sessão**: 12 horas (tela trava em 25 min)\n• **Conta**: enquanto a pessoa usar; ao sair da área, o administrador a exclui"
+    }
+   ]
+  },
+  {
+   "id": "qs056",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o QSmart protege dados pessoais enviados à **IA**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Antes de enviar um texto à Groq, o QSmart **mascara** CPF, CNPJ, e-mail e telefone, trocando-os por marcadores como `[CPF 1]`. O mapa para desfazer fica **no navegador**, que restaura os valores na resposta.\nAlém disso, o aviso orienta a **não colocar** CPF, número de conta ou dados de cooperados nas perguntas."
+    }
+   ]
+  },
+  {
+   "id": "qs057",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **consulta de CPF** no Radar Smart360?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por exigência da LGPD:\n• a **finalidade** da consulta é **obrigatória**\n• o CPF aparece **mascarado**\n• a consulta usa **só fontes públicas**\n• **nada fica salvo** no QSmart\nO relatório em PDF também registra isso."
+    }
+   ]
+  },
+  {
+   "id": "qs058",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **direitos do titular** apresentados no aviso?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Saber quais dados seus existem, pedir **cópia**, **correção** ou **exclusão** e saber com quem são compartilhados. A própria pessoa pode **ver e encerrar os aparelhos conectados** no Perfil. Os demais pedidos vão ao administrador."
+    }
+   ]
+  },
+  {
+   "id": "qs059",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Que **serviços externos** recebem dados, segundo o aviso?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Groq** (Mr. Smart): o texto enviado para gerar a resposta\n• **Google Gemini** (Smart Talent): a planilha, imagem ou PDF enviado, com a **chave do próprio usuário**, guardada **cifrada no navegador**\n• **Portal da Transparência** e outras fontes públicas: as consultas do Radar\nAs **planilhas de trabalho** não saem do computador."
+    }
+   ]
+  },
+  {
+   "id": "qs060",
+   "tags": [
+    "LGPD e dados sensíveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são as **palavras de exclusão**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Termos (como EXCLUSAO, EXCLUIDO, EXC) que marcam linhas a **desconsiderar** nas análises. A lista fica no servidor, e só o **administrador e a coordenação** podem alterá-la; o sistema registra quem mudou e quando."
+    }
+   ]
+  },
+  {
+   "id": "qs061",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde ficam os dados do QSmart? (visão geral)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em **três lugares**:\n• **Navegador** (IndexedDB): preferências, histórico e dados locais, cifrados no “cofre”\n• **Pasta de dados** escolhida pelo usuário (opcional): os mesmos arquivos JSON do programa antigo\n• **Cloudflare**: banco **D1** (contas e dados compartilhados) e armazenamento **R2** (arquivos)"
+    }
+   ]
+  },
+  {
+   "id": "qs062",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Cloudflare D1**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O banco de dados **SQL** do Worker, baseado em **SQLite**, ligado como `env.DB`. Guarda contas, sessões, auditoria, One a One, férias, day off, Smart Note, feed, chat, notificações, uso e metadados dos arquivos — são **29 tabelas** no esquema de testes."
+    }
+   ]
+  },
+  {
+   "id": "qs063",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as principais **tabelas do D1**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Contas e acesso: `usuarios`, `sessoes`, `aparelhos`, `auditoria`, `dias`, `uso`, `uso_dia`\n• Coordenação: `oo_pessoas`, `oo_equipes`, `fe_pessoas`, `dayoff`\n• Smart Note: `sn_cadernos`, `sn_paginas`, `sn_membros`, `sn_links`\n• Social: `feed_posts`, `feed_curtidas`, `feed_comentarios`, `chat_msgs`, `chat_grupos`, `chat_grupo_membros`, `chat_grupo_msgs`, `chat_presenca`, `notificacoes`\n• Arquivos: `downloads`, `talent`, `pk_arquivos`, `pk_avisos`\n• Configurações gerais: `kv`"
+    }
+   ]
+  },
+  {
+   "id": "qs064",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é a tabela **`usuarios`**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Guarda a conta, o hash da senha e do código de recuperação, o papel, a equipe, o status e o controle de bloqueio."
+    },
+    {
+     "type": "code",
+     "lang": "sql",
+     "code": "CREATE TABLE usuarios (\n  id INTEGER PRIMARY KEY AUTOINCREMENT,\n  usuario TEXT NOT NULL UNIQUE COLLATE NOCASE,\n  nome TEXT, sobrenome TEXT,\n  senha TEXT,          -- hash PBKDF2\n  recuperacao TEXT,    -- hash PBKDF2\n  papel TEXT DEFAULT 'usuario',\n  lideranca TEXT DEFAULT '',\n  status TEXT DEFAULT 'pendente',\n  foto TEXT, criado_em TEXT, ultimo_acesso TEXT,\n  falhas INTEGER DEFAULT 0, travado_ate TEXT\n);"
+    }
+   ]
+  },
+  {
+   "id": "qs065",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Cloudflare R2** e o que fica nele?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O armazenamento de **arquivos (objetos)** do Worker, ligado como `env.ARQUIVOS`:\n• `pacote/<id>`: arquivos do Pacote Smart, **cifrados** com AES-GCM antes de gravar (até ~25 MB de JSON)\n• `downloads/<id>`: os materiais publicados em Downloads\nNo D1 ficam só os **metadados** desses arquivos."
+    }
+   ]
+  },
+  {
+   "id": "qs066",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como os dados sensíveis são **cifrados no servidor**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com **AES-GCM**, usando a chave `CHAVE_DADOS` (segredo do Worker) e um **IV aleatório de 12 bytes** por valor, gravado junto do texto cifrado. Exemplos: registros do One a One, nomes, mensagens, detalhes da auditoria, notificações e os arquivos do Pacote Smart no R2."
+    }
+   ]
+  },
+  {
+   "id": "qs067",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **cofre do navegador**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma área do **IndexedDB** em que o QSmart guarda dados pessoais **cifrados com AES-GCM de 256 bits**. A chave é **gerada no próprio navegador**, **não pode ser exportada** e também fica no IndexedDB. Ali ficam, por exemplo, a chave do Gemini e a senha da pasta de dados. Nada vai para o servidor."
+    }
+   ]
+  },
+  {
+   "id": "qs068",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **pasta de dados**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em Configurações → *Alterar pasta de dados…*, o usuário escolhe uma pasta do computador (pela **File System Access API**, só no **Chrome e no Edge**). O QSmart lê e grava ali os arquivos do programa antigo:\n`historico_qualidade.json`, `preferencias.json`, `pareceres_padrao.json`\nSem pasta escolhida (ou em outros navegadores), tudo fica no **IndexedDB**."
+    }
+   ]
+  },
+  {
+   "id": "qs069",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como os arquivos da pasta de dados e dos backups são **protegidos com senha**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Com **AES-GCM**, usando uma chave **derivada da senha** por **PBKDF2-SHA-256 com 210 mil iterações** e sal aleatório. O arquivo gravado contém: **sal (16 bytes) + IV (12 bytes) + dados cifrados**."
+    }
+   ]
+  },
+  {
+   "id": "qs070",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **backup automático**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ocorre **ao abrir, ao gravar e ao sair**, mas **não repete** se nada mudou, e mantém só os **últimos N** backups. Cada backup fica numa **subpasta datada** com um `manifest.json` (como no original), dentro de `backups` na pasta de dados, numa pasta de backup própria ou no navegador.\n**Exportar/Importar** gera um `.json` com tudo; a importação aceita também os arquivos do programa antigo."
+    }
+   ]
+  },
+  {
+   "id": "qs071",
+   "tags": [
+    "armazenamento e banco de dados",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o **Pacote Smart** é limpo do servidor?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Smart Write, Math, Screen e Talent são **apagados 30 dias após a última edição**. **3 dias antes**, a pessoa recebe um aviso no **sininho** e pode baixar o arquivo. O tamanho máximo é de ~25 MB por arquivo do Pacote e ~1,2 MB por item do Smart Talent."
+    }
+   ]
+  },
+  {
+   "id": "qs072",
+   "tags": [
+    "armazenamento e banco de dados",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um colaborador anexou um compilado com dados de cooperados. Para onde vão esses dados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Para lugar nenhum**: o compilado é lido e calculado **no navegador** (C# em WebAssembly). Só sai do computador o que o usuário mandar explicitamente para a IA (com CPF, CNPJ, e-mail e telefone **mascarados**) ou o que for salvo nos módulos com servidor, como One a One e Smart Note."
+    }
+   ]
+  }
+ ]
+}
