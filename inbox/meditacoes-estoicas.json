@@ -1,0 +1,872 @@
+{
+ "id": "meditacoes-estoicas",
+ "version": 1,
+ "section": {
+  "name": "Geral e outros",
+  "emoji": "🗂️",
+  "color": 3
+ },
+ "deck": {
+  "name": "Meditações Estoicas",
+  "emoji": "🧘",
+  "color": 5,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "me001",
+   "tags": [
+    "amanhecer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Hoje eu acordo para fazer o trabalho de um ser humano."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A preguiça da manhã diz que o mundo pode esperar. Mas você não nasceu só para o conforto: nasceu para agir, para contribuir, para ser útil. Levante-se com propósito, não com peso.\n\n🧘 **Prática:** antes de pegar o celular, diga a si mesmo qual é a primeira coisa útil que fará hoje.\n\n*— ideia de Marco Aurélio, Meditações V, 1*"
+    }
+   ]
+  },
+  {
+   "id": "me002",
+   "tags": [
+    "amanhecer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Hoje vou encontrar pessoas difíceis. E elas não vão roubar a minha paz."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Alguém será impaciente, ingrato ou grosseiro. Quase sempre por não saber agir melhor. Você pode ver isso chegando e escolher, desde já, não responder na mesma moeda.\n\n🧘 **Prática:** pense em uma pessoa que costuma testar sua paciência e decida agora como vai tratá-la com calma.\n\n*— ideia de Marco Aurélio, Meditações II, 1*"
+    }
+   ]
+  },
+  {
+   "id": "me003",
+   "tags": [
+    "amanhecer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Farei o meu melhor. O resto não depende de mim."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Planeje, prepare-se, dê tudo. Depois, solte. O resultado tem muitas mãos além das suas, e ainda assim o seu esforço já é inteiro e valioso.\n\n🧘 **Prática:** acrescente aos planos de hoje: “se nada impedir”.\n\n*— cláusula de reserva dos estoicos*"
+    }
+   ]
+  },
+  {
+   "id": "me004",
+   "tags": [
+    "amanhecer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Este dia é um presente que não volta."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O tempo é o único bem que, gasto, não se recupera. Não precisa ser um dia extraordinário, só um dia vivido de verdade, e não apenas atravessado.\n\n🧘 **Prática:** escolha uma hora de hoje para estar totalmente presente, sem distrações.\n\n*— ideia de Sêneca, Cartas a Lucílio, 1*"
+    }
+   ]
+  },
+  {
+   "id": "me005",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Isto depende de mim?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se depende, aja. Se não depende, aceite. Grande parte da angústia vem de lutar com o que está fora do nosso alcance e de largar o que está dentro dele.\n\n🧘 **Prática:** pegue a sua maior preocupação de hoje e separe: o que nela depende de você? Cuide só dessa parte.\n\n*— dicotomia do controle, Epicteto, Manual, 1*"
+    }
+   ]
+  },
+  {
+   "id": "me006",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Não são as coisas que me perturbam. É o que eu penso sobre elas."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Entre o fato e a sua reação, existe um espaço: o seu julgamento. É ali que mora a sua liberdade. Mude o olhar e o peso muda junto.\n\n🧘 **Prática:** quando algo incomodar hoje, pergunte: “qual é o fato, e qual é a história que estou contando sobre ele?”\n\n*— ideia de Epicteto, Manual, 5*"
+    }
+   ]
+  },
+  {
+   "id": "me007",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Tire o “fui prejudicado”, e o prejuízo se desfaz."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Muitas feridas existem porque decidimos que elas existem. Às vezes, a ofensa só nos atinge se a aceitarmos como ofensa.\n\n🧘 **Prática:** lembre uma mágoa pequena e experimente olhar para ela sem o rótulo de “injustiça contra mim”.\n\n*— ideia de Marco Aurélio, Meditações IV, 7*"
+    }
+   ]
+  },
+  {
+   "id": "me008",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Não desejo que as coisas aconteçam como eu quero. Quero o que acontece."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Lutar contra o que já aconteceu é sofrer duas vezes. Aceitar não é desistir: é parar de brigar com a realidade para poder agir dentro dela.\n\n🧘 **Prática:** diante de um imprevisto hoje, respire e diga: “isto também faz parte”.\n\n*— ideia de Epicteto, Manual, 8*"
+    }
+   ]
+  },
+  {
+   "id": "me009",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O arqueiro mira bem. O vento não é dele."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você pode controlar a mira, a postura e o preparo. Depois que a flecha sai, o resto é do mundo. O seu valor está em atirar bem, e não só em acertar.\n\n🧘 **Prática:** julgue o seu dia pelo esforço e pela intenção, não apenas pelos resultados.\n\n*— imagem estoica citada por Cícero*"
+    }
+   ]
+  },
+  {
+   "id": "me010",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A opinião dos outros é deles. O meu caráter é meu."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você não controla o que pensam de você, mas controla quem você é quando ninguém está olhando. Isso é o que importa.\n\n🧘 **Prática:** faça hoje uma coisa certa que ninguém vai ver.\n\n*— ideia de Epicteto*"
+    }
+   ]
+  },
+  {
+   "id": "me011",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Só tenho o agora."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O passado já foi, o futuro ainda não existe. A única vida que você pode viver, ou perder, é a deste instante.\n\n🧘 **Prática:** pare por um minuto: sinta a respiração, os pés no chão, os sons ao redor.\n\n*— ideia de Marco Aurélio, Meditações II, 14*"
+    }
+   ]
+  },
+  {
+   "id": "me012",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Sofro mais na imaginação do que na realidade."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A mente ensaia catástrofes que quase nunca chegam. E as que chegam costumam ser menores do que o medo desenhou.\n\n🧘 **Prática:** quando a ansiedade vier, pergunte: “isso está acontecendo agora, ou só na minha cabeça?”\n\n*— ideia de Sêneca, Cartas a Lucílio, 13*"
+    }
+   ]
+  },
+  {
+   "id": "me013",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Um passo de cada vez."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você não precisa resolver a vida inteira hoje. Precisa fazer bem a próxima coisa. Uma ação bem feita, depois outra, e assim se constrói o dia.\n\n🧘 **Prática:** escolha só a próxima tarefa e dê a ela atenção total.\n\n*— ideia presente nas Meditações de Marco Aurélio*"
+    }
+   ]
+  },
+  {
+   "id": "me014",
+   "tags": [
+    "presente",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A vida não é curta. Nós é que a desperdiçamos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Somos cuidadosos com o dinheiro e descuidados com o tempo. Bem usada, a vida é longa o bastante.\n\n🧘 **Prática:** observe hoje para onde vai o seu tempo e corte uma distração que não lhe faz bem.\n\n*— ideia de Sêneca, Sobre a brevidade da vida*"
+    }
+   ]
+  },
+  {
+   "id": "me015",
+   "tags": [
+    "calma interior",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Existe um lugar tranquilo dentro de mim."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não é preciso viajar para descansar a mente. A qualquer momento, você pode se recolher em si mesmo, respirar e voltar mais leve.\n\n🧘 **Prática:** feche os olhos por três respirações lentas e volte ao que estava fazendo.\n\n*— ideia de Marco Aurélio, Meditações IV, 3*"
+    }
+   ]
+  },
+  {
+   "id": "me016",
+   "tags": [
+    "calma interior",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Seja como o rochedo diante das ondas."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As ondas batem, insistem, fazem barulho. O rochedo continua firme, e ao redor dele a água se acalma. Você pode ser esse ponto firme.\n\n🧘 **Prática:** numa situação tensa hoje, fale mais devagar e mais baixo do que os outros.\n\n*— ideia de Marco Aurélio, Meditações IV, 49*"
+    }
+   ]
+  },
+  {
+   "id": "me017",
+   "tags": [
+    "calma interior",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A raiva é uma loucura breve."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nada de bom se decide no calor da raiva. O melhor remédio é a demora: deixe a onda passar antes de agir.\n\n🧘 **Prática:** ao sentir raiva, espere antes de responder. Conte até dez, ou até cem.\n\n*— ideia de Sêneca, Sobre a ira*"
+    }
+   ]
+  },
+  {
+   "id": "me018",
+   "tags": [
+    "calma interior",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Olhe para dentro. Ali está a fonte do bem."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Paz, coragem e bondade não vêm de fora. Estão em você, como uma fonte que continua jorrando se você continuar cavando.\n\n🧘 **Prática:** termine o dia anotando uma boa qualidade que você mostrou hoje.\n\n*— ideia de Marco Aurélio, Meditações VII, 59*"
+    }
+   ]
+  },
+  {
+   "id": "me019",
+   "tags": [
+    "calma interior",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A mente ganha a cor dos pensamentos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Aquilo em que você pensa todos os dias vai, aos poucos, formando quem você é. Escolha com cuidado o que deixa morar na sua cabeça.\n\n🧘 **Prática:** troque hoje um pensamento repetitivo de reclamação por um de gratidão.\n\n*— ideia de Marco Aurélio, Meditações V, 16*"
+    }
+   ]
+  },
+  {
+   "id": "me020",
+   "tags": [
+    "obstáculos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O obstáculo é o caminho."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O que bloqueia a ação vira matéria para agir. A dificuldade pode ser exatamente o treino de que você precisava: paciência, criatividade, coragem.\n\n🧘 **Prática:** diante de um problema hoje, pergunte: “que virtude isto me convida a praticar?”\n\n*— ideia de Marco Aurélio, Meditações V, 20*"
+    }
+   ]
+  },
+  {
+   "id": "me021",
+   "tags": [
+    "obstáculos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Não “que azar”. Mas “que bom que eu suportei”."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O que aconteceu, aconteceu. O que você pode escolher é a forma de atravessar. Suportar com dignidade já é uma vitória.\n\n🧘 **Prática:** lembre uma dificuldade que você superou e reconheça a força que teve.\n\n*— ideia de Marco Aurélio, Meditações IV, 49*"
+    }
+   ]
+  },
+  {
+   "id": "me022",
+   "tags": [
+    "obstáculos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "É isto que eu temia?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Muitas vezes o medo de perder o conforto é maior que a perda em si. Quando experimentamos o simples, descobrimos que precisamos de menos do que pensávamos.\n\n🧘 **Prática:** abra mão hoje de um pequeno conforto e observe como você está bem mesmo assim.\n\n*— ideia de Sêneca, Cartas a Lucílio, 18*"
+    }
+   ]
+  },
+  {
+   "id": "me023",
+   "tags": [
+    "obstáculos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Imagine o pior, com calma, e siga em paz."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pensar no que pode dar errado não é pessimismo: é preparo. Quem já considerou a tempestade não perde o chão quando ela vem.\n\n🧘 **Prática:** pense numa coisa que pode dar errado hoje e decida, sem medo, como agiria.\n\n*— premeditação dos males, prática estoica*"
+    }
+   ]
+  },
+  {
+   "id": "me024",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "A melhor vingança é não ser igual a quem me feriu."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Responder ao mal com mal é deixar o outro decidir quem você é. Manter-se íntegro é a resposta mais forte.\n\n🧘 **Prática:** se alguém for injusto com você hoje, responda com firmeza e educação.\n\n*— ideia de Marco Aurélio, Meditações VI, 6*"
+    }
+   ]
+  },
+  {
+   "id": "me025",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem erra, erra por não enxergar."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por trás da grosseria quase sempre há confusão, dor ou ignorância do que é bom. Isso não justifica tudo, mas pode transformar a raiva em compaixão.\n\n🧘 **Prática:** pense em alguém que errou com você e imagine o que essa pessoa poderia estar enfrentando.\n\n*— ideia de Marco Aurélio, Meditações II, 1*"
+    }
+   ]
+  },
+  {
+   "id": "me026",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Fomos feitos para colaborar."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como as mãos, os pés e os olhos de um mesmo corpo, as pessoas existem para trabalhar juntas. O que é bom para a colmeia é bom para a abelha.\n\n🧘 **Prática:** faça hoje algo por alguém sem esperar nada em troca.\n\n*— ideia de Marco Aurélio, Meditações II, 1 e VI, 54*"
+    }
+   ]
+  },
+  {
+   "id": "me027",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Trate os de longe como se fossem de perto."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você está no centro de círculos: você, a família, os amigos, a cidade, a humanidade. A gentileza está em trazer cada círculo um pouco mais para perto.\n\n🧘 **Prática:** seja gentil hoje com um desconhecido, como seria com alguém da família.\n\n*— círculos de Hiérocles*"
+    }
+   ]
+  },
+  {
+   "id": "me028",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Se falarem mal de mim, que bom que não conhecem meus outros defeitos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Diante da crítica, a defesa irritada só aumenta o barulho. O bom humor e a humildade desarmam.\n\n🧘 **Prática:** se receber uma crítica hoje, escute com calma antes de se defender. Pode haver algo útil nela.\n\n*— ideia de Epicteto, Manual, 33*"
+    }
+   ]
+  },
+  {
+   "id": "me029",
+   "tags": [
+    "pessoas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Dou tanto valor ao que pensam de mim, e tão pouco ao que eu penso de mim."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Procuramos aprovação fora e esquecemos de construir um caráter que nós mesmos possamos respeitar.\n\n🧘 **Prática:** pergunte hoje: “estou agindo de um jeito que eu mesmo aprovaria?”\n\n*— ideia de Marco Aurélio, Meditações XII, 4*"
+    }
+   ]
+  },
+  {
+   "id": "me030",
+   "tags": [
+    "virtude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Chega de discutir como ser bom. Seja."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Saber o que é certo é fácil. Fazer é o desafio. Hoje não é dia de mais teoria: é dia de praticar.\n\n🧘 **Prática:** escolha uma virtude — paciência, coragem, justiça ou moderação — e pratique-a em uma situação concreta hoje.\n\n*— ideia de Marco Aurélio, Meditações X, 16*"
+    }
+   ]
+  },
+  {
+   "id": "me031",
+   "tags": [
+    "virtude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Sabedoria, coragem, justiça e moderação."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Essas quatro bastam para orientar qualquer escolha. Quando estiver em dúvida, pergunte qual delas a situação pede.\n\n🧘 **Prática:** antes de uma decisão hoje, pergunte: “o que faria aqui uma pessoa sábia, corajosa, justa e moderada?”\n\n*— as quatro virtudes cardeais*"
+    }
+   ]
+  },
+  {
+   "id": "me032",
+   "tags": [
+    "virtude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Que o poder não me mude."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cargos, elogios e conquistas podem nos endurecer sem que a gente perceba. Continue simples, justo e gentil, por mais que as coisas melhorem.\n\n🧘 **Prática:** lembre-se hoje de onde você veio e de quem o ajudou a chegar até aqui.\n\n*— ideia de Marco Aurélio, Meditações VI, 30*"
+    }
+   ]
+  },
+  {
+   "id": "me033",
+   "tags": [
+    "virtude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Livre é quem não é escravo dos próprios desejos."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A liberdade de verdade não é ter tudo, mas precisar de pouco. Quem domina os desejos não pode ser aprisionado por eles.\n\n🧘 **Prática:** perceba hoje um impulso (comprar, comer, rolar a tela) e escolha não segui-lo uma vez.\n\n*— ideia de Epicteto, Discursos*"
+    }
+   ]
+  },
+  {
+   "id": "me034",
+   "tags": [
+    "virtude",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Faça cada ação como se fosse a última da vida."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não por medo, mas por inteireza: sem pressa, sem fingimento, sem irritação. Assim, até a tarefa mais simples ganha valor.\n\n🧘 **Prática:** escolha uma tarefa comum de hoje e faça-a com atenção total e capricho.\n\n*— ideia de Marco Aurélio, Meditações II, 5*"
+    }
+   ]
+  },
+  {
+   "id": "me035",
+   "tags": [
+    "impermanência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Lembra-te de que vais morrer."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não é um pensamento triste: é um despertador. Saber que o tempo é finito torna o dia de hoje precioso e deixa os pequenos problemas do tamanho certo.\n\n🧘 **Prática:** faça hoje aquilo que você vem adiando e que realmente importa.\n\n*— memento mori*"
+    }
+   ]
+  },
+  {
+   "id": "me036",
+   "tags": [
+    "impermanência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Seja bom enquanto ainda pode."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Não viva como se tivesse mil anos pela frente. O momento de ser gentil, de pedir desculpas, de agradecer é agora.\n\n🧘 **Prática:** mande hoje uma mensagem de carinho ou de agradecimento a alguém.\n\n*— ideia de Marco Aurélio, Meditações IV, 17*"
+    }
+   ]
+  },
+  {
+   "id": "me037",
+   "tags": [
+    "impermanência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Tudo passa. Isto também."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As alegrias, as dores, as preocupações de hoje: tudo se transforma. Lembrar disso tira o desespero do que dói e o apego do que agrada.\n\n🧘 **Prática:** diante do que pesa hoje, diga: “isto também vai passar”.\n\n*— impermanência nas Meditações de Marco Aurélio*"
+    }
+   ]
+  },
+  {
+   "id": "me038",
+   "tags": [
+    "impermanência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Olhe de cima."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Imagine-se subindo: a sua rua, a cidade, o país, a Terra girando no espaço. Visto do alto, o problema de hoje encontra o seu tamanho real.\n\n🧘 **Prática:** faça esse exercício por um minuto quando algo parecer grande demais.\n\n*— visão do alto, exercício das Meditações*"
+    }
+   ]
+  },
+  {
+   "id": "me039",
+   "tags": [
+    "impermanência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Um manto de púrpura é só lã tingida."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Descreva as coisas como elas são, sem o brilho que damos a elas. O prestígio, o luxo e o status perdem o poder de nos dominar.\n\n🧘 **Prática:** quando desejar muito algo hoje, descreva-o de forma simples e objetiva.\n\n*— ideia de Marco Aurélio, Meditações VI, 13*"
+    }
+   ]
+  },
+  {
+   "id": "me040",
+   "tags": [
+    "gratidão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que aprendi com cada pessoa que passou pela minha vida?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Marco Aurélio começa o seu diário agradecendo, um a um, aos que o formaram. Reconhecer quem nos ajudou nos torna mais humildes e mais fortes.\n\n🧘 **Prática:** escreva o nome de três pessoas e o que cada uma lhe ensinou.\n\n*— ideia de Marco Aurélio, Meditações, Livro I*"
+    }
+   ]
+  },
+  {
+   "id": "me041",
+   "tags": [
+    "gratidão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Tenho hoje o que um dia eu desejei."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nos acostumamos rápido ao que temos e esquecemos que já foi um sonho. A gratidão devolve o brilho às coisas comuns.\n\n🧘 **Prática:** imagine por um instante perder algo que você tem, e sinta a alegria de ainda tê-lo.\n\n*— reflexão estoica sobre a gratidão*"
+    }
+   ]
+  },
+  {
+   "id": "me042",
+   "tags": [
+    "gratidão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Preciso de muito pouco para viver bem."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A felicidade não está na quantidade de coisas, mas na qualidade do caráter. Com pouco, um coração em paz é rico.\n\n🧘 **Prática:** aprecie hoje um prazer simples: um café, uma conversa, o céu.\n\n*— ideia de Sêneca, Cartas a Lucílio*"
+    }
+   ]
+  },
+  {
+   "id": "me043",
+   "tags": [
+    "noite",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que fiz de bom hoje? Onde posso melhorar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Antes de dormir, revise o dia com honestidade e gentileza. Sem se punir: o objetivo é aprender e amanhecer melhor.\n\n🧘 **Prática:** responda: um acerto, um erro e o que fará diferente amanhã.\n\n*— exame noturno de Sêneca, Sobre a ira, III*"
+    }
+   ]
+  },
+  {
+   "id": "me044",
+   "tags": [
+    "noite",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Hoje fiz o que pude. Agora posso descansar."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O dia terminou. O que ficou por fazer pode esperar o amanhã. A mente que solta o dia dorme em paz.\n\n🧘 **Prática:** solte a última preocupação: anote-a num papel e deixe-a para amanhã.\n\n*— reflexão estoica para o fim do dia*"
+    }
+   ]
+  },
+  {
+   "id": "me045",
+   "tags": [
+    "noite",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Amanhã é uma nova chance de praticar."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Você vai errar de novo, e tudo bem. A filosofia é prática diária, não perfeição. Cada manhã é um recomeço.\n\n🧘 **Prática:** perdoe-se por um erro de hoje e escolha uma intenção para amanhã.\n\n*— espírito das Meditações de Marco Aurélio*"
+    }
+   ]
+  }
+ ]
+}

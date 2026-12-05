@@ -1,10 +1,9 @@
 {
   "commands": [
     {
-      "id": "limpeza-2026-11-28",
-      "deleteSectionsExcept": [
-        "Programação",
-        "Inglês"
+      "id": "apagar-estoicismo-2026-12-05",
+      "deletePacks": [
+        "estoicismo-meditacoes"
       ]
     }
   ],
@@ -73,12 +72,12 @@
       "updated": "2026-12-03"
     },
     {
-      "id": "estoicismo-meditacoes",
+      "id": "meditacoes-estoicas",
       "version": 1,
-      "file": "inbox/estoicismo-meditacoes.json",
-      "title": "Estoicismo e Meditações",
+      "file": "inbox/meditacoes-estoicas.json",
+      "title": "Meditações Estoicas",
       "section": "Geral e outros",
-      "cards": 68,
+      "cards": 45,
       "updated": "2026-12-05"
     }
   ]

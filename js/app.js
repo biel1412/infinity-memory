@@ -1127,10 +1127,18 @@
           }
           if (gone.length) { state.sections = state.sections.filter((x) => !gone.includes(x)); await saveSections(); cleaned += gone.length; }
         }
+        if (Array.isArray(cmd.deletePacks)) {
+          for (const d of state.decks.filter((y) => y.packId && cmd.deletePacks.includes(y.packId))) {
+            const ids = state.cards.filter((c) => c.deckId === d.id).map((c) => c.id);
+            await DB.delMany('cards', ids); await DB.del('decks', d.id);
+            state.cards = state.cards.filter((c) => c.deckId !== d.id); state.decks = state.decks.filter((y) => y.id !== d.id);
+            cleaned++;
+          }
+        }
         done.add(cmd.id);
       }
       await DB.setMeta('inboxCmds', [...done]);
-      if (cleaned) { cleanupMedia(); render(true); toast(plural(cleaned, 'seção removida', 'seções removidas')); }
+      if (cleaned) { cleanupMedia(); render(true); toast('Limpeza feita: ' + plural(cleaned, 'item removido', 'itens removidos')); }
       for (const entry of index.packs || []) {
         const k = known[entry.id];
         if (k && k.version >= entry.version && deckOf(k.deckId)) continue;

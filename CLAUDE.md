@@ -38,6 +38,7 @@ Cada comando roda **uma única vez por aparelho** (o `id` fica registrado em met
 ```
 
 `deleteSectionsExcept` apaga as seções que não estão na lista, junto com os baralhos e cards delas.
+`deletePacks: ["pack-id"]` apaga só os baralhos que vieram desses pacotes (tire-os também do índice).
 Inclua sempre as seções dos pacotes que estão sendo enviados. Nunca reutilize o `id` de um comando.
 Remova também do índice os pacotes dessas seções.
 
