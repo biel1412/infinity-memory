@@ -71,6 +71,15 @@
       "section": "Projetos",
       "cards": 72,
       "updated": "2026-12-03"
+    },
+    {
+      "id": "estoicismo-meditacoes",
+      "version": 1,
+      "file": "inbox/estoicismo-meditacoes.json",
+      "title": "Estoicismo e Meditações",
+      "section": "Geral e outros",
+      "cards": 68,
+      "updated": "2026-12-05"
     }
   ]
 }
