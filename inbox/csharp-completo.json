@@ -2,9 +2,9 @@
  "id": "csharp-completo",
  "version": 1,
  "section": {
-  "name": "Programação",
-  "emoji": "💻",
-  "color": 4
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
  },
  "deck": {
   "name": "C# — do básico ao avançado",

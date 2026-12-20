@@ -1,0 +1,444 @@
+{
+ "id": "windows-rede",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "Rede: IP, DNS e firewall",
+  "emoji": "🌐",
+  "color": 1,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wr001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **faixas de IP privado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **10.0.0.0/8** (10.x.x.x)\n• **172.16.0.0/12** (172.16 a 172.31)\n• **192.168.0.0/16** (192.168.x.x)\nNão saem para a internet; o roteador faz **NAT** para um IP público."
+    }
+   ]
+  },
+  {
+   "id": "wr002",
+   "tags": [
+    "conceitos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O PC mostra o IP **169.254.x.x**. O que isso significa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É um endereço **APIPA**: o Windows **não conseguiu um IP do DHCP** e se deu um sozinho. Verifique cabo/Wi-Fi, o roteador ou servidor DHCP e rode `ipconfig /release` e `ipconfig /renew`."
+    }
+   ]
+  },
+  {
+   "id": "wr003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **máscara**, **gateway** e **DNS**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Máscara** (ex.: 255.255.255.0 = /24): separa a parte da **rede** da parte do **host**\n• **Gateway padrão**: o roteador, a saída para outras redes e a internet\n• **DNS**: traduz nomes (google.com) em IPs\nDNS públicos: **1.1.1.1** (Cloudflare), **8.8.8.8** (Google), **9.9.9.9** (Quad9)."
+    }
+   ]
+  },
+  {
+   "id": "wr004",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Principais usos do **ipconfig**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ipconfig              # IP, máscara e gateway\nipconfig /all         # + MAC, DHCP, DNS, concessão\nipconfig /release     # libera o IP do DHCP\nipconfig /renew       # pede um novo\nipconfig /flushdns    # limpa o cache de DNS\nipconfig /displaydns  # mostra o cache"
+    }
+   ]
+  },
+  {
+   "id": "wr005",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como testar conectividade: **ping**, **tracert**, **pathping**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ping 192.168.1.1          # gateway responde?\nping 8.8.8.8              # internet responde?\nping google.com           # DNS resolve?\nping -t 8.8.8.8           # contínuo (Ctrl+C para)\ntracert google.com        # caminho até o destino\npathping google.com       # caminho + perda em cada salto"
+    }
+   ]
+  },
+  {
+   "id": "wr006",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como consultar o DNS com **nslookup**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nslookup google.com\nnslookup google.com 1.1.1.1     # perguntando a um DNS específico\nnslookup -type=MX gmail.com     # servidores de e-mail"
+    }
+   ]
+  },
+  {
+   "id": "wr007",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **conexões e portas** abertas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "netstat -ano                 # conexões, portas e PID\nnetstat -ano | findstr :3389 # quem usa a porta 3389\ntasklist /FI \"PID eq 1234\"   # qual programa é o PID"
+    },
+    {
+     "type": "text",
+     "text": "No PowerShell: `Get-NetTCPConnection -LocalPort 3389`."
+    }
+   ]
+  },
+  {
+   "id": "wr008",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Outros comandos de rede úteis."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "arp -a           # tabela IP ↔ MAC da rede local\ngetmac /v        # MAC dos adaptadores\nroute print      # tabela de rotas\nhostname\nnet use Z: \\\\servidor\\pasta /persistent:yes   # mapeia unidade\nnet use Z: /delete"
+    }
+   ]
+  },
+  {
+   "id": "wr009",
+   "tags": [
+    "ipconfig e diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como testar uma **porta** com PowerShell?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Test-NetConnection google.com -Port 443\nTest-NetConnection 192.168.1.10 -Port 3389\ntnc servidor -Port 22          # forma curta"
+    },
+    {
+     "type": "text",
+     "text": "Mostra se `TcpTestSucceeded` é **True** — o telnet não vem mais instalado por padrão."
+    }
+   ]
+  },
+  {
+   "id": "wr010",
+   "tags": [
+    "IP fixo e DNS",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como definir **IP fixo** pela interface?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Configurações → Rede e Internet → Ethernet (ou Wi-Fi) → Atribuição de IP → Editar → Manual**, preencha IP, máscara (ou tamanho do prefixo, ex.: 24), gateway e DNS.\nOu `ncpa.cpl` → adaptador → Propriedades → **Protocolo IP Versão 4 (TCP/IPv4)**."
+    }
+   ]
+  },
+  {
+   "id": "wr011",
+   "tags": [
+    "IP fixo e DNS",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como definir **IP fixo e DNS** pelo terminal (netsh)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "netsh interface ipv4 show interfaces\nnetsh interface ipv4 set address name=\"Ethernet\" static 192.168.1.50 255.255.255.0 192.168.1.1\nnetsh interface ipv4 set dns name=\"Ethernet\" static 1.1.1.1\nnetsh interface ipv4 add dns name=\"Ethernet\" 8.8.8.8 index=2\n\n# voltar para automático (DHCP)\nnetsh interface ipv4 set address name=\"Ethernet\" dhcp\nnetsh interface ipv4 set dns name=\"Ethernet\" dhcp"
+    },
+    {
+     "type": "text",
+     "text": "Terminal como **administrador**. O nome (\"Ethernet\", \"Wi-Fi\") aparece no primeiro comando."
+    }
+   ]
+  },
+  {
+   "id": "wr012",
+   "tags": [
+    "IP fixo e DNS",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como definir **IP fixo e DNS** com PowerShell?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-NetAdapter\nNew-NetIPAddress -InterfaceAlias \"Ethernet\" -IPAddress 192.168.1.50 `\n  -PrefixLength 24 -DefaultGateway 192.168.1.1\nSet-DnsClientServerAddress -InterfaceAlias \"Ethernet\" -ServerAddresses 1.1.1.1,8.8.8.8\nGet-NetIPConfiguration"
+    }
+   ]
+  },
+  {
+   "id": "wr013",
+   "tags": [
+    "IP fixo e DNS",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o arquivo **hosts** do Windows?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "C:\\Windows\\System32\\drivers\\etc\\hosts"
+    },
+    {
+     "type": "text",
+     "text": "Resolve nomes **localmente**, antes do DNS (ex.: `192.168.1.20 servidor.local`). Edite com o Bloco de Notas **como administrador**. Malwares às vezes o alteram para redirecionar sites."
+    }
+   ]
+  },
+  {
+   "id": "wr014",
+   "tags": [
+    "redes Wi-Fi e reset",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver a **senha de um Wi-Fi** salvo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "netsh wlan show profiles\nnetsh wlan show profile name=\"MinhaRede\" key=clear\n# procure \"Conteúdo da Chave\""
+    }
+   ]
+  },
+  {
+   "id": "wr015",
+   "tags": [
+    "redes Wi-Fi e reset",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **resetar a pilha de rede**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ipconfig /flushdns\nnetsh winsock reset\nnetsh int ip reset\n# reinicie o PC"
+    },
+    {
+     "type": "text",
+     "text": "Ou **Configurações → Rede e Internet → Configurações de rede avançadas → Redefinição de rede** (reinstala os adaptadores)."
+    }
+   ]
+  },
+  {
+   "id": "wr016",
+   "tags": [
+    "redes Wi-Fi e reset",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre perfil de rede **Pública** e **Privada**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Pública**: o PC fica **invisível** na rede e o firewall é mais restritivo — use em redes de cafés, hotéis e aeroportos.\n**Privada**: permite descoberta de rede e compartilhamento de arquivos e impressoras — use em casa ou no trabalho confiável."
+    }
+   ]
+  },
+  {
+   "id": "wr017",
+   "tags": [
+    "firewall",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Firewall do Windows**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "wf.msc      # Firewall com Segurança Avançada"
+    },
+    {
+     "type": "text",
+     "text": "Há regras de **entrada** e de **saída**, separadas por perfil (**Domínio, Privado, Público**). Por padrão, bloqueia conexões de entrada não autorizadas e permite as de saída."
+    }
+   ]
+  },
+  {
+   "id": "wr018",
+   "tags": [
+    "firewall",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **liberar uma porta** no firewall pelo terminal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "netsh advfirewall firewall add rule name=\"App 8080\" dir=in action=allow protocol=TCP localport=8080\nnetsh advfirewall firewall delete rule name=\"App 8080\"\nnetsh advfirewall show allprofiles"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "New-NetFirewallRule -DisplayName \"App 8080\" -Direction Inbound -Protocol TCP -LocalPort 8080 -Action Allow\nRemove-NetFirewallRule -DisplayName \"App 8080\""
+    }
+   ]
+  },
+  {
+   "id": "wr019",
+   "tags": [
+    "firewall",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como permitir **ping** (ICMP) no firewall?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "netsh advfirewall firewall add rule name=\"Permitir ping\" protocol=icmpv4:8,any dir=in action=allow"
+    },
+    {
+     "type": "text",
+     "text": "Por padrão o Windows não responde a ping em redes **públicas**."
+    }
+   ]
+  },
+  {
+   "id": "wr020",
+   "tags": [
+    "firewall",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um usuário “está sem internet”. Qual roteiro de diagnóstico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. `ipconfig /all` — tem IP válido? (169.254 = sem DHCP)\n2. `ping` no **gateway** — rede local funciona?\n3. `ping 8.8.8.8` — chega à internet?\n4. `ping google.com` / `nslookup` — o **DNS** resolve? (Se o IP responde e o nome não, é DNS: troque para 1.1.1.1 e `ipconfig /flushdns`)\n5. Proxy/VPN, firewall, cabo/Wi-Fi\n6. Se nada resolver: `netsh winsock reset` + `netsh int ip reset`"
+    }
+   ]
+  }
+ ]
+}

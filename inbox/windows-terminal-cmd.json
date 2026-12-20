@@ -1,0 +1,410 @@
+{
+ "id": "windows-terminal-cmd",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "Terminal (cmd) e comandos básicos",
+  "emoji": "⬛",
+  "color": 0,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wd001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **Prompt de Comando (cmd)**, **PowerShell** e **Terminal do Windows**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **cmd**: o terminal clássico, comandos herdados do MS-DOS e arquivos **.bat**\n• **PowerShell**: terminal moderno, trabalha com **objetos** e scripts **.ps1**\n• **Terminal do Windows**: o **aplicativo** com abas que abre cmd, PowerShell, WSL e outros (padrão no Windows 11)"
+    }
+   ]
+  },
+  {
+   "id": "wd002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como abrir o terminal **como administrador**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Win + X → Terminal (Admin)**\n• Pesquisar “cmd” → **Executar como administrador**\n• Win + R, digitar `cmd` e pressionar **Ctrl + Shift + Enter**\nO título da janela mostra “Administrador”."
+    }
+   ]
+  },
+  {
+   "id": "wd003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como pedir **ajuda** sobre um comando?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "help              # lista comandos do cmd\ndir /?            # ajuda de um comando\ncls               # limpa a tela"
+    }
+   ]
+  },
+  {
+   "id": "wd004",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **navegar** entre pastas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cd                       # mostra a pasta atual\ncd C:\\Users\\ana\\Documents\ncd ..                    # sobe\ncd \\                     # raiz do disco\nD:                       # muda de unidade\ncd /d D:\\Projetos        # muda de unidade e pasta\ndir                      # lista\ndir /a                   # inclui ocultos\ndir /s *.pdf             # procura em subpastas\ntree /f                  # árvore de pastas"
+    }
+   ]
+  },
+  {
+   "id": "wd005",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **criar, copiar, mover e apagar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "mkdir Projetos           # (md) cria pasta\ntype nul > nota.txt      # cria arquivo vazio\necho texto > a.txt       # cria com conteúdo (>> acrescenta)\ncopy a.txt b.txt\nmove a.txt Docs\\\nren a.txt novo.txt       # renomeia\ndel *.tmp                # apaga arquivos (sem Lixeira)\nrmdir /s /q Pasta        # apaga pasta com tudo, sem perguntar"
+    }
+   ]
+  },
+  {
+   "id": "wd006",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **copy**, **xcopy** e **robocopy**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **copy**: arquivos simples\n• **xcopy**: copia pastas (legado)\n• **robocopy**: o mais robusto — retoma, copia permissões, espelha, gera log"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "robocopy C:\\Dados D:\\Backup /E               # com subpastas\nrobocopy C:\\Dados D:\\Backup /MIR /LOG:bk.txt # espelha (apaga extras!)\nrobocopy origem destino *.pdf /S /R:2 /W:5"
+    }
+   ]
+  },
+  {
+   "id": "wd007",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ver e buscar texto** em arquivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "type log.txt                 # mostra conteúdo\nmore log.txt                 # paginado\nfind \"erro\" log.txt          # linhas com o texto\nfindstr /i /s \"senha\" *.txt  # sem diferenciar maiúsculas, em subpastas\nipconfig | findstr IPv4      # filtra a saída de outro comando"
+    }
+   ]
+  },
+  {
+   "id": "wd008",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mudar **atributos** de arquivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "attrib arquivo.txt          # mostra\nattrib +h +s arquivo.txt    # oculto e de sistema\nattrib -h -s -r /s /d E:\\*  # mostra tudo num pendrive (útil após vírus)"
+    }
+   ]
+  },
+  {
+   "id": "wd009",
+   "tags": [
+    "pastas e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **redirecionamento** e **pipe** no cmd?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "dir > lista.txt          # saída para arquivo\ndir >> lista.txt         # acrescenta\ncomando 2> erros.txt     # só erros\ncomando > nul 2>&1       # descarta tudo\ntasklist | findstr chrome\ncomando1 && comando2     # roda o 2º se o 1º der certo\ncomando1 || comando2     # roda o 2º se o 1º falhar"
+    }
+   ]
+  },
+  {
+   "id": "wd010",
+   "tags": [
+    "sistema e processos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver e encerrar **processos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "tasklist\ntasklist | findstr excel\ntaskkill /IM excel.exe /F     # por nome, forçado\ntaskkill /PID 1234 /F\ntaskkill /IM chrome.exe /T /F # com processos filhos"
+    }
+   ]
+  },
+  {
+   "id": "wd011",
+   "tags": [
+    "sistema e processos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **desligar e reiniciar** pelo terminal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "shutdown /s /t 0       # desliga agora\nshutdown /r /t 0       # reinicia\nshutdown /s /t 3600    # desliga em 1 hora\nshutdown /a            # cancela\nshutdown /r /fw /t 0   # reinicia direto na BIOS/UEFI\nshutdown /l            # faz logoff"
+    }
+   ]
+  },
+  {
+   "id": "wd012",
+   "tags": [
+    "sistema e processos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos de **informação do sistema**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "systeminfo            # SO, instalação, RAM, atualizações\nhostname\nwhoami\nver\nwmic bios get serialnumber   # nº de série (wmic está sendo removido)\n# alternativa moderna no PowerShell:\n# Get-CimInstance Win32_BIOS | Select SerialNumber"
+    }
+   ]
+  },
+  {
+   "id": "wd013",
+   "tags": [
+    "sistema e processos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos de **política de grupo** e domínio."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "gpupdate /force       # aplica as políticas agora\ngpresult /r           # quais políticas estão aplicadas\nnltest /dsgetdc:empresa.local   # qual controlador de domínio\nwhoami /upn"
+    }
+   ]
+  },
+  {
+   "id": "wd014",
+   "tags": [
+    "sistema e processos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos de **manutenção** do disco e do sistema."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "chkdsk C:            # verifica (somente leitura)\nchkdsk C: /f /r      # corrige e procura setores ruins (agenda no boot)\nsfc /scannow\nDISM /Online /Cleanup-Image /RestoreHealth\ndefrag C: /O         # otimiza (TRIM em SSD)\ndiskpart             # particionamento (cuidado!)"
+    }
+   ]
+  },
+  {
+   "id": "wd015",
+   "tags": [
+    "arquivos .bat",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar um **script .bat**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "@echo off\nrem Comentário\necho Ola, %USERNAME%!\necho Hoje: %DATE%  Hora: %TIME%\npause"
+    },
+    {
+     "type": "text",
+     "text": "Salve como `script.bat` e dê dois cliques. `@echo off` esconde os comandos; `pause` espera uma tecla."
+    }
+   ]
+  },
+  {
+   "id": "wd016",
+   "tags": [
+    "arquivos .bat",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Variáveis, argumentos e condições em **.bat**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "@echo off\nset nome=Ana\necho %nome%\nset /p idade=Digite a idade: \nset /a dobro=idade*2\n\nrem argumentos: %1 %2 ... e %* (todos)\nif \"%1\"==\"\" (\n  echo Uso: %0 arquivo\n  exit /b 1\n)\nif exist \"%1\" (echo existe) else (echo nao existe)\nif %errorlevel% neq 0 echo Falhou"
+    }
+   ]
+  },
+  {
+   "id": "wd017",
+   "tags": [
+    "arquivos .bat",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Laços **for** em .bat."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "for %%f in (*.txt) do echo %%f\nfor /l %%i in (1,1,5) do echo %%i\nfor /f \"tokens=*\" %%l in (lista.txt) do echo %%l\nfor /d %%p in (*) do echo Pasta: %%p"
+    },
+    {
+     "type": "text",
+     "text": "Num arquivo .bat a variável usa **%%f**; digitando direto no terminal, usa **%f**."
+    }
+   ]
+  },
+  {
+   "id": "wd018",
+   "tags": [
+    "arquivos .bat",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script .bat de **backup** com data."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "@echo off\nset DATA=%date:~6,4%-%date:~3,2%-%date:~0,2%\nrobocopy \"%USERPROFILE%\\Documents\" \"D:\\Backup\\%DATA%\" /E /R:1 /W:1 /LOG:\"D:\\Backup\\log_%DATA%.txt\"\nif %errorlevel% geq 8 (echo ERRO no backup) else (echo Backup concluido)"
+    },
+    {
+     "type": "text",
+     "text": "O formato de `%date%` depende da região (aqui, dd/mm/aaaa). O robocopy retorna **0 a 7** em caso de sucesso e **8 ou mais** em caso de erro."
+    }
+   ]
+  },
+  {
+   "id": "wd019",
+   "tags": [
+    "arquivos .bat",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que faz: `dir /s /b C:\\Users\\*.pst > pst.txt`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Procura **arquivos .pst** (Outlook) em todas as subpastas de C:\\Users (`/s`), mostra só o caminho completo (`/b`) e salva a lista em **pst.txt**."
+    }
+   ]
+  }
+ ]
+}

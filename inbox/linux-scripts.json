@@ -1,0 +1,691 @@
+{
+ "id": "linux-scripts",
+ "version": 1,
+ "section": {
+  "name": "Linux Ubuntu",
+  "emoji": "🐧",
+  "color": 4
+ },
+ "deck": {
+  "name": "Criação de scripts (bash)",
+  "emoji": "📜",
+  "color": 0,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "ls001",
+   "tags": [
+    "primeiro script",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar e **executar** um script?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "#!/usr/bin/env bash\n# meu primeiro script\necho \"Olá, $USER! Hoje é $(date +%d/%m/%Y)\""
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nano ola.sh\nchmod +x ola.sh\n./ola.sh          # executa (precisa do ./ na pasta atual)\nbash ola.sh       # alternativa, sem chmod"
+    }
+   ]
+  },
+  {
+   "id": "ls002",
+   "tags": [
+    "primeiro script",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **shebang**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A primeira linha `#!/usr/bin/env bash` (ou `#!/bin/bash`) diz **qual interpretador** executa o script. Sem ela, o script roda no shell atual, que pode não ser o bash."
+    }
+   ]
+  },
+  {
+   "id": "ls003",
+   "tags": [
+    "primeiro script",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que faz o `set -euo pipefail`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Deixa o script **mais seguro**:\n• `-e`: para no primeiro comando que falhar\n• `-u`: erro ao usar variável não definida\n• `-o pipefail`: um pipe falha se qualquer parte falhar"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "#!/usr/bin/env bash\nset -euo pipefail"
+    }
+   ]
+  },
+  {
+   "id": "ls004",
+   "tags": [
+    "variáveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **variáveis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nome=\"Ana\"            # SEM espaço em volta do =\necho \"Olá, $nome\"\necho \"Arquivo: ${nome}_backup.txt\"   # chaves delimitam o nome\nhoje=$(date +%F)      # saída de comando\nreadonly PI=3.14\nexport CAMINHO=/opt   # disponível para programas filhos"
+    }
+   ]
+  },
+  {
+   "id": "ls005",
+   "tags": [
+    "variáveis",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nome=\"Mundo\"\necho \"Olá $nome\"\necho 'Olá $nome'\necho \"${nome}s\""
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Olá Mundo\nOlá $nome\nMundos"
+    },
+    {
+     "type": "text",
+     "text": "**Aspas duplas** expandem variáveis; **simples** mostram o texto literal."
+    }
+   ]
+  },
+  {
+   "id": "ls006",
+   "tags": [
+    "variáveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **variáveis especiais**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "$0   # nome do script\n$1 $2 ...   # argumentos\n$#   # quantidade de argumentos\n\"$@\" # todos os argumentos (cada um separado)\n$?   # código de saída do último comando (0 = sucesso)\n$$   # PID do script\n$USER $HOME $PWD $PATH"
+    }
+   ]
+  },
+  {
+   "id": "ls007",
+   "tags": [
+    "variáveis",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "f() { echo \"$# argumentos; 1º=$1; todos=$@\"; }\nf ana \"bia cruz\" caio"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "3 argumentos; 1º=ana; todos=ana bia cruz caio"
+    },
+    {
+     "type": "text",
+     "text": "Aspas mantêm “bia cruz” como **um só** argumento."
+    }
+   ]
+  },
+  {
+   "id": "ls008",
+   "tags": [
+    "variáveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer **contas** no bash?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "a=7; b=2\necho $(( a + b ))     # 9\necho $(( a / b ))     # 3 (só inteiros!)\necho $(( a % b ))     # 1\n(( a++ ))\necho \"scale=2; 7/2\" | bc   # 3.50 (decimais)"
+    }
+   ]
+  },
+  {
+   "id": "ls009",
+   "tags": [
+    "variáveis",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "x=10\n(( x += 5 ))\necho $(( x * 2 )) $(( x / 4 ))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "30 3"
+    }
+   ]
+  },
+  {
+   "id": "ls010",
+   "tags": [
+    "variáveis",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ler** dados do usuário?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "read -p \"Seu nome: \" nome\nread -sp \"Senha: \" senha; echo   # -s não mostra o que digita\nread -t 10 -p \"Responda em 10 s: \" r"
+    }
+   ]
+  },
+  {
+   "id": "ls011",
+   "tags": [
+    "condições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como escrever um **if**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "if [[ $idade -ge 18 ]]; then\n    echo \"maior\"\nelif [[ $idade -ge 12 ]]; then\n    echo \"adolescente\"\nelse\n    echo \"criança\"\nfi"
+    },
+    {
+     "type": "text",
+     "text": "Use `[[ ]]` (bash moderno). Espaços dentro dos colchetes são **obrigatórios**."
+    }
+   ]
+  },
+  {
+   "id": "ls012",
+   "tags": [
+    "condições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **testes** existem no if?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "# números\n-eq  -ne  -lt  -le  -gt  -ge\n# texto\n==  !=  -z \"$s\" (vazio)  -n \"$s\" (não vazio)\n[[ $s == *.txt ]]   # padrão\n# arquivos\n-f arq (arquivo existe)   -d pasta (pasta existe)\n-e (existe)  -r -w -x (permissões)  -s (não vazio)\n# combinar\n&&  ||  !"
+    }
+   ]
+  },
+  {
+   "id": "ls013",
+   "tags": [
+    "condições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **código de saída** e `&&` / `||`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "mkdir backup && echo \"criou\"        # só se der certo\nping -c1 8.8.8.8 || echo \"sem internet\"   # só se falhar\n\nif grep -q \"erro\" app.log; then\n    echo \"Há erros\"\nfi\nexit 1      # termina o script com erro"
+    }
+   ]
+  },
+  {
+   "id": "ls014",
+   "tags": [
+    "condições",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "false && echo A || echo B\ntrue && echo C\nls /nao-existe 2>/dev/null; echo $?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "B\nC\n2"
+    },
+    {
+     "type": "text",
+     "text": "`false` falha → pula o A e roda o B. `ls` de algo inexistente sai com código **2** (≠ 0 = erro)."
+    }
+   ]
+  },
+  {
+   "id": "ls015",
+   "tags": [
+    "condições",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **case**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "case \"$1\" in\n    start)   echo \"Iniciando\" ;;\n    stop)    echo \"Parando\" ;;\n    *.log)   echo \"É um log\" ;;\n    *)       echo \"Uso: $0 {start|stop}\"; exit 1 ;;\nesac"
+    }
+   ]
+  },
+  {
+   "id": "ls016",
+   "tags": [
+    "laços",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **for**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "for nome in Ana Bia Caio; do\n    echo \"Oi, $nome\"\ndone\n\nfor i in {1..5}; do echo $i; done\nfor (( i=0; i<3; i++ )); do echo $i; done\n\nfor arq in *.jpg; do\n    mv \"$arq\" \"foto_$arq\"\ndone"
+    }
+   ]
+  },
+  {
+   "id": "ls017",
+   "tags": [
+    "laços",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "echo {1..10..3}\nfor i in {3..1}; do echo -n \"$i \"; done; echo fim"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "1 4 7 10\n3 2 1 fim"
+    },
+    {
+     "type": "text",
+     "text": "Expansão de chaves: `{início..fim..passo}`, também em ordem decrescente."
+    }
+   ]
+  },
+  {
+   "id": "ls018",
+   "tags": [
+    "laços",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **while** e ler um arquivo linha a linha?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "n=1\nwhile [[ $n -le 3 ]]; do\n    echo $n; (( n++ ))\ndone\n\nwhile IFS= read -r linha; do\n    echo \"> $linha\"\ndone < lista.txt\n\nwhile true; do ...; sleep 5; done   # laço infinito"
+    }
+   ]
+  },
+  {
+   "id": "ls019",
+   "tags": [
+    "laços",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "printf 'maçã\\nuva\\n' > f.txt\nn=0\nwhile IFS= read -r l; do (( ++n )); echo \"$n:$l\"; done < f.txt"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "1:maçã\n2:uva"
+    }
+   ]
+  },
+  {
+   "id": "ls020",
+   "tags": [
+    "funções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **funções**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "saudar() {\n    local nome=\"$1\"          # local: só dentro da função\n    echo \"Olá, $nome\"\n    return 0                 # return = código de saída\n}\nsaudar \"Ana\"\nresultado=$(saudar \"Bia\")  # captura a saída"
+    }
+   ]
+  },
+  {
+   "id": "ls021",
+   "tags": [
+    "funções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **arrays**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "frutas=(maçã uva pera)\necho ${frutas[0]}      # maçã\necho ${frutas[@]}      # todas\necho ${#frutas[@]}     # quantidade: 3\nfrutas+=(kiwi)\nfor f in \"${frutas[@]}\"; do echo $f; done"
+    }
+   ]
+  },
+  {
+   "id": "ls022",
+   "tags": [
+    "funções e recursos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "arq=\"relatorio.final.pdf\"\necho ${arq%.pdf} ${arq##*.} ${#arq}\necho ${arq/final/v2}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "relatorio.final pdf 19\nrelatorio.v2.pdf"
+    },
+    {
+     "type": "text",
+     "text": "Manipulação de strings: `%` corta do fim, `##` corta do começo (o máximo), `#` conta caracteres, `/` substitui."
+    }
+   ]
+  },
+  {
+   "id": "ls023",
+   "tags": [
+    "funções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **here-doc**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cat > config.txt <<EOF\nusuario=$USER\ndata=$(date +%F)\nEOF\n\ncat <<'EOF'      # aspas: NÃO expande variáveis\nTexto literal $HOME\nEOF"
+    }
+   ]
+  },
+  {
+   "id": "ls024",
+   "tags": [
+    "funções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **trap** para limpar ao sair?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "tmp=$(mktemp)\ntrap 'rm -f \"$tmp\"' EXIT        # roda ao terminar, mesmo com erro\ntrap 'echo Interrompido; exit 1' INT   # Ctrl+C"
+    }
+   ]
+  },
+  {
+   "id": "ls025",
+   "tags": [
+    "automação",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script de **backup** com data e limpeza."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "#!/usr/bin/env bash\nset -euo pipefail\n\nORIGEM=\"$HOME/Documentos\"\nDESTINO=\"/mnt/backup\"\nARQ=\"$DESTINO/docs_$(date +%F_%H%M).tar.gz\"\n\nmkdir -p \"$DESTINO\"\ntar -czf \"$ARQ\" -C \"$ORIGEM\" .\necho \"$(date '+%F %T') backup criado: $ARQ\" | tee -a \"$DESTINO/backup.log\"\n\n# mantém só os últimos 7 dias\nfind \"$DESTINO\" -name 'docs_*.tar.gz' -mtime +7 -delete"
+    }
+   ]
+  },
+  {
+   "id": "ls026",
+   "tags": [
+    "automação",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script que **avisa quando o disco enche**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "#!/usr/bin/env bash\nLIMITE=90\nuso=$(df --output=pcent / | tail -1 | tr -dc '0-9')\nif (( uso >= LIMITE )); then\n    echo \"ALERTA: disco em ${uso}%\" | tee -a ~/alertas.log\nfi"
+    }
+   ]
+  },
+  {
+   "id": "ls027",
+   "tags": [
+    "automação",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script com **argumentos e validação**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "#!/usr/bin/env bash\nset -euo pipefail\n\nif [[ $# -ne 1 ]]; then\n    echo \"Uso: $0 <pasta>\" >&2\n    exit 1\nfi\n[[ -d \"$1\" ]] || { echo \"Pasta não existe: $1\" >&2; exit 2; }\n\necho \"Arquivos em $1: $(find \"$1\" -type f | wc -l)\""
+    }
+   ]
+  },
+  {
+   "id": "ls028",
+   "tags": [
+    "automação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **agendar** scripts com o **cron**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "crontab -e        # edita os agendamentos do usuário\ncrontab -l        # lista"
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "# min hora dia mês dia-da-semana  comando\n0 2 * * *    /home/ana/backup.sh        # todo dia às 2h\n*/15 * * * * /home/ana/alerta-disco.sh  # a cada 15 min\n0 8 * * 1-5  /home/ana/relatorio.sh     # seg a sex, 8h\n@reboot      /home/ana/inicio.sh"
+    },
+    {
+     "type": "text",
+     "text": "No cron, use **caminhos absolutos** e redirecione a saída para um log (`>> /tmp/log 2>&1`)."
+    }
+   ]
+  },
+  {
+   "id": "ls029",
+   "tags": [
+    "automação",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Seu script funciona no terminal mas não no cron. Causas comuns?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• O cron tem um **PATH mínimo**: use caminhos absolutos (`/usr/bin/tar`)\n• Variáveis do `~/.bashrc` **não** são carregadas\n• A pasta atual é outra: use caminhos absolutos para arquivos\n• Falta permissão de execução (`chmod +x`)\n• Veja o erro redirecionando a saída: `>> /tmp/cron.log 2>&1`"
+    }
+   ]
+  },
+  {
+   "id": "ls030",
+   "tags": [
+    "automação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas em scripts bash."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Comece com `#!/usr/bin/env bash` e `set -euo pipefail`\n• **Sempre** coloque variáveis entre aspas: `\"$arquivo\"` (nomes com espaço)\n• Use `local` nas funções e `[[ ]]` nos testes\n• Mande erros para o stderr: `echo \"erro\" >&2`\n• Valide argumentos e saia com códigos diferentes de 0 em caso de erro\n• Verifique com o **shellcheck** (`sudo apt install shellcheck`)"
+    }
+   ]
+  }
+ ]
+}

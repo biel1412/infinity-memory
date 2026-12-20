@@ -1,0 +1,423 @@
+{
+ "id": "linux-pacotes-apt",
+ "version": 1,
+ "section": {
+  "name": "Linux Ubuntu",
+  "emoji": "🐧",
+  "color": 4
+ },
+ "deck": {
+  "name": "Pacotes: instalar, remover e buscar (apt)",
+  "emoji": "📦",
+  "color": 3,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "lp001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **APT**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O gerenciador de pacotes do Ubuntu (e do Debian). Baixa programas dos **repositórios** oficiais, instala as **dependências** automaticamente e mantém tudo atualizado. Os pacotes são arquivos **.deb**."
+    }
+   ]
+  },
+  {
+   "id": "lp002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **apt**, **apt-get** e **dpkg**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **apt**: comando moderno e amigável, para uso no terminal (barra de progresso, cores)\n• **apt-get / apt-cache**: os antigos, com saída estável — preferidos em **scripts**\n• **dpkg**: ferramenta de baixo nível que instala um **.deb** local, **sem resolver dependências**"
+    }
+   ]
+  },
+  {
+   "id": "lp003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre `apt update` e `apt upgrade`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**update**: só atualiza a **lista** de pacotes disponíveis (não instala nada).\n**upgrade**: **instala** as versões novas dos pacotes já instalados.\nPor isso se roda sempre um depois do outro."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt update && sudo apt upgrade -y"
+    }
+   ]
+  },
+  {
+   "id": "lp004",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **upgrade** e **full-upgrade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**upgrade**: atualiza sem remover pacotes.\n**full-upgrade** (antigo `dist-upgrade`): pode **remover ou instalar** pacotes para resolver dependências (ex.: kernels novos).\nPara mudar de **versão do Ubuntu**: `sudo do-release-upgrade`."
+    }
+   ]
+  },
+  {
+   "id": "lp005",
+   "tags": [
+    "instalar e remover",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **instalar** pacotes?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt install htop\nsudo apt install git curl vim -y     # vários, sem perguntar\nsudo apt install ./programa.deb      # .deb local COM dependências\nsudo apt install --reinstall pacote\nsudo apt install pacote=1.2.3-1      # versão específica"
+    }
+   ]
+  },
+  {
+   "id": "lp006",
+   "tags": [
+    "instalar e remover",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **remove** e **purge**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt remove pacote     # remove o programa, MANTÉM as configurações\nsudo apt purge pacote      # remove o programa E as configurações\nsudo apt autoremove        # remove dependências que ficaram sem uso"
+    }
+   ]
+  },
+  {
+   "id": "lp007",
+   "tags": [
+    "instalar e remover",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Você desinstalou um programa, instalou de novo e ele voltou com as configurações antigas quebradas. O que deveria ter feito?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Usar **`sudo apt purge pacote`** (remove também as configurações do sistema) e depois `sudo apt autoremove`.\nConfigurações do usuário em `~/.config` ou pastas ocultas em `~` precisam ser apagadas à mão."
+    }
+   ]
+  },
+  {
+   "id": "lp008",
+   "tags": [
+    "buscar e consultar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **buscar** pacotes?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "apt search editor de texto    # busca no nome e na descrição\napt search --names-only nginx\napt show nginx                # detalhes: versão, tamanho, dependências\napt policy nginx              # versão instalada × disponível e origem\napt-cache madison nginx       # todas as versões disponíveis"
+    }
+   ]
+  },
+  {
+   "id": "lp009",
+   "tags": [
+    "buscar e consultar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como listar o que está **instalado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "apt list --installed\napt list --installed | grep python\napt list --upgradable         # o que tem atualização\ndpkg -l | grep nginx\ndpkg -l | wc -l               # quantos pacotes"
+    }
+   ]
+  },
+  {
+   "id": "lp010",
+   "tags": [
+    "buscar e consultar",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como descobrir **arquivos** de um pacote ou o **pacote de um arquivo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "dpkg -L curl              # arquivos que o pacote instalou\ndpkg -S /usr/bin/curl     # qual pacote instalou este arquivo\napt-cache depends curl    # dependências\napt-cache rdepends curl   # quem depende dele\nsudo apt install apt-file && sudo apt-file update\napt-file search bin/dig   # qual pacote (nem instalado) tem o arquivo"
+    }
+   ]
+  },
+  {
+   "id": "lp011",
+   "tags": [
+    "buscar e consultar",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Você digitou `dig` e apareceu “command not found”. Como descobrir o pacote?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O próprio Ubuntu costuma sugerir: *“Command 'dig' not found, but can be installed with: sudo apt install bind9-dnsutils”*.\nOu use `apt-file search bin/dig`."
+    }
+   ]
+  },
+  {
+   "id": "lp012",
+   "tags": [
+    "repositórios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Onde ficam os **repositórios** no Ubuntu 24.04?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em `/etc/apt/sources.list.d/`. No 24.04 o arquivo principal é **`ubuntu.sources`**, no formato **deb822**:"
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Types: deb\nURIs: http://br.archive.ubuntu.com/ubuntu/\nSuites: noble noble-updates noble-backports\nComponents: main restricted universe multiverse\nSigned-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg"
+    },
+    {
+     "type": "text",
+     "text": "Componentes: **main** (oficial), **restricted** (drivers proprietários), **universe** (comunidade), **multiverse** (licença restrita)."
+    }
+   ]
+  },
+  {
+   "id": "lp013",
+   "tags": [
+    "repositórios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como adicionar um **PPA**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo add-apt-repository ppa:usuario/nome\nsudo apt update\nsudo apt install programa\n\nsudo add-apt-repository --remove ppa:usuario/nome"
+    },
+    {
+     "type": "text",
+     "text": "PPAs são repositórios de terceiros: use só os de fontes confiáveis."
+    }
+   ]
+  },
+  {
+   "id": "lp014",
+   "tags": [
+    "repositórios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como adicionar um **repositório de terceiro** com chave GPG?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo install -d -m 0755 /etc/apt/keyrings\ncurl -fsSL https://exemplo.com/chave.gpg | sudo gpg --dearmor -o /etc/apt/keyrings/exemplo.gpg\necho \"deb [signed-by=/etc/apt/keyrings/exemplo.gpg] https://exemplo.com/apt stable main\" \\\n  | sudo tee /etc/apt/sources.list.d/exemplo.list\nsudo apt update"
+    },
+    {
+     "type": "text",
+     "text": "O antigo `apt-key` foi descontinuado: hoje cada repositório aponta para a sua própria chave com `signed-by`."
+    }
+   ]
+  },
+  {
+   "id": "lp015",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **travar** a versão de um pacote?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt-mark hold nginx      # não atualiza\napt-mark showhold\nsudo apt-mark unhold nginx"
+    }
+   ]
+  },
+  {
+   "id": "lp016",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como consertar **pacotes quebrados**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt --fix-broken install   # (apt install -f) resolve dependências\nsudo dpkg --configure -a         # termina instalações interrompidas\nsudo apt update --fix-missing"
+    },
+    {
+     "type": "text",
+     "text": "Se aparecer “Could not get lock”, outro apt (ou a atualização automática) está rodando: espere terminar, em vez de apagar o arquivo de trava."
+    }
+   ]
+  },
+  {
+   "id": "lp017",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são as **atualizações automáticas** (unattended-upgrades)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt install unattended-upgrades\nsudo dpkg-reconfigure -plow unattended-upgrades\ncat /etc/apt/apt.conf.d/50unattended-upgrades"
+    },
+    {
+     "type": "text",
+     "text": "Instala sozinho as **atualizações de segurança**. Já vem ativo no Ubuntu."
+    }
+   ]
+  },
+  {
+   "id": "lp018",
+   "tags": [
+    "outros formatos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **snap** e **flatpak**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pacotes **autocontidos**, com as dependências embutidas e atualização automática. O **snap** é da Canonical e vem no Ubuntu; o **flatpak** é usado em várias distros (loja Flathub)."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "snap find vlc\nsudo snap install vlc\nsnap list\nsudo snap refresh\nsudo snap remove vlc\n\nsudo apt install flatpak\nflatpak install flathub org.gimp.GIMP"
+    }
+   ]
+  },
+  {
+   "id": "lp019",
+   "tags": [
+    "outros formatos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a diferença prática entre instalar o VLC por `apt` e por `snap`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**apt**: versão do repositório do Ubuntu, integrada ao sistema, menor e compartilha bibliotecas.\n**snap**: versão mais nova, isolada (sandbox) e atualizada sozinha, mas ocupa mais espaço e pode abrir um pouco mais devagar."
+    }
+   ]
+  }
+ ]
+}

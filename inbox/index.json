@@ -5,6 +5,20 @@
       "deletePacks": [
         "estoicismo-meditacoes"
       ]
+    },
+    {
+      "id": "mover-csharp-2026-12-20",
+      "moveDecks": [
+        "csharp-completo"
+      ],
+      "toSection": {
+        "name": "Linguagens",
+        "emoji": "🧑‍💻",
+        "color": 0
+      },
+      "deleteEmptySections": [
+        "Programação"
+      ]
     }
   ],
   "packs": [
@@ -13,7 +27,7 @@
       "version": 1,
       "file": "inbox/csharp-completo.json",
       "title": "C# — do básico ao avançado",
-      "section": "Programação",
+      "section": "Linguagens",
       "cards": 191,
       "updated": "2026-11-28"
     },
@@ -79,6 +93,114 @@
       "section": "Geral e outros",
       "cards": 45,
       "updated": "2026-12-05"
+    },
+    {
+      "id": "linguagens-python",
+      "version": 1,
+      "file": "inbox/linguagens-python.json",
+      "title": "Python",
+      "section": "Linguagens",
+      "cards": 67,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "linux-comandos-basicos",
+      "version": 1,
+      "file": "inbox/linux-comandos-basicos.json",
+      "title": "Comandos básicos",
+      "section": "Linux Ubuntu",
+      "cards": 31,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "linux-comandos-rede",
+      "version": 1,
+      "file": "inbox/linux-comandos-rede.json",
+      "title": "Comandos de rede",
+      "section": "Linux Ubuntu",
+      "cards": 19,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "linux-armazenamento-memoria",
+      "version": 1,
+      "file": "inbox/linux-armazenamento-memoria.json",
+      "title": "Armazenamento, memória e limpeza",
+      "section": "Linux Ubuntu",
+      "cards": 19,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "linux-pacotes-apt",
+      "version": 1,
+      "file": "inbox/linux-pacotes-apt.json",
+      "title": "Pacotes: instalar, remover e buscar (apt)",
+      "section": "Linux Ubuntu",
+      "cards": 19,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "linux-scripts",
+      "version": 1,
+      "file": "inbox/linux-scripts.json",
+      "title": "Criação de scripts (bash)",
+      "section": "Linux Ubuntu",
+      "cards": 30,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-ti-basico",
+      "version": 1,
+      "file": "inbox/windows-ti-basico.json",
+      "title": "TI básico Windows",
+      "section": "Windows",
+      "cards": 20,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-atalhos",
+      "version": 1,
+      "file": "inbox/windows-atalhos.json",
+      "title": "Atalhos no Windows",
+      "section": "Windows",
+      "cards": 44,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-config-tecnico",
+      "version": 1,
+      "file": "inbox/windows-config-tecnico.json",
+      "title": "Configurações para técnico de TI",
+      "section": "Windows",
+      "cards": 19,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-rede",
+      "version": 1,
+      "file": "inbox/windows-rede.json",
+      "title": "Rede: IP, DNS e firewall",
+      "section": "Windows",
+      "cards": 20,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-terminal-cmd",
+      "version": 1,
+      "file": "inbox/windows-terminal-cmd.json",
+      "title": "Terminal (cmd) e comandos básicos",
+      "section": "Windows",
+      "cards": 19,
+      "updated": "2026-12-20"
+    },
+    {
+      "id": "windows-powershell",
+      "version": 1,
+      "file": "inbox/windows-powershell.json",
+      "title": "PowerShell",
+      "section": "Windows",
+      "cards": 24,
+      "updated": "2026-12-20"
     }
   ]
 }

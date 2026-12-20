@@ -1,0 +1,853 @@
+{
+ "id": "windows-atalhos",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "Atalhos no Windows",
+  "emoji": "⌨️",
+  "color": 1,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wa001",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o **menu Iniciar** (e já pode digitar para pesquisar)."
+    }
+   ]
+  },
+  {
+   "id": "wa002",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + E**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o **Explorador de Arquivos**."
+    }
+   ]
+  },
+  {
+   "id": "wa003",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + D**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mostra a área de trabalho** (de novo, restaura as janelas)."
+    }
+   ]
+  },
+  {
+   "id": "wa004",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + M**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Minimiza** todas as janelas."
+    }
+   ]
+  },
+  {
+   "id": "wa005",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + L**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Bloqueia** o computador. Use sempre que sair da mesa!"
+    }
+   ]
+  },
+  {
+   "id": "wa006",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + I**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre as **Configurações**."
+    }
+   ]
+  },
+  {
+   "id": "wa007",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + R**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o **Executar** (para comandos como `cmd`, `devmgmt.msc`, `%temp%`)."
+    }
+   ]
+  },
+  {
+   "id": "wa008",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + X**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o **menu de links rápidos**: Gerenciador de Dispositivos, Terminal (Admin), Gerenciamento de Disco, Conexões de rede etc."
+    }
+   ]
+  },
+  {
+   "id": "wa009",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + S**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre a **pesquisa**."
+    }
+   ]
+  },
+  {
+   "id": "wa010",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + A**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre as **configurações rápidas** (Wi-Fi, Bluetooth, volume, brilho) no Windows 11."
+    }
+   ]
+  },
+  {
+   "id": "wa011",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + N**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre a **central de notificações** e o calendário (Windows 11)."
+    }
+   ]
+  },
+  {
+   "id": "wa012",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Pause**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre **Sistema → Sobre** (nome do PC, processador, RAM, edição)."
+    }
+   ]
+  },
+  {
+   "id": "wa013",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Alt + Tab**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Alterna** entre janelas abertas."
+    }
+   ]
+  },
+  {
+   "id": "wa014",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Tab**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre a **Visão de Tarefas**: janelas e áreas de trabalho virtuais."
+    }
+   ]
+  },
+  {
+   "id": "wa015",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + ← / → / ↑ / ↓**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Encaixa** a janela à esquerda, à direita, maximiza ou minimiza."
+    }
+   ]
+  },
+  {
+   "id": "wa016",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Z**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre os **layouts de ajuste** (Snap Layouts) no Windows 11, para dividir a tela."
+    }
+   ]
+  },
+  {
+   "id": "wa017",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Shift + ← / →**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Move a janela para o outro monitor**."
+    }
+   ]
+  },
+  {
+   "id": "wa018",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Ctrl + D**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cria uma nova **área de trabalho virtual**."
+    }
+   ]
+  },
+  {
+   "id": "wa019",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Ctrl + ← / →**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Alterna entre **áreas de trabalho virtuais**."
+    }
+   ]
+  },
+  {
+   "id": "wa020",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Ctrl + F4**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fecha a **área de trabalho virtual** atual."
+    }
+   ]
+  },
+  {
+   "id": "wa021",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + 1, 2, 3…**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre (ou alterna para) o **programa daquela posição na barra de tarefas**."
+    }
+   ]
+  },
+  {
+   "id": "wa022",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + P**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Escolhe o modo de **projeção**: só PC, duplicar, estender ou só segunda tela."
+    }
+   ]
+  },
+  {
+   "id": "wa023",
+   "tags": [
+    "janelas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Alt + F4**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Fecha** a janela ativa. Na área de trabalho, abre o menu de desligar."
+    }
+   ]
+  },
+  {
+   "id": "wa024",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + C / X / V**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Copiar / recortar / colar**."
+    }
+   ]
+  },
+  {
+   "id": "wa025",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + V**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o **histórico da área de transferência** (ative na 1ª vez). Permite colar itens copiados antes e fixar os mais usados."
+    }
+   ]
+  },
+  {
+   "id": "wa026",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + Z / Ctrl + Y**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Desfazer / refazer**."
+    }
+   ]
+  },
+  {
+   "id": "wa027",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Shift + S**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Captura de tela** de uma área (Ferramenta de Captura). A imagem vai para a área de transferência."
+    }
+   ]
+  },
+  {
+   "id": "wa028",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**PrtScn**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Captura a **tela inteira** (no Windows 11 pode abrir a Ferramenta de Captura, conforme a configuração)."
+    }
+   ]
+  },
+  {
+   "id": "wa029",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + PrtScn**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Captura a tela e **salva** em Imagens → Capturas de tela."
+    }
+   ]
+  },
+  {
+   "id": "wa030",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Alt + R**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Grava a tela** do jogo ou app (Xbox Game Bar). Win + G abre a Game Bar."
+    }
+   ]
+  },
+  {
+   "id": "wa031",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + . (ponto)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre o painel de **emojis**, GIFs e símbolos."
+    }
+   ]
+  },
+  {
+   "id": "wa032",
+   "tags": [
+    "texto e captura",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + H**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Digitação por voz** (ditado)."
+    }
+   ]
+  },
+  {
+   "id": "wa033",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**F2**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Renomeia** o arquivo selecionado."
+    }
+   ]
+  },
+  {
+   "id": "wa034",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + Shift + N**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cria uma **nova pasta** no Explorador."
+    }
+   ]
+  },
+  {
+   "id": "wa035",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Alt + Enter**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre as **propriedades** do item selecionado."
+    }
+   ]
+  },
+  {
+   "id": "wa036",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Alt + ↑**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sobe** para a pasta de cima no Explorador."
+    }
+   ]
+  },
+  {
+   "id": "wa037",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + L (ou Alt + D)**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Seleciona a **barra de endereço** — digite um caminho ou `cmd` para abrir o terminal ali."
+    }
+   ]
+  },
+  {
+   "id": "wa038",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Delete × Shift + Delete**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Delete**: envia para a Lixeira.\n**Shift + Delete**: apaga **permanentemente**."
+    }
+   ]
+  },
+  {
+   "id": "wa039",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + Shift + Esc**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre direto o **Gerenciador de Tarefas**."
+    }
+   ]
+  },
+  {
+   "id": "wa040",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Ctrl + Alt + Del**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tela de segurança: bloquear, trocar usuário, sair, alterar senha, Gerenciador de Tarefas."
+    }
+   ]
+  },
+  {
+   "id": "wa041",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Ctrl + Shift + B**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Reinicia o driver de vídeo** — útil quando a tela congela ou fica preta."
+    }
+   ]
+  },
+  {
+   "id": "wa042",
+   "tags": [
+    "explorador e suporte",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Win + Ctrl + Q**"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre a **Assistência Rápida** para suporte remoto."
+    }
+   ]
+  },
+  {
+   "id": "wa043",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Que atalhos você usaria para: (a) colar algo copiado há 3 itens; (b) printar só um trecho; (c) sair da mesa com segurança?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Win + V**\n(b) **Win + Shift + S**\n(c) **Win + L**"
+    }
+   ]
+  },
+  {
+   "id": "wa044",
+   "tags": [
+    "prática",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual atalho abre rapidamente o Gerenciador de Dispositivos ou o Terminal como administrador?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Win + X** e escolher no menu (ou Win + X, depois a letra sublinhada)."
+    }
+   ]
+  }
+ ]
+}

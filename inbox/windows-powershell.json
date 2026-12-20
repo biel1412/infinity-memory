@@ -1,0 +1,527 @@
+{
+ "id": "windows-powershell",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "PowerShell",
+  "emoji": "💠",
+  "color": 5,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wp001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **PowerShell**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Shell e linguagem de script da Microsoft. A grande diferença: o pipeline passa **objetos** (com propriedades), não texto. Os comandos são **cmdlets** no padrão **Verbo-Substantivo** (`Get-Process`, `Stop-Service`).\n• **Windows PowerShell 5.1**: vem no Windows (`powershell`)\n• **PowerShell 7+**: moderno e multiplataforma (`pwsh`), instale com `winget install Microsoft.PowerShell`"
+    }
+   ]
+  },
+  {
+   "id": "wp002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Os 3 comandos para **aprender sozinho**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Help Get-Process -Examples   # ajuda com exemplos\nUpdate-Help                      # baixa a ajuda completa (admin)\nGet-Command *service*            # acha comandos pelo nome\nGet-Command -Verb Get -Noun Net*\nGet-Process | Get-Member         # propriedades e métodos do objeto"
+    }
+   ]
+  },
+  {
+   "id": "wp003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **aliases**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Alias\nls, dir  → Get-ChildItem\ncd       → Set-Location\ncat, type→ Get-Content\nrm, del  → Remove-Item\ncp, mv   → Copy-Item, Move-Item\nps       → Get-Process\n%  → ForEach-Object    ?  → Where-Object"
+    },
+    {
+     "type": "text",
+     "text": "Ótimos no terminal; em **scripts**, prefira o nome completo (mais legível)."
+    }
+   ]
+  },
+  {
+   "id": "wp004",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **política de execução**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-ExecutionPolicy\nSet-ExecutionPolicy RemoteSigned -Scope CurrentUser\nUnblock-File .\\script.ps1        # libera arquivo baixado"
+    },
+    {
+     "type": "text",
+     "text": "Impede rodar scripts sem querer. **RemoteSigned**: scripts locais rodam; os baixados da internet precisam de assinatura (ou de `Unblock-File`). Não é uma barreira de segurança forte."
+    }
+   ]
+  },
+  {
+   "id": "wp005",
+   "tags": [
+    "arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cmdlets de **arquivos e pastas**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-ChildItem C:\\Dados -Recurse -Filter *.pdf\nNew-Item -ItemType Directory -Path C:\\Temp\\Novo\nNew-Item nota.txt\nCopy-Item a.txt D:\\Backup\\ -Force\nMove-Item a.txt .\\Docs\\\nRename-Item a.txt novo.txt\nRemove-Item C:\\Temp\\Velho -Recurse -Force\nTest-Path C:\\Dados            # existe? True/False"
+    }
+   ]
+  },
+  {
+   "id": "wp006",
+   "tags": [
+    "arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ler e gravar** conteúdo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Content log.txt\nGet-Content log.txt -Tail 20 -Wait   # como tail -f\nSet-Content saida.txt \"texto\"         # sobrescreve\nAdd-Content saida.txt \"mais\"          # acrescenta\n\"linha\" | Out-File log.txt -Append\nSelect-String -Path *.log -Pattern \"erro\"   # como grep"
+    }
+   ]
+  },
+  {
+   "id": "wp007",
+   "tags": [
+    "pipeline",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **filtrar, ordenar e selecionar** no pipeline?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Process |\n  Where-Object { $_.CPU -gt 100 } |\n  Sort-Object CPU -Descending |\n  Select-Object -First 5 Name, Id, CPU\n\nGet-Service | Where-Object Status -eq 'Running'"
+    },
+    {
+     "type": "text",
+     "text": "`$_` (ou `$PSItem`) é o **objeto atual** do pipeline."
+    }
+   ]
+  },
+  {
+   "id": "wp008",
+   "tags": [
+    "pipeline",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **medir, agrupar e formatar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-ChildItem -Recurse | Measure-Object Length -Sum -Average\nGet-Process | Group-Object Company | Sort-Object Count -Desc\nGet-Service | Format-Table Name, Status -AutoSize\nGet-Process | Format-List *\nGet-Process | Out-GridView        # janela filtrável"
+    }
+   ]
+  },
+  {
+   "id": "wp009",
+   "tags": [
+    "pipeline",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **exportar** dados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Process | Select Name, Id, CPU | Export-Csv proc.csv -NoTypeInformation -Encoding UTF8\nImport-Csv usuarios.csv | ForEach-Object { $_.Nome }\nGet-Service | ConvertTo-Json | Set-Content servicos.json\nGet-Process | ConvertTo-Html | Out-File relatorio.html"
+    }
+   ]
+  },
+  {
+   "id": "wp010",
+   "tags": [
+    "pipeline",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Como listar os **10 maiores arquivos** de C:\\Users\\ana em MB?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-ChildItem C:\\Users\\ana -Recurse -File -ErrorAction SilentlyContinue |\n  Sort-Object Length -Descending |\n  Select-Object -First 10 FullName, @{N='MB'; E={[math]::Round($_.Length / 1MB, 1)}}"
+    },
+    {
+     "type": "text",
+     "text": "`@{N=...; E={...}}` cria uma **propriedade calculada**."
+    }
+   ]
+  },
+  {
+   "id": "wp011",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cmdlets de **processos e serviços**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-Process chrome\nStop-Process -Name chrome -Force\nStart-Process notepad\nStart-Process powershell -Verb RunAs   # como administrador\n\nGet-Service spooler\nRestart-Service spooler\nSet-Service -Name spooler -StartupType Automatic"
+    }
+   ]
+  },
+  {
+   "id": "wp012",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como obter **informações do sistema**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-ComputerInfo | Select OsName, OsVersion, CsTotalPhysicalMemory\nGet-CimInstance Win32_OperatingSystem | Select Caption, LastBootUpTime\nGet-CimInstance Win32_BIOS | Select SerialNumber\nGet-CimInstance Win32_LogicalDisk | Select DeviceID, @{N='LivreGB';E={[int]($_.FreeSpace/1GB)}}\nGet-HotFix | Sort InstalledOn -Desc | Select -First 5"
+    }
+   ]
+  },
+  {
+   "id": "wp013",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **eventos** do Windows?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-WinEvent -LogName System -MaxEvents 20\nGet-WinEvent -FilterHashtable @{LogName='System'; Level=2; StartTime=(Get-Date).AddDays(-1)}\n# Level 2 = Erro, 3 = Aviso"
+    }
+   ]
+  },
+  {
+   "id": "wp014",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cmdlets de **rede**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-NetIPConfiguration\nGet-NetAdapter\nTest-Connection 8.8.8.8 -Count 2\nTest-NetConnection site.com -Port 443\nResolve-DnsName google.com\nClear-DnsClientCache\nInvoke-WebRequest https://site.com -OutFile arq.zip\nInvoke-RestMethod https://api.github.com/users/octocat   # JSON → objeto"
+    }
+   ]
+  },
+  {
+   "id": "wp015",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como gerenciar **usuários locais**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Get-LocalUser\n$senha = Read-Host -AsSecureString \"Senha\"\nNew-LocalUser -Name joao -Password $senha -FullName \"João Silva\"\nAdd-LocalGroupMember -Group \"Administradores\" -Member joao\nDisable-LocalUser joao"
+    }
+   ]
+  },
+  {
+   "id": "wp016",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Variáveis, arrays e hashtables**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "$nome = \"Ana\"\n$idade = 30\n\"Olá, $nome! Ano que vem: $($idade + 1)\"   # aspas duplas expandem\n'Literal $nome'                           # simples não\n\n$lista = @(1, 2, 3); $lista += 4; $lista[0]; $lista.Count\n$pessoa = @{ Nome = \"Ana\"; Idade = 30 }\n$pessoa.Nome; $pessoa[\"Idade\"] = 31"
+    }
+   ]
+  },
+  {
+   "id": "wp017",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **operadores de comparação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "-eq  -ne  -gt  -ge  -lt  -le\n-like  'a*'         # curinga\n-match '^\\d+$'      # expressão regular\n-contains / -in     # item em lista\n-and  -or  -not"
+    },
+    {
+     "type": "text",
+     "text": "No PowerShell, `>` é **redirecionamento**, não “maior que” — por isso se usa `-gt`. As comparações de texto **não diferenciam** maiúsculas (use `-ceq` para diferenciar)."
+    }
+   ]
+  },
+  {
+   "id": "wp018",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Condições e laços**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "if ($livre -lt 10GB) { \"Pouco espaço\" }\nelseif ($livre -lt 50GB) { \"Atenção\" }\nelse { \"OK\" }\n\nforeach ($pc in 'PC01','PC02') { Test-Connection $pc -Count 1 -Quiet }\n1..5 | ForEach-Object { $_ * 2 }\nwhile ($i -lt 3) { $i++ }\nswitch ($x) { 1 {'um'} 2 {'dois'} default {'outro'} }"
+    }
+   ]
+  },
+  {
+   "id": "wp019",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **funções**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "function Get-EspacoLivre {\n    param(\n        [Parameter(Mandatory)][string]$Unidade,\n        [int]$LimiteGB = 10\n    )\n    $d = Get-PSDrive $Unidade\n    $livre = [math]::Round($d.Free / 1GB, 1)\n    [pscustomobject]@{ Unidade = $Unidade; LivreGB = $livre; Alerta = $livre -lt $LimiteGB }\n}\nGet-EspacoLivre -Unidade C"
+    }
+   ]
+  },
+  {
+   "id": "wp020",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **tratar erros**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "try {\n    Get-Content C:\\nao-existe.txt -ErrorAction Stop\n}\ncatch {\n    Write-Warning \"Falhou: $($_.Exception.Message)\"\n}\nfinally {\n    \"sempre roda\"\n}"
+    },
+    {
+     "type": "text",
+     "text": "`-ErrorAction Stop` transforma erros comuns em erros que o `try/catch` captura."
+    }
+   ]
+  },
+  {
+   "id": "wp021",
+   "tags": [
+    "scripts",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script: **limpar arquivos antigos** e registrar log."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "param([string]$Pasta = \"$env:TEMP\", [int]$Dias = 7)\n\n$limite = (Get-Date).AddDays(-$Dias)\n$antigos = Get-ChildItem $Pasta -Recurse -File -ErrorAction SilentlyContinue |\n           Where-Object LastWriteTime -lt $limite\n\n$total = ($antigos | Measure-Object Length -Sum).Sum / 1MB\n$antigos | Remove-Item -Force -ErrorAction SilentlyContinue -WhatIf   # tire o -WhatIf para apagar\n\"$(Get-Date -f 'yyyy-MM-dd HH:mm') removidos $($antigos.Count) arquivos ({0:N1} MB)\" -f $total |\n  Add-Content \"$env:USERPROFILE\\limpeza.log\""
+    },
+    {
+     "type": "text",
+     "text": "`-WhatIf` mostra o que **seria** feito, sem fazer — use sempre antes de apagar."
+    }
+   ]
+  },
+  {
+   "id": "wp022",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **agendar** um script PowerShell?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "$acao = New-ScheduledTaskAction -Execute \"powershell.exe\" `\n  -Argument \"-NoProfile -ExecutionPolicy Bypass -File C:\\Scripts\\limpeza.ps1\"\n$quando = New-ScheduledTaskTrigger -Daily -At 2am\nRegister-ScheduledTask -TaskName \"Limpeza diaria\" -Action $acao -Trigger $quando -RunLevel Highest"
+    }
+   ]
+  },
+  {
+   "id": "wp023",
+   "tags": [
+    "scripts",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como executar comandos em **computadores remotos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "Enable-PSRemoting -Force                  # no PC de destino (admin)\nEnter-PSSession -ComputerName PC01        # sessão interativa\nInvoke-Command -ComputerName PC01,PC02 -ScriptBlock { Get-Service spooler }\nExit-PSSession"
+    },
+    {
+     "type": "text",
+     "text": "Usa o **WinRM** (portas 5985/5986). Em domínio funciona direto; fora dele, exige configuração extra."
+    }
+   ]
+  },
+  {
+   "id": "wp024",
+   "tags": [
+    "scripts",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a diferença de saída entre `ipconfig | findstr IPv4` e `(Get-NetIPAddress -AddressFamily IPv4).IPAddress`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O primeiro filtra **texto** (linhas que contêm “IPv4”). O segundo trabalha com **objetos**: pega só a propriedade **IPAddress**, já limpa, pronta para usar em variáveis e comparações — essa é a vantagem do PowerShell."
+    }
+   ]
+  }
+ ]
+}

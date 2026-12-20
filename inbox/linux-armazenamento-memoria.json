@@ -1,0 +1,448 @@
+{
+ "id": "linux-armazenamento-memoria",
+ "version": 1,
+ "section": {
+  "name": "Linux Ubuntu",
+  "emoji": "🐧",
+  "color": 4
+ },
+ "deck": {
+  "name": "Armazenamento, memória e limpeza",
+  "emoji": "💾",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "la001",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver o **espaço livre** nos discos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "df -h            # uso de cada partição montada\ndf -h /          # só a raiz\ndf -i            # inodes (pode acabar mesmo com espaço livre)"
+    }
+   ]
+  },
+  {
+   "id": "la002",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como descobrir **o que ocupa espaço**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "du -sh pasta/                 # tamanho total de uma pasta\ndu -sh * | sort -h            # itens da pasta atual, em ordem\ndu -h --max-depth=1 / 2>/dev/null | sort -h\nsudo apt install ncdu\nsudo ncdu /                   # navegador interativo de espaço"
+    }
+   ]
+  },
+  {
+   "id": "la003",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como achar os **maiores arquivos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo find / -type f -size +500M 2>/dev/null\nsudo find / -xdev -type f -size +100M -exec ls -lh {} + 2>/dev/null | sort -k5 -h"
+    },
+    {
+     "type": "text",
+     "text": "`-xdev` impede de entrar em outras partições (como discos externos)."
+    }
+   ]
+  },
+  {
+   "id": "la004",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como listar **discos e partições**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "lsblk                 # árvore de discos e partições\nlsblk -f              # com sistema de arquivos e UUID\nsudo fdisk -l         # detalhes das tabelas de partição\nsudo blkid            # UUID de cada partição"
+    },
+    {
+     "type": "text",
+     "text": "Nomes: `sda`, `sdb` (SATA/USB), `nvme0n1` (NVMe); partições `sda1`, `nvme0n1p1`."
+    }
+   ]
+  },
+  {
+   "id": "la005",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **montar** e desmontar um disco?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo mkdir -p /mnt/dados\nsudo mount /dev/sdb1 /mnt/dados\nsudo umount /mnt/dados\nmount | grep sdb     # o que está montado"
+    },
+    {
+     "type": "text",
+     "text": "Se der “target is busy”, feche programas e terminais que estejam dentro da pasta (`lsof /mnt/dados` mostra quem usa)."
+    }
+   ]
+  },
+  {
+   "id": "la006",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como montar um disco **automaticamente no boot** (/etc/fstab)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Use o **UUID** (obtido com `blkid`), que não muda como `/dev/sdb1`."
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "UUID=1234-abcd  /mnt/dados  ext4  defaults  0  2"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo mount -a     # testa o fstab sem reiniciar"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ Um erro no fstab pode impedir o boot. Teste sempre com `mount -a`; use `nofail` para discos externos."
+    }
+   ]
+  },
+  {
+   "id": "la007",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **formatar** um disco ou pendrive?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "lsblk                          # CONFIRA o dispositivo!\nsudo umount /dev/sdb1\nsudo mkfs.ext4 /dev/sdb1       # Linux\nsudo mkfs.vfat -F 32 /dev/sdb1 # FAT32 (compatível)\nsudo mkfs.exfat /dev/sdb1      # exFAT (arquivos > 4 GB)\nsudo parted /dev/sdb           # criar/editar partições\nsudo gnome-disks               # gráfico (Discos)"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ Formatar o dispositivo errado apaga tudo nele."
+    }
+   ]
+  },
+  {
+   "id": "la008",
+   "tags": [
+    "disco",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como verificar a **saúde do disco**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt install smartmontools\nsudo smartctl -H /dev/sda       # resumo: PASSED/FAILED\nsudo smartctl -a /dev/sda       # detalhes\nsudo fsck /dev/sdb1             # verifica o sistema de arquivos (desmontado!)"
+    }
+   ]
+  },
+  {
+   "id": "la009",
+   "tags": [
+    "memória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver o uso de **memória RAM**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "free -h          # total, usado, livre, disponível, swap\nvmstat 2         # atualiza a cada 2 s\ntop / htop       # por processo (Shift+M ordena por memória)\nps aux --sort=-%mem | head"
+    },
+    {
+     "type": "text",
+     "text": "Olhe a coluna **available**: o Linux usa RAM livre como **cache** de disco, e isso é bom — ela é liberada quando os programas precisam."
+    }
+   ]
+  },
+  {
+   "id": "la010",
+   "tags": [
+    "memória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **swap** e como ver?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Espaço em disco usado como **extensão da RAM** quando ela acaba (muito mais lento)."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "swapon --show\nfree -h\ncat /proc/sys/vm/swappiness     # padrão 60"
+    }
+   ]
+  },
+  {
+   "id": "la011",
+   "tags": [
+    "memória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar um **arquivo de swap**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo fallocate -l 4G /swapfile\nsudo chmod 600 /swapfile\nsudo mkswap /swapfile\nsudo swapon /swapfile\necho '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab"
+    }
+   ]
+  },
+  {
+   "id": "la012",
+   "tags": [
+    "memória",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver o uso de **CPU e carga**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "top            # %CPU por processo; 1 mostra cada núcleo\nhtop\nuptime         # load average de 1, 5 e 15 min\nnproc          # nº de núcleos"
+    },
+    {
+     "type": "text",
+     "text": "Regra prática: load average **acima do nº de núcleos** indica sistema sobrecarregado."
+    }
+   ]
+  },
+  {
+   "id": "la013",
+   "tags": [
+    "memória",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O `free -h` mostra pouca memória “free” mas muita “available”. Há problema?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**. O Linux usa a RAM sobrando como **cache** de arquivos (buff/cache), o que acelera o sistema. O número que importa é **available**: quanto os programas ainda podem usar."
+    }
+   ]
+  },
+  {
+   "id": "la014",
+   "tags": [
+    "limpeza",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **limpar pacotes** que não são mais usados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt autoremove        # dependências órfãs e kernels antigos\nsudo apt autoremove --purge   # e suas configurações\nsudo apt clean             # apaga TODO o cache de .deb baixados\nsudo apt autoclean         # apaga só versões que não podem mais ser baixadas\ndu -sh /var/cache/apt"
+    }
+   ]
+  },
+  {
+   "id": "la015",
+   "tags": [
+    "limpeza",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **reduzir os logs** do sistema (journal)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "journalctl --disk-usage\nsudo journalctl --vacuum-size=200M    # mantém só 200 MB\nsudo journalctl --vacuum-time=2weeks  # apaga mais antigos que 2 semanas"
+    },
+    {
+     "type": "text",
+     "text": "Para limite permanente: `SystemMaxUse=200M` em `/etc/systemd/journald.conf`."
+    }
+   ]
+  },
+  {
+   "id": "la016",
+   "tags": [
+    "limpeza",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como remover **versões antigas de snaps**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "snap list --all | grep disabled     # revisões desativadas\nsudo snap remove nome --revision=123\nsudo snap set system refresh.retain=2   # guarda só 2 versões"
+    },
+    {
+     "type": "text",
+     "text": "Cada snap guarda versões antigas, que podem ocupar vários GB."
+    }
+   ]
+  },
+  {
+   "id": "la017",
+   "tags": [
+    "limpeza",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais outras **pastas** costumam acumular lixo?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "du -sh ~/.cache                 # cache de programas do usuário\nrm -rf ~/.cache/thumbnails/*    # miniaturas\nrm -rf ~/.local/share/Trash/*   # lixeira\ndu -sh /var/log\nsudo find /var/log -name \"*.gz\" -delete   # logs antigos compactados\nsudo find /tmp -mtime +7 -delete\ndocker system prune             # se usa Docker"
+    }
+   ]
+  },
+  {
+   "id": "la018",
+   "tags": [
+    "limpeza",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como apagar arquivos **antigos** automaticamente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "find ~/Downloads -type f -mtime +30 -print     # confira primeiro\nfind ~/Downloads -type f -mtime +30 -delete"
+    },
+    {
+     "type": "text",
+     "text": "Sempre rode com `-print` antes de usar `-delete`."
+    }
+   ]
+  },
+  {
+   "id": "la019",
+   "tags": [
+    "limpeza",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O disco `/` está 100% cheio. Qual roteiro seguir?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. `df -h` — confirma qual partição\n2. `sudo du -h --max-depth=1 / 2>/dev/null | sort -h` — acha a pasta grande\n3. Suspeitos comuns: `/var/log` (journal), `/var/cache/apt`, `/var/lib/snapd`, Docker, `~/.cache`, Downloads\n4. Limpe: `apt autoremove`, `apt clean`, `journalctl --vacuum-size`, snaps antigos\n5. Se o espaço não volta: `sudo lsof +L1` — arquivo apagado ainda aberto por um processo (reinicie o serviço)"
+    }
+   ]
+  }
+ ]
+}

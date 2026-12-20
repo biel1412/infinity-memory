@@ -1,0 +1,674 @@
+{
+ "id": "linux-comandos-basicos",
+ "version": 1,
+ "section": {
+  "name": "Linux Ubuntu",
+  "emoji": "🐧",
+  "color": 4
+ },
+ "deck": {
+  "name": "Comandos básicos",
+  "emoji": "⌨️",
+  "color": 4,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "lb001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **terminal**, o **shell** e o **bash**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Terminal**: a janela onde se digitam comandos (no Ubuntu: **Ctrl + Alt + T**)\n• **Shell**: o programa que interpreta os comandos\n• **bash**: o shell padrão do Ubuntu\nO prompt `usuario@maquina:~$` indica usuário comum; `#` indica **root**."
+    }
+   ]
+  },
+  {
+   "id": "lb002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é a **estrutura de diretórios** do Linux?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Tudo parte da **raiz** `/`:\n• `/home/usuario` (ou `~`): pasta pessoal\n• `/etc`: configurações do sistema\n• `/var`: dados variáveis (logs em `/var/log`)\n• `/usr`: programas e bibliotecas\n• `/bin`, `/sbin`: comandos essenciais\n• `/tmp`: temporários (limpos no boot)\n• `/dev`: dispositivos · `/proc`: informações do kernel\n• `/mnt`, `/media`: montagem de discos e pendrives\n• `/opt`: programas de terceiros"
+    }
+   ]
+  },
+  {
+   "id": "lb003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **caminho absoluto** e **relativo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Absoluto**: começa na raiz `/` — vale de qualquer lugar.\n**Relativo**: parte da pasta atual.\nAtalhos: `.` pasta atual · `..` pasta de cima · `~` pasta pessoal · `-` pasta anterior"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cd /etc/apt        # absoluto\ncd ../ssh          # relativo: sobe e entra em ssh\ncd ~               # pasta pessoal\ncd -               # volta para a anterior"
+    }
+   ]
+  },
+  {
+   "id": "lb004",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como pedir **ajuda** sobre um comando?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "man ls          # manual completo (q sai, /texto busca)\nls --help       # resumo das opções\nwhatis ls       # descrição em uma linha\ntype cd         # é comando interno ou programa?\nwhich python3   # onde está o executável"
+    }
+   ]
+  },
+  {
+   "id": "lb005",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos de **navegação**: pwd, ls, cd."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "pwd             # mostra a pasta atual\nls              # lista\nls -l           # detalhes (permissões, dono, tamanho, data)\nls -la          # inclui ocultos (começam com .)\nls -lh          # tamanhos legíveis (K, M, G)\nls -lt          # ordena por data\ncd pasta        # entra\ncd ..           # sobe"
+    }
+   ]
+  },
+  {
+   "id": "lb006",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **criar** pastas e arquivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "mkdir projetos\nmkdir -p a/b/c      # cria a árvore inteira\ntouch nota.txt      # cria vazio (ou atualiza a data)\necho \"oi\" > a.txt   # cria com conteúdo"
+    }
+   ]
+  },
+  {
+   "id": "lb007",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **copiar, mover, renomear e apagar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cp a.txt b.txt          # copia\ncp -r pasta/ backup/    # copia pasta (recursivo)\nmv a.txt docs/          # move\nmv velho.txt novo.txt   # renomeia\nrm arquivo              # apaga (sem lixeira!)\nrm -r pasta             # apaga pasta\nrm -i *.log             # pergunta antes\nrmdir vazia             # apaga pasta vazia"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ `rm -rf` apaga **sem perguntar e sem lixeira**. Confira o caminho antes."
+    }
+   ]
+  },
+  {
+   "id": "lb008",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ver o conteúdo** de arquivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cat arquivo          # mostra tudo\nless arquivo         # paginado (espaço avança, q sai)\nhead -n 20 arquivo   # 20 primeiras linhas\ntail -n 20 arquivo   # 20 últimas\ntail -f /var/log/syslog   # acompanha em tempo real\nwc -l arquivo        # conta linhas"
+    }
+   ]
+  },
+  {
+   "id": "lb009",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **procurar arquivos** com find e locate?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "find . -name \"*.pdf\"            # por nome\nfind / -iname \"relatorio*\" 2>/dev/null\nfind . -type d -name node_modules   # só pastas\nfind . -size +100M                 # maiores que 100 MB\nfind . -mtime -7                   # modificados nos últimos 7 dias\nfind . -name \"*.tmp\" -delete       # acha e apaga"
+    }
+   ]
+  },
+  {
+   "id": "lb010",
+   "tags": [
+    "navegação e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **procurar texto** com grep?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "grep \"erro\" app.log          # linhas com 'erro'\ngrep -i \"erro\" app.log       # ignora maiúsculas\ngrep -r \"senha\" /etc/        # recursivo em pastas\ngrep -n \"TODO\" *.py          # mostra o nº da linha\ngrep -v \"debug\" app.log      # linhas SEM o termo\ngrep -c \"erro\" app.log       # conta"
+    }
+   ]
+  },
+  {
+   "id": "lb011",
+   "tags": [
+    "redirecionamento",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **pipes** e **redirecionamentos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "comando > arq     # saída para arquivo (sobrescreve)\ncomando >> arq    # acrescenta no fim\ncomando 2> erros  # só os erros\ncomando &> tudo   # saída e erros\ncomando < entrada # lê de arquivo\ncmd1 | cmd2       # pipe: saída de um vira entrada do outro\ncomando > /dev/null 2>&1   # descarta tudo"
+    }
+   ]
+  },
+  {
+   "id": "lb012",
+   "tags": [
+    "redirecionamento",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos para **tratar texto** em pipes."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sort nomes.txt           # ordena\nsort -n                  # numérico · -r inverte\nuniq                     # remove repetidos vizinhos\nsort | uniq -c           # conta ocorrências\ncut -d',' -f2 dados.csv  # 2ª coluna\ntr 'a-z' 'A-Z'           # troca caracteres\nhead / tail / wc -l\nawk '{print $1}'         # 1ª coluna\nsed 's/velho/novo/g'     # substitui"
+    }
+   ]
+  },
+  {
+   "id": "lb013",
+   "tags": [
+    "redirecionamento",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "printf 'b\\na\\nb\\nc\\nb\\n' | sort | uniq -c | sort -rn | head -n 1"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "      3 b"
+    },
+    {
+     "type": "text",
+     "text": "Clássico para descobrir **o item mais frequente**: ordena, conta repetidos, ordena pela contagem e pega o primeiro."
+    }
+   ]
+  },
+  {
+   "id": "lb014",
+   "tags": [
+    "redirecionamento",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "echo \"ana,30,rio\" | cut -d',' -f1,3 | tr ',' ' '"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "ana rio"
+    }
+   ]
+  },
+  {
+   "id": "lb015",
+   "tags": [
+    "permissões e usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ler as **permissões** do `ls -l`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "-rwxr-xr-- 1 ana dev 1200 dez 20 arquivo.sh"
+    },
+    {
+     "type": "text",
+     "text": "• 1º caractere: `-` arquivo, `d` pasta, `l` link\n• depois, 3 trios: **dono** (rwx), **grupo** (r-x), **outros** (r--)\n• **r** ler, **w** escrever, **x** executar (em pasta, x = poder entrar)"
+    }
+   ]
+  },
+  {
+   "id": "lb016",
+   "tags": [
+    "permissões e usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **chmod**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Em octal, cada trio soma **r=4, w=2, x=1**."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "chmod 755 script.sh   # rwx r-x r-x\nchmod 644 nota.txt    # rw- r-- r--\nchmod 600 chave.pem   # só o dono lê e escreve\nchmod +x script.sh    # adiciona execução\nchmod -R 750 pasta/   # recursivo\nchmod u+w,g-w arq     # simbólico: u dono, g grupo, o outros"
+    }
+   ]
+  },
+  {
+   "id": "lb017",
+   "tags": [
+    "permissões e usuários",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o octal de `rw-r-----`? E o que significa `chmod 777`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "`rw-` = 6, `r--` = 4, `---` = 0 → **640**.\n`777` dá **tudo para todos** — evite: qualquer usuário pode alterar ou apagar."
+    }
+   ]
+  },
+  {
+   "id": "lb018",
+   "tags": [
+    "permissões e usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mudar o **dono** de arquivos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo chown ana arquivo\nsudo chown ana:dev arquivo      # dono e grupo\nsudo chown -R www-data:www-data /var/www/site"
+    }
+   ]
+  },
+  {
+   "id": "lb019",
+   "tags": [
+    "permissões e usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **sudo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Executa um comando **como administrador (root)**, pedindo a **sua** senha. Só funciona para usuários do grupo `sudo`."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo apt update\nsudo -i            # abre um shell de root (cuidado)\nsudo !!            # repete o último comando com sudo"
+    }
+   ]
+  },
+  {
+   "id": "lb020",
+   "tags": [
+    "permissões e usuários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como gerenciar **usuários e grupos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo adduser joao              # cria usuário (interativo)\nsudo usermod -aG sudo joao     # adiciona ao grupo sudo\nsudo passwd joao               # troca senha\nsudo deluser joao\nwhoami; id; groups             # quem sou e meus grupos\nsu - joao                      # troca de usuário"
+    }
+   ]
+  },
+  {
+   "id": "lb021",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver e encerrar **processos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ps aux                  # todos os processos\nps aux | grep firefox\ntop                     # monitor (q sai)\nhtop                    # monitor colorido (instale)\nkill 1234               # pede para encerrar (SIGTERM)\nkill -9 1234            # força (SIGKILL)\npkill firefox           # por nome\nkillall firefox"
+    }
+   ]
+  },
+  {
+   "id": "lb022",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como rodar processos em **segundo plano**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "comando &              # roda em segundo plano\njobs                   # lista\nfg %1                  # traz para frente\nCtrl + Z então bg      # pausa e manda para trás\nnohup script.sh &      # continua após fechar o terminal\nCtrl + C               # interrompe o comando atual"
+    }
+   ]
+  },
+  {
+   "id": "lb023",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como gerenciar **serviços** com systemctl?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "systemctl status ssh\nsudo systemctl start ssh\nsudo systemctl stop ssh\nsudo systemctl restart ssh\nsudo systemctl enable ssh    # inicia no boot\nsudo systemctl disable ssh\nsystemctl list-units --type=service --state=running"
+    }
+   ]
+  },
+  {
+   "id": "lb024",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **logs** do sistema?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "journalctl -xe              # últimos eventos com detalhes\njournalctl -u ssh           # de um serviço\njournalctl -f               # em tempo real\njournalctl --since today\ndmesg | tail                # mensagens do kernel\nless /var/log/syslog"
+    }
+   ]
+  },
+  {
+   "id": "lb025",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **informações do sistema**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "uname -a              # kernel\nlsb_release -a        # versão do Ubuntu\nhostnamectl           # nome da máquina e SO\nuptime                # tempo ligado e carga\nlscpu; lsusb; lspci   # CPU, USB, PCI\ndate; cal"
+    }
+   ]
+  },
+  {
+   "id": "lb026",
+   "tags": [
+    "processos e sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **desligar** e **reiniciar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo shutdown now\nsudo shutdown -h +10     # em 10 minutos\nsudo shutdown -c         # cancela\nsudo reboot\nsudo poweroff"
+    }
+   ]
+  },
+  {
+   "id": "lb027",
+   "tags": [
+    "produtividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Atalhos úteis do **terminal**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Tab**: completa nomes (2× lista opções)\n• **↑ / ↓**: histórico\n• **Ctrl + R**: busca no histórico\n• **Ctrl + C**: interrompe · **Ctrl + D**: sai/fim de entrada\n• **Ctrl + L**: limpa a tela\n• **Ctrl + A / E**: início / fim da linha\n• **Ctrl + U / K**: apaga antes / depois do cursor\n• **Ctrl + Shift + C / V**: copiar e colar no terminal"
+    }
+   ]
+  },
+  {
+   "id": "lb028",
+   "tags": [
+    "produtividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **history** e **alias**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "history            # comandos anteriores\n!42                # repete o nº 42\n!!                 # repete o último\nalias ll='ls -lah'\nalias atualizar='sudo apt update && sudo apt upgrade -y'\n# para manter: coloque no ~/.bashrc e rode  source ~/.bashrc"
+    }
+   ]
+  },
+  {
+   "id": "lb029",
+   "tags": [
+    "produtividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **compactar** e **extrair**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "tar -czvf backup.tar.gz pasta/   # cria .tar.gz\ntar -xzvf backup.tar.gz          # extrai\ntar -tzvf backup.tar.gz          # lista conteúdo\nzip -r arq.zip pasta/\nunzip arq.zip -d destino/"
+    },
+    {
+     "type": "text",
+     "text": "Macete do tar: **c**riar, e**x**trair, **t**listar, **z** gzip, **v** verboso, **f** arquivo."
+    }
+   ]
+  },
+  {
+   "id": "lb030",
+   "tags": [
+    "produtividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **links** (ln)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ln -s /caminho/original atalho   # link simbólico (atalho)\nln original hardlink             # hard link (mesmo conteúdo)\nls -l atalho                     # mostra para onde aponta"
+    },
+    {
+     "type": "text",
+     "text": "O **simbólico** quebra se o original for apagado; o **hard link** não (mas não funciona com pastas nem entre partições)."
+    }
+   ]
+  },
+  {
+   "id": "lb031",
+   "tags": [
+    "produtividade",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **editar arquivos** pelo terminal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **nano** (mais simples): `nano arquivo` — **Ctrl + O** salva, **Ctrl + X** sai, **Ctrl + W** busca\n• **vim**: `i` para editar, **Esc** para sair do modo edição, `:wq` salva e sai, `:q!` sai sem salvar"
+    }
+   ]
+  }
+ ]
+}

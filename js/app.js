@@ -1127,6 +1127,22 @@
           }
           if (gone.length) { state.sections = state.sections.filter((x) => !gone.includes(x)); await saveSections(); cleaned += gone.length; }
         }
+        if (cmd.moveDecks && cmd.toSection && cmd.toSection.name) {
+          // move baralhos (pelo pacote de origem) para outra seção, mantendo o progresso
+          const S = cmd.toSection, nome = S.name.trim().toLowerCase();
+          let sec = state.sections.find((x) => x.name.trim().toLowerCase() === nome);
+          const alvo = state.decks.filter((y) => y.packId && cmd.moveDecks.includes(y.packId));
+          if (alvo.length && !sec) {
+            sec = { id: 'sec_' + uid(), name: S.name, emoji: S.emoji || '🗂️', color: S.color ?? 0, createdAt: Date.now(), order: Date.now(), collapsed: false };
+            state.sections.push(sec); await saveSections();
+          }
+          for (const d of alvo) { if (d.sectionId !== sec.id) { d.sectionId = sec.id; await DB.put('decks', d); cleaned++; } }
+        }
+        if (Array.isArray(cmd.deleteEmptySections)) {
+          const nomes = cmd.deleteEmptySections.map((n) => n.trim().toLowerCase());
+          const vazias = state.sections.filter((x) => nomes.includes(x.name.trim().toLowerCase()) && !state.decks.some((y) => y.sectionId === x.id));
+          if (vazias.length) { state.sections = state.sections.filter((x) => !vazias.includes(x)); await saveSections(); cleaned += vazias.length; }
+        }
         if (Array.isArray(cmd.deletePacks)) {
           for (const d of state.decks.filter((y) => y.packId && cmd.deletePacks.includes(y.packId))) {
             const ids = state.cards.filter((c) => c.deckId === d.id).map((c) => c.id);
@@ -1138,7 +1154,7 @@
         done.add(cmd.id);
       }
       await DB.setMeta('inboxCmds', [...done]);
-      if (cleaned) { cleanupMedia(); render(true); toast('Limpeza feita: ' + plural(cleaned, 'item removido', 'itens removidos')); }
+      if (cleaned) { cleanupMedia(); render(true); toast('Organização atualizada'); }
       for (const entry of index.packs || []) {
         const k = known[entry.id];
         if (k && k.version >= entry.version && deckOf(k.deckId)) continue;

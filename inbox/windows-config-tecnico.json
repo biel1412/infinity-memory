@@ -1,0 +1,398 @@
+{
+ "id": "windows-config-tecnico",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "Configurações para técnico de TI",
+  "emoji": "🛠️",
+  "color": 4,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wc001",
+   "tags": [
+    "consoles .msc",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **consoles .msc** todo técnico deve conhecer? (Win + R)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "compmgmt.msc    # Gerenciamento do Computador (reúne vários)\ndevmgmt.msc     # Gerenciador de Dispositivos\ndiskmgmt.msc    # Gerenciamento de Disco\nservices.msc    # Serviços\neventvwr.msc    # Visualizador de Eventos\ntaskschd.msc    # Agendador de Tarefas\nlusrmgr.msc     # Usuários e Grupos Locais (Pro)\ngpedit.msc      # Política de Grupo Local (Pro)\nsecpol.msc      # Política de Segurança Local (Pro)\nwf.msc          # Firewall avançado\nprintmanagement.msc  # Impressoras (Pro)\nperfmon / resmon     # Desempenho / Monitor de Recursos"
+    }
+   ]
+  },
+  {
+   "id": "wc002",
+   "tags": [
+    "consoles .msc",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais atalhos **.cpl** (Painel de Controle) são úteis?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "control         # Painel de Controle clássico\nncpa.cpl        # Conexões de rede (adaptadores)\nappwiz.cpl      # Programas e Recursos (desinstalar)\nsysdm.cpl       # Propriedades do Sistema (nome, domínio, restauração, variáveis)\nfirewall.cpl    # Firewall\npowercfg.cpl    # Opções de energia\ninetcpl.cpl     # Opções de Internet (proxy)\nmmsys.cpl       # Som\ntimedate.cpl    # Data e hora"
+    }
+   ]
+  },
+  {
+   "id": "wc003",
+   "tags": [
+    "consoles .msc",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Outros comandos do **Executar** úteis."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "msconfig        # inicialização seletiva, modo de segurança\nmsinfo32        # informações do sistema\nregedit         # Editor do Registro\noptionalfeatures # Recursos do Windows (Hyper-V, WSL, Sandbox)\nshell:startup   # pasta de inicialização do usuário\n%appdata%       # dados dos programas do usuário\n%temp%          # temporários\nwinver; mstsc; cleanmgr"
+    }
+   ]
+  },
+  {
+   "id": "wc004",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mudar o **nome do PC** e ingressar num **domínio**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Configurações → Sistema → Sobre → Renomear este PC**, ou `sysdm.cpl` → **Alterar**.\nPara domínio: `sysdm.cpl` → Alterar → **Domínio** (exige Pro e credenciais de quem pode ingressar máquinas). Requer reiniciar."
+    }
+   ]
+  },
+  {
+   "id": "wc005",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como editar as **variáveis de ambiente** (PATH)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sysdm.cpl  →  Avançado  →  Variáveis de Ambiente\n# ou: rundll32 sysdm.cpl,EditEnvironmentVariables"
+    },
+    {
+     "type": "text",
+     "text": "Variáveis do **usuário** valem só para ele; as do **sistema**, para todos. Após mudar o PATH, **reabra o terminal**."
+    }
+   ]
+  },
+  {
+   "id": "wc006",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como configurar os **pontos de restauração**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "`sysdm.cpl` → **Proteção do Sistema** → selecione o disco C: → **Configurar** → **Ativar proteção** e reserve espaço → **Criar** para gerar um ponto agora.\nCrie um antes de instalar drivers ou mexer no Registro."
+    }
+   ]
+  },
+  {
+   "id": "wc007",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Cuidados ao usar o **Registro** (regedit)."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O Registro guarda as configurações do Windows e dos programas. Um erro pode impedir o boot.\n• **Exporte** a chave antes de alterar (Arquivo → Exportar)\n• Crie um **ponto de restauração**\n• Principais ramos: **HKLM** (máquina) e **HKCU** (usuário atual)"
+    }
+   ]
+  },
+  {
+   "id": "wc008",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mostrar **extensões** e **arquivos ocultos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Explorador → **Exibir → Mostrar → Extensões de nomes de arquivos** e **Itens ocultos**.\nMostrar as extensões ajuda a identificar golpes como `fatura.pdf.exe`."
+    }
+   ]
+  },
+  {
+   "id": "wc009",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como gerenciar **energia**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "powercfg /list                    # planos\npowercfg /setactive SCHEME_MIN    # alto desempenho\npowercfg /batteryreport           # relatório de bateria (HTML)\npowercfg /energy                  # diagnóstico de energia\npowercfg /h off                   # desliga hibernação (libera hiberfil.sys)"
+    }
+   ]
+  },
+  {
+   "id": "wc010",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como controlar o **Windows Update**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Configurações → Windows Update**: pausar atualizações, **horário ativo** (não reinicia nesse período), histórico e **desinstalar atualizações**, atualizações opcionais (drivers).\nEm empresas: **Política de Grupo**, Intune ou WSUS."
+    }
+   ]
+  },
+  {
+   "id": "wc011",
+   "tags": [
+    "sistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ativar a Área de Trabalho Remota** num PC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Configurações → Sistema → Área de Trabalho Remota → Ativar** (edição Pro ou superior). Por padrão, só **administradores** e quem estiver no grupo **Usuários da Área de Trabalho Remota** podem entrar. O firewall libera a porta **3389** automaticamente."
+    }
+   ]
+  },
+  {
+   "id": "wc012",
+   "tags": [
+    "usuários e permissões",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como gerenciar **usuários locais** pelo terminal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "net user                          # lista usuários\nnet user joao Senha@123 /add      # cria\nnet localgroup Administradores joao /add\nnet user joao /active:no          # desativa\nnet user joao *                   # troca senha (pede)\nwhoami /groups"
+    }
+   ]
+  },
+  {
+   "id": "wc013",
+   "tags": [
+    "usuários e permissões",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam as **permissões NTFS** de pastas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Propriedades → **Segurança** → Editar: **Controle total, Modificar, Ler e executar, Listar, Leitura, Gravação** para cada usuário ou grupo.\n• **Negar** prevalece sobre **Permitir**\n• As permissões são **herdadas** da pasta de cima\n• Para compartilhar na rede, valem as permissões de **compartilhamento** e as **NTFS** — a mais restritiva vence"
+    }
+   ]
+  },
+  {
+   "id": "wc014",
+   "tags": [
+    "usuários e permissões",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **compartilhar uma pasta** na rede?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Propriedades da pasta → **Compartilhamento** → **Compartilhamento Avançado** → marcar e definir **Permissões**. Acesso pelos outros PCs: `\\\\NOME-DO-PC\\pasta`.\nRequer rede **Privada** e “Compartilhamento de arquivos e impressoras” ativado."
+    }
+   ]
+  },
+  {
+   "id": "wc015",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como resolver **impressora travada** (fila presa)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "net stop spooler\ndel /Q /F %systemroot%\\System32\\spool\\PRINTERS\\*\nnet start spooler"
+    },
+    {
+     "type": "text",
+     "text": "Executar como administrador. Limpa a fila de impressão travada."
+    }
+   ]
+  },
+  {
+   "id": "wc016",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como instalar programas com o **winget**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "winget search chrome\nwinget install --id Google.Chrome -e\nwinget upgrade --all          # atualiza tudo\nwinget list\nwinget uninstall 7zip.7zip\nwinget export -o apps.json    # lista para reinstalar em outro PC"
+    },
+    {
+     "type": "text",
+     "text": "Gerenciador de pacotes oficial do Windows (já vem no 11)."
+    }
+   ]
+  },
+  {
+   "id": "wc017",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **WSL**, **Windows Sandbox** e **Hyper-V**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **WSL** (`wsl --install`): roda **Linux** (Ubuntu) dentro do Windows\n• **Windows Sandbox** (Pro): um Windows descartável para testar programas suspeitos — tudo some ao fechar\n• **Hyper-V** (Pro): máquinas virtuais completas\nAtive em `optionalfeatures`."
+    }
+   ]
+  },
+  {
+   "id": "wc018",
+   "tags": [
+    "manutenção",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são as ferramentas **Sysinternals**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pacote gratuito da Microsoft para diagnóstico avançado:\n• **Process Explorer**: Gerenciador de Tarefas avançado\n• **Autoruns**: tudo que inicia com o Windows\n• **Process Monitor**: acesso a arquivos e Registro em tempo real\n• **TCPView**: conexões de rede\nInstale com `winget install Microsoft.Sysinternals`."
+    }
+   ]
+  },
+  {
+   "id": "wc019",
+   "tags": [
+    "manutenção",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um usuário não consegue instalar programas e você quer dar acesso de administrador só a ele. Como?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "`lusrmgr.msc` → Grupos → **Administradores** → Adicionar, ou no terminal (admin):\n`net localgroup Administradores usuario /add`\nO ideal é manter os usuários como **padrão** e elevar só quando necessário."
+    }
+   ]
+  }
+ ]
+}

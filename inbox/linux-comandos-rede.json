@@ -1,0 +1,432 @@
+{
+ "id": "linux-comandos-rede",
+ "version": 1,
+ "section": {
+  "name": "Linux Ubuntu",
+  "emoji": "🐧",
+  "color": 4
+ },
+ "deck": {
+  "name": "Comandos de rede",
+  "emoji": "🌐",
+  "color": 1,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "ln001",
+   "tags": [
+    "interfaces e IP",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver as **interfaces e o IP** da máquina?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ip a                  # (ip addr) interfaces e IPs\nip -br a              # resumido\nhostname -I           # só os IPs\nip link               # estado das interfaces\nip -s link            # estatísticas de tráfego"
+    },
+    {
+     "type": "text",
+     "text": "O antigo `ifconfig` vem do pacote `net-tools`, que não é instalado por padrão."
+    }
+   ]
+  },
+  {
+   "id": "ln002",
+   "tags": [
+    "interfaces e IP",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver a **rota padrão (gateway)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ip route              # tabela de rotas\nip r | grep default   # gateway padrão\nip route get 8.8.8.8  # por onde sai para um destino"
+    }
+   ]
+  },
+  {
+   "id": "ln003",
+   "tags": [
+    "interfaces e IP",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mudar o IP **temporariamente** com o comando ip?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo ip addr add 192.168.1.50/24 dev enp0s3\nsudo ip addr del 192.168.1.50/24 dev enp0s3\nsudo ip link set enp0s3 down\nsudo ip link set enp0s3 up\nsudo ip route add default via 192.168.1.1"
+    },
+    {
+     "type": "text",
+     "text": "Essas mudanças **somem ao reiniciar**. Para fixar, use o **Netplan** ou o NetworkManager."
+    }
+   ]
+  },
+  {
+   "id": "ln004",
+   "tags": [
+    "interfaces e IP",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como configurar **IP fixo com Netplan** (Ubuntu Server)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Edite um arquivo em `/etc/netplan/` (ex.: `50-cloud-init.yaml`)."
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "network:\n  version: 2\n  ethernets:\n    enp0s3:\n      dhcp4: false\n      addresses: [192.168.1.50/24]\n      routes:\n        - to: default\n          via: 192.168.1.1\n      nameservers:\n        addresses: [1.1.1.1, 8.8.8.8]"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo netplan try     # testa (desfaz se perder a conexão)\nsudo netplan apply"
+    }
+   ]
+  },
+  {
+   "id": "ln005",
+   "tags": [
+    "interfaces e IP",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como configurar a rede com **nmcli** (NetworkManager, Ubuntu Desktop)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nmcli device status\nnmcli connection show\nnmcli device wifi list\nnmcli device wifi connect \"MinhaRede\" password \"senha\"\nsudo nmcli con mod \"Conexão\" ipv4.addresses 192.168.1.50/24 \\\n  ipv4.gateway 192.168.1.1 ipv4.dns 1.1.1.1 ipv4.method manual\nsudo nmcli con up \"Conexão\""
+    }
+   ]
+  },
+  {
+   "id": "ln006",
+   "tags": [
+    "diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como testar **conectividade** com ping?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ping -c 4 8.8.8.8        # 4 pacotes para um IP\nping -c 4 google.com     # testa também o DNS\nping 192.168.1.1         # o roteador responde?"
+    },
+    {
+     "type": "text",
+     "text": "Roteiro: **gateway** responde? → **IP externo** responde? → **nome** resolve? Isso separa problema de rede local, de internet e de DNS."
+    }
+   ]
+  },
+  {
+   "id": "ln007",
+   "tags": [
+    "diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver o **caminho** até um destino?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "tracepath google.com      # já vem no Ubuntu\nsudo apt install traceroute mtr\ntraceroute google.com\nmtr google.com            # ping + traceroute ao vivo"
+    }
+   ]
+  },
+  {
+   "id": "ln008",
+   "tags": [
+    "diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como consultar o **DNS**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "resolvectl status          # servidores DNS em uso\nresolvectl query google.com\nnslookup google.com\ndig google.com             # detalhado\ndig +short google.com\ndig MX gmail.com           # registros de e-mail\ndig @1.1.1.1 site.com      # pergunta a um DNS específico"
+    },
+    {
+     "type": "text",
+     "text": "`dig` e `nslookup` vêm no pacote `bind9-dnsutils` (ou `dnsutils`)."
+    }
+   ]
+  },
+  {
+   "id": "ln009",
+   "tags": [
+    "diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **/etc/hosts**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Resolve nomes **localmente**, antes de consultar o DNS."
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "127.0.0.1   localhost\n192.168.1.20  servidor.local  servidor"
+    }
+   ]
+  },
+  {
+   "id": "ln010",
+   "tags": [
+    "diagnóstico",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **portas abertas** e conexões?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ss -tuln             # portas TCP/UDP em escuta (numéricas)\nsudo ss -tulnp       # mostra o processo de cada porta\nss -tn state established   # conexões ativas\nsudo lsof -i :80     # quem usa a porta 80"
+    },
+    {
+     "type": "text",
+     "text": "`ss` substitui o antigo `netstat`."
+    }
+   ]
+  },
+  {
+   "id": "ln011",
+   "tags": [
+    "diagnóstico",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um site no servidor não abre. Quais comandos você usaria para diagnosticar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. `systemctl status nginx` — o serviço está rodando?\n2. `sudo ss -tulnp | grep :80` — está escutando na porta?\n3. `curl -I http://localhost` — responde localmente?\n4. `sudo ufw status` — o firewall libera a porta?\n5. `journalctl -u nginx` — o que dizem os logs?"
+    }
+   ]
+  },
+  {
+   "id": "ln012",
+   "tags": [
+    "transferência e acesso remoto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer requisições e **downloads** com curl e wget?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "curl https://api.exemplo.com\ncurl -I https://site.com          # só cabeçalhos\ncurl -o arq.zip https://.../a.zip # salva\ncurl -X POST -H \"Content-Type: application/json\" \\\n     -d '{\"a\":1}' https://api/x\nwget https://.../arquivo.iso\nwget -c https://.../arquivo.iso   # continua download\ncurl ifconfig.me                  # seu IP público"
+    }
+   ]
+  },
+  {
+   "id": "ln013",
+   "tags": [
+    "transferência e acesso remoto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como acessar outra máquina com **SSH**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ssh usuario@192.168.1.20\nssh -p 2222 usuario@servidor      # outra porta\nsudo apt install openssh-server   # para ACEITAR conexões\nsudo systemctl enable --now ssh"
+    }
+   ]
+  },
+  {
+   "id": "ln014",
+   "tags": [
+    "transferência e acesso remoto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **chaves SSH** em vez de senha?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "ssh-keygen -t ed25519 -C \"meu@email\"   # gera o par\nssh-copy-id usuario@servidor            # envia a chave pública\nssh usuario@servidor                    # entra sem senha"
+    },
+    {
+     "type": "text",
+     "text": "A chave **privada** (`~/.ssh/id_ed25519`) nunca sai da sua máquina; a **pública** (`.pub`) vai para o servidor em `~/.ssh/authorized_keys`."
+    }
+   ]
+  },
+  {
+   "id": "ln015",
+   "tags": [
+    "transferência e acesso remoto",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **copiar arquivos** entre máquinas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "scp arq.txt usuario@srv:/home/usuario/\nscp -r pasta/ usuario@srv:~/\nscp usuario@srv:~/log.txt .\nrsync -avz pasta/ usuario@srv:~/pasta/        # sincroniza só o que mudou\nrsync -avz --delete origem/ destino/          # espelha (apaga extras)"
+    }
+   ]
+  },
+  {
+   "id": "ln016",
+   "tags": [
+    "firewall",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o firewall **UFW**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "sudo ufw status verbose\nsudo ufw allow ssh          # ANTES de ativar num servidor remoto!\nsudo ufw enable\nsudo ufw allow 80/tcp\nsudo ufw allow 443\nsudo ufw allow from 192.168.1.0/24 to any port 22\nsudo ufw deny 3306\nsudo ufw status numbered\nsudo ufw delete 3\nsudo ufw disable"
+    }
+   ]
+  },
+  {
+   "id": "ln017",
+   "tags": [
+    "firewall",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Você vai ativar o UFW num servidor que acessa por SSH. O que fazer antes do `ufw enable`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Liberar o SSH: `sudo ufw allow ssh` (ou `allow 22/tcp`, ou a porta que usar). Senão o firewall **bloqueia a sua própria conexão** e você perde o acesso."
+    }
+   ]
+  },
+  {
+   "id": "ln018",
+   "tags": [
+    "ferramentas extras",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Outras ferramentas de rede úteis."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "nc -zv servidor 22        # testa se uma porta está aberta\nnc -l 9000                # escuta numa porta (teste)\nsudo nmap 192.168.1.0/24  # descobre máquinas na rede\nsudo nmap -sV servidor    # portas e serviços\niperf3 -s / iperf3 -c ip  # velocidade entre duas máquinas\nsudo tcpdump -i any port 53   # captura pacotes"
+    }
+   ]
+  },
+  {
+   "id": "ln019",
+   "tags": [
+    "ferramentas extras",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como mudar o **nome da máquina**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "hostnamectl\nsudo hostnamectl set-hostname servidor01\n# e ajuste a linha 127.0.1.1 no /etc/hosts"
+    }
+   ]
+  }
+ ]
+}

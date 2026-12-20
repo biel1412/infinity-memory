@@ -1,0 +1,427 @@
+{
+ "id": "windows-ti-basico",
+ "version": 1,
+ "section": {
+  "name": "Windows",
+  "emoji": "🪟",
+  "color": 6
+ },
+ "deck": {
+  "name": "TI básico Windows",
+  "emoji": "🧰",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "wt001",
+   "tags": [
+    "edições e requisitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as principais **edições** do Windows 11?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Home**: uso doméstico\n• **Pro**: empresas pequenas — inclui **BitLocker**, **Área de Trabalho Remota (host)**, **Hyper-V**, **Editor de Política de Grupo (gpedit)**, entrar em **domínio**/Entra ID\n• **Enterprise / Education**: licenciamento corporativo e recursos avançados de gestão e segurança"
+    }
+   ]
+  },
+  {
+   "id": "wt002",
+   "tags": [
+    "edições e requisitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **requisitos mínimos** do Windows 11?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Processador **64 bits**, 1 GHz, 2+ núcleos, de geração compatível\n• **4 GB** de RAM\n• **64 GB** de armazenamento\n• Firmware **UEFI** com **Secure Boot**\n• **TPM 2.0**\n• Placa de vídeo com DirectX 12\nVerificação: app **Verificação de Integridade do PC**."
+    }
+   ]
+  },
+  {
+   "id": "wt003",
+   "tags": [
+    "edições e requisitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver a **versão** do Windows e informações do PC?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "winver              # versão e build\nmsinfo32            # informações completas do sistema\nsysteminfo          # no terminal\ndxdiag              # vídeo e som"
+    },
+    {
+     "type": "text",
+     "text": "Também em **Configurações → Sistema → Sobre** (Win + Pause abre essa tela)."
+    }
+   ]
+  },
+  {
+   "id": "wt004",
+   "tags": [
+    "edições e requisitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como verificar a **ativação** do Windows?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "slmgr /xpr          # está ativado permanentemente?\nslmgr /dlv          # detalhes da licença"
+    },
+    {
+     "type": "text",
+     "text": "Ou **Configurações → Sistema → Ativação**. Licença **digital** fica vinculada ao hardware e/ou à conta Microsoft."
+    }
+   ]
+  },
+  {
+   "id": "wt005",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **BIOS** e **UEFI**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**UEFI** é o sucessor da BIOS: inicia mais rápido, suporta discos maiores que 2 TB (tabela **GPT**, em vez de **MBR**), tem **Secure Boot** e interface gráfica. O Windows 11 exige UEFI.\nPara entrar: tecla do fabricante no boot (**F2, Del, F10, F12, Esc**) ou **Configurações → Recuperação → Inicialização avançada → Configurações de firmware UEFI**."
+    }
+   ]
+  },
+  {
+   "id": "wt006",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **sistemas de arquivos** o Windows usa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **NTFS**: padrão do Windows — permissões, criptografia, arquivos grandes\n• **FAT32**: compatível com tudo, mas arquivos de no máximo **4 GB**\n• **exFAT**: para pendrives e cartões grandes, sem o limite de 4 GB\n• **ReFS**: servidores e armazenamento resiliente"
+    }
+   ]
+  },
+  {
+   "id": "wt007",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **conta local** e **conta Microsoft**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Local**: existe só naquele PC.\n**Microsoft**: login com e-mail, sincroniza configurações e OneDrive, permite recuperar a senha online e vincula a licença digital.\n**Conta corporativa (Entra ID/domínio)**: gerenciada pela empresa."
+    }
+   ]
+  },
+  {
+   "id": "wt008",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **UAC** (Controle de Conta de Usuário)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A janela que pede confirmação quando um programa quer **permissões de administrador**. Mesmo um usuário administrador roda os programas com permissões comuns até aprovar. **Não desative**: é uma proteção importante contra malware."
+    }
+   ]
+  },
+  {
+   "id": "wt009",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Gerenciador de Tarefas** e o que ele mostra?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Abre com **Ctrl + Shift + Esc**.\n• **Processos**: uso de CPU, memória, disco e rede; finalizar tarefa travada\n• **Desempenho**: gráficos de CPU, RAM, disco, rede e GPU\n• **Aplicativos de inicialização**: desativar programas que abrem com o Windows\n• **Usuários**, **Detalhes** (PID) e **Serviços**"
+    }
+   ]
+  },
+  {
+   "id": "wt010",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **Gerenciador de Dispositivos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "devmgmt.msc"
+    },
+    {
+     "type": "text",
+     "text": "Mostra o hardware e os **drivers**. Ícone **amarelo (!)** = problema de driver. Clique com o botão direito para **atualizar**, **desabilitar**, **desinstalar** ou (em Propriedades → Driver) **reverter** um driver."
+    }
+   ]
+  },
+  {
+   "id": "wt011",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **Visualizador de Eventos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "eventvwr.msc"
+    },
+    {
+     "type": "text",
+     "text": "Registra erros e avisos do sistema. Olhe em **Logs do Windows → Sistema** e **Aplicativo**. Útil para investigar travamentos, telas azuis, falhas de serviço e desligamentos inesperados."
+    }
+   ]
+  },
+  {
+   "id": "wt012",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como entrar no **Modo de Segurança**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Shift + clicar em Reiniciar** (ou Configurações → Recuperação → Inicialização avançada) → **Solução de problemas → Opções avançadas → Configurações de inicialização → Reiniciar** → tecla **4** (segurança) ou **5** (com rede).\nCarrega só drivers essenciais: bom para remover drivers ou programas que impedem o boot."
+    }
+   ]
+  },
+  {
+   "id": "wt013",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as opções de **recuperação** do Windows?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Ponto de restauração**: volta configurações e drivers a um estado anterior, sem mexer nos arquivos pessoais (`rstrui`)\n• **Restaurar o PC**: reinstala o Windows mantendo ou apagando os arquivos\n• **Voltar à versão anterior**: até 10 dias após uma grande atualização\n• **Mídia de instalação** (pendrive): reparo de inicialização ou instalação limpa"
+    }
+   ]
+  },
+  {
+   "id": "wt014",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **reparar arquivos do sistema** corrompidos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "# no terminal como ADMINISTRADOR\nDISM /Online /Cleanup-Image /RestoreHealth   # repara a imagem do Windows\nsfc /scannow                                 # verifica e corrige arquivos do sistema\nchkdsk C: /f                                 # corrige erros do disco (agenda no reinício)"
+    },
+    {
+     "type": "text",
+     "text": "Ordem recomendada: **DISM** primeiro, depois **sfc**."
+    }
+   ]
+  },
+  {
+   "id": "wt015",
+   "tags": [
+    "ferramentas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **liberar espaço** em disco?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "cleanmgr            # Limpeza de Disco (marque \"Limpar arquivos do sistema\")\n%temp%              # pasta de temporários do usuário (Win+R)"
+    },
+    {
+     "type": "text",
+     "text": "Também: **Configurações → Sistema → Armazenamento** → **Recomendações de limpeza** e **Sensor de Armazenamento** (limpeza automática)."
+    }
+   ]
+  },
+  {
+   "id": "wt016",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **Segurança do Windows** (Defender)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O antivírus e central de segurança integrados: **proteção contra vírus e ameaças**, **firewall**, **controle de aplicativos e navegador (SmartScreen)**, **segurança do dispositivo (TPM, isolamento de núcleo)** e proteção contra **ransomware** (acesso controlado a pastas).\nCom outro antivírus instalado, o Defender se desativa automaticamente."
+    }
+   ]
+  },
+  {
+   "id": "wt017",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **BitLocker**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Criptografia do disco inteiro** (edições Pro e superiores). Se o PC for roubado, os dados ficam ilegíveis sem a chave.\n⚠️ Guarde a **chave de recuperação** (fica na conta Microsoft ou da empresa); sem ela, uma mudança de hardware ou de BIOS pode deixar os dados inacessíveis.\nO Home tem a versão simplificada **Criptografia do dispositivo**."
+    }
+   ]
+  },
+  {
+   "id": "wt018",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas de **segurança** num PC Windows."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Mantenha o **Windows Update** e os drivers em dia\n• Use conta **padrão** no dia a dia e administrador só quando precisar\n• Ative **BitLocker** e o **Windows Hello** (PIN/biometria)\n• Não desative o UAC nem o firewall\n• Backups regulares (Histórico de Arquivos, OneDrive ou disco externo)\n• Cuidado com anexos e programas de fontes desconhecidas"
+    }
+   ]
+  },
+  {
+   "id": "wt019",
+   "tags": [
+    "segurança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como dar **suporte remoto**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Assistência Rápida** (Win + Ctrl + Q): o usuário compartilha a tela por um código — funciona em qualquer edição\n• **Área de Trabalho Remota** (`mstsc`): acessa outro PC; o PC **acessado** precisa ser **Pro** ou superior e ter o recurso ativado"
+    }
+   ]
+  },
+  {
+   "id": "wt020",
+   "tags": [
+    "segurança",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um PC ficou lento de repente. Qual roteiro básico de diagnóstico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Gerenciador de Tarefas**: qual processo usa CPU, memória ou disco?\n2. **Inicialização**: desative programas desnecessários\n3. **Armazenamento**: disco quase cheio? Limpe\n4. **Segurança do Windows**: verificação completa\n5. **Visualizador de Eventos**: erros de disco ou de driver?\n6. **DISM + sfc /scannow**\n7. Atualizações e drivers; saúde do disco (SSD/HD)"
+    }
+   ]
+  }
+ ]
+}
