@@ -1,0 +1,682 @@
+{
+ "id": "livro-psicologia-empresarial",
+ "version": 1,
+ "section": {
+  "name": "Livros",
+  "emoji": "📚",
+  "color": 7
+ },
+ "deck": {
+  "name": "Psicologia Empresarial",
+  "emoji": "💼",
+  "color": 4,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "pe001",
+   "tags": [
+    "o livro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "De que livro são estas notas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "MENEGHETTI, Antonio. *Psicologia empresarial*. São Paulo: Foil, 2013.\nObra de psicologia aplicada à empresa e à liderança: carreira, escolha de colaboradores, comunicação, gestão de problemas, dinheiro e identidade do líder."
+    }
+   ]
+  },
+  {
+   "id": "pe002",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a relação entre a **qualidade do trabalho** e a recompensa do jovem profissional? (p. 25)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quanto mais **qualidade** a pessoa entrega à empresa, maior o retorno que recebe, em todos os sentidos. Pelo trabalho ela conquista **dignidade**, **autonomia** e **liderança** própria."
+    }
+   ]
+  },
+  {
+   "id": "pe003",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que o autor observou nas pessoas que **alcançaram o sucesso**? (p. 25)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que agiram **por conta própria**: “se viraram” com **inteligência e prudência**. Nenhuma delas se tornou rica ou autônoma brigando com o patrão na Justiça ou pelo sindicato; ao contrário, quando podiam, **serviam a vários patrões** ao mesmo tempo."
+    }
+   ]
+  },
+  {
+   "id": "pe004",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **lifelong learning** para o líder? (p. 29)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Aprender a vida toda**. Para liderar num contexto global, não se pode ficar preso (“esclerosado”) a papéis, funções e modos de operar fixos, porque o cenário **muda todos os dias** — nas normas, na tecnologia e na ciência."
+    }
+   ]
+  },
+  {
+   "id": "pe005",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como será o **trabalhador de amanhã**? (p. 36)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cada vez mais um **profissional liberal**, que negocia a própria relação com a empresa de forma **individual**, e não como categoria.\nQuem não tiver **conhecimento e experiência inovadora** será apenas um **prestador de serviço limitado**."
+    }
+   ]
+  },
+  {
+   "id": "pe006",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "**Líder × não líder**: qual a diferença de atitude? (p. 77)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O líder **“conserta a janela”** se a situação lhe convém: sabe **usar** o patrão, a empresa e as circunstâncias a seu favor. O não líder procura **pretexto para brigar** ou para ser demitido."
+    }
+   ]
+  },
+  {
+   "id": "pe007",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que o líder maduro **não é autoritário**? (p. 210)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque ele **precisa que os outros cresçam**: o crescimento da equipe também faz **ele** crescer. O autoritarismo trava os outros e, com isso, trava o próprio líder."
+    }
+   ]
+  },
+  {
+   "id": "pe008",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como não cair nas **armadilhas que o próprio líder constrói**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Nunca se sentir “**chegado**”: sempre há um novo degrau\n• **Nunca parar** de evoluir profissionalmente\n• Não se deixar levar pela **bajulação**\n• Não aceitar **favorecimentos**: conquistar com as próprias mãos\n• Ser **humilde** diante das críticas\n• Não **pisar** nos colaboradores que trabalham com você"
+    }
+   ]
+  },
+  {
+   "id": "pe009",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **batalha pela identidade**? (p. 271)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando o líder **perde a identidade**, perde tudo. Todos os dias ele é provocado e forçado a escolher entre **ser ou não ser** quem é."
+    }
+   ]
+  },
+  {
+   "id": "pe010",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que, ao começar a ter **riqueza**, é prudente se proteger pela **lei**? (p. 271)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque a lei protege contra os **pequenos e os frustrados** que tentam tirar proveito.\nExemplos das notas:\n• **Casamento**: qual o regime de bens?\n• **Sócio**: é uma sociedade de fato? Tem registro na Junta?\n• **Pensão**: tem valor definido? Tem acordo?\n• **Empresa**: tem licença de funcionamento?"
+    }
+   ]
+  },
+  {
+   "id": "pe011",
+   "tags": [
+    "carreira e liderança",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **primavera da vida**? (p. 260)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A vida se afirma onde **alguém vence**, não onde alguém perde. A primavera não está nas **árvores secas**, mas na que **floresce e dá frutos**: quanto mais se produz, mais vital se é."
+    }
+   ]
+  },
+  {
+   "id": "pe012",
+   "tags": [
+    "escolha de colaboradores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **valores** avaliar ao escolher um colaborador (ou sócio)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "As notas trazem estes 7 (o título fala em 8):\n1. **Social**: imagem e histórico (ex.: agressivo, com passado ruim)\n2. **Profissional**: experiência e atitude\n3. **Econômico**: pode de fato contribuir (ex.: tem capital para a sociedade?)\n4. **Biológico**: saúde\n5. **Legal**: não ter problemas com a lei\n6. **Confiança**: constância, vícios, fraquezas\n7. **Potencial**: até onde pode crescer"
+    }
+   ]
+  },
+  {
+   "id": "pe013",
+   "tags": [
+    "escolha de colaboradores",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · “É uma ótima pessoa, mas não tem capital para entrar na sociedade.” Qual valor falha?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **valor econômico**. Como dizem as notas: uma sociedade **não é feita só de boas pessoas** — o sócio precisa poder contribuir de fato."
+    }
+   ]
+  },
+  {
+   "id": "pe014",
+   "tags": [
+    "escolha de colaboradores",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O candidato tem boa vontade, mas bebe demais e é inconstante. Qual valor falha?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **valor de confiança**."
+    }
+   ]
+  },
+  {
+   "id": "pe015",
+   "tags": [
+    "escolha de colaboradores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **valor potencial** de um colaborador?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Saber se a pessoa **pode crescer mais** ou se tem um limite próximo. Ligado à ideia do livro de que **há um tempo para cada coisa** (p. 111): a vida dá a oportunidade, mas é preciso assumi-la, porque depois de certo tempo ela **não volta**."
+    }
+   ]
+  },
+  {
+   "id": "pe016",
+   "tags": [
+    "escolha de colaboradores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **3 capacidades** de um bom colaborador?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Capacidade técnica objetiva**: sabe exercer o ofício ou tem as qualidades para isso\n• **Capacidade de relação**: é pago também para manter **boas relações** — o empresário não pode assumir os problemas psicológicos de relacionamento do funcionário\n• **Ambição de sucesso**: quem quer vencer e serve à empresa pela **própria ambição** tende a trabalhar bem"
+    }
+   ]
+  },
+  {
+   "id": "pe017",
+   "tags": [
+    "escolha de colaboradores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que não se deve perdoar o erro de um funcionário só por ele ser **boa pessoa** ou **parente**? (p. 164)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque o **dinheiro** tem uma lógica implacável: é **responsabilidade inteligente e constante**, e cobra cada erro, sem considerar afetos. Ser coerente com essa inteligência exige verificar e corrigir."
+    }
+   ]
+  },
+  {
+   "id": "pe018",
+   "tags": [
+    "escolha de colaboradores",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a lição da **manutenção dos exércitos** para a empresa? (p. 142)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Até a Primeira Guerra, as batalhas eram vencidas também pela **manutenção dos equipamentos**: canhões e fuzis limpos e revisados todo dia, porque uma chuva ou ferrugem na hora do ataque fazia tudo falhar.\nNa empresa, **meios, estruturas e pessoas** precisam andar juntos: **quanto mais eficiente a máquina, mais eficiente precisa ser a pessoa**."
+    }
+   ]
+  },
+  {
+   "id": "pe019",
+   "tags": [
+    "comunicação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os pilares da **comunicação em público**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Simplicidade**\n• **Eficácia do impacto**\n• **Credibilidade**"
+    }
+   ]
+  },
+  {
+   "id": "pe020",
+   "tags": [
+    "comunicação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **simplicidade** ao falar em público? (p. 113)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não** é esconder o próprio carisma: é **ser você mesmo**, nunca imitar alguém que você não é, e apresentar-se por inteiro, com a **força da humildade**."
+    }
+   ]
+  },
+  {
+   "id": "pe021",
+   "tags": [
+    "sonhos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **critérios para interpretar um sonho**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Natureza causal do símbolo**: não o símbolo em si, mas **o que ele produz** (vaca → produz alimento, gera vida; rato → roedor, destrói)\n2. **Utilidade funcional**: qual o sentido **para a pessoa**, no contexto dela\n3. **Critério semântico**: em que **direção** aponta? Para outra pessoa? Em que local?"
+    }
+   ]
+  },
+  {
+   "id": "pe022",
+   "tags": [
+    "sonhos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Reflexão das suas notas: o critério causal (rato = destrói) vale para todos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A sua crítica: o **contexto pessoal** pode mudar o símbolo. Para um biólogo apaixonado pela genética dos ratos, o rato não teria o mesmo valor. Por isso o critério da **utilidade funcional** (o sentido para aquela pessoa) complementa o causal."
+    }
+   ]
+  },
+  {
+   "id": "pe023",
+   "tags": [
+    "gestão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **essência de uma empresa**? (p. 214)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **capacidade de produzir um serviço**. Não é caridade: a sociedade está cheia de necessidades e procura o especialista certo — o engenheiro, o químico — que resolve a carência de **quem paga** por isso."
+    }
+   ]
+  },
+  {
+   "id": "pe024",
+   "tags": [
+    "gestão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como definir o **core business**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. Definir os **limites** do negócio\n2. Identificar os **clientes mais lucrativos**\n3. Identificar as **competências específicas e estratégicas** (no que você é melhor que os outros)\n4. Identificar os **canais de venda** mais importantes"
+    }
+   ]
+  },
+  {
+   "id": "pe025",
+   "tags": [
+    "gestão",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual destas definições de core business está bem delimitada?\n(a) Quero ser advogado.\n(b) Quero ser advogado e atuar em todas as áreas.\n(c) Quero ser advogado e atuar em direito de família."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**(a)** é um início válido, e **(c)** é a mais bem delimitada: foco numa área.\n**(b)** ✗ — “todas as áreas” não define limite nenhum."
+    }
+   ]
+  },
+  {
+   "id": "pe026",
+   "tags": [
+    "gestão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **up-stream control**? (p. 302)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um método de **perguntar “por quê?” repetidamente**, subindo a corrente até a **causa raiz** do problema (complementado por *quem, quando, como*).\nNão vale só para um setor: deve ser aplicado **em toda a empresa**, em todas as atividades de gestão."
+    }
+   ]
+  },
+  {
+   "id": "pe027",
+   "tags": [
+    "gestão",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Caso prático do up-stream control: colaboradores **pulam a fila** e deixam processos antigos vencerem."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Por quê?** Há meta mínima para comissão\n• **Por quê?** Pular a fila permite escolher os processos **mais fáceis**\n• **Por que é ruim?** Os antigos ficam para trás, a fila congestiona e é injusto com os colegas\n• **Por que a empresa não distribui os processos?** Impossível pelo volume\n• **Por que não fazem os difíceis?** Demoram um pouco mais, mas **não impedem** de bater a meta\n• **Quem?** Nem todos são identificáveis · **Quando?** No expediente · **Como?** A fila é livre"
+    }
+   ]
+  },
+  {
+   "id": "pe028",
+   "tags": [
+    "gestão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as etapas para **resolver um problema** (PDCA, nas notas “PCDA”)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Identificar** o problema — ele é importante?\n2. **Observar** os fatos\n3. **Analisar** com os porquês, até a raiz\n4. **Agir** para eliminar a causa\n(O ciclo **PDCA**: *Plan, Do, Check, Act* — planejar, executar, verificar e agir, e recomeçar.)"
+    }
+   ]
+  },
+  {
+   "id": "pe029",
+   "tags": [
+    "gestão",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · No caso da fila, qual ação elimina a causa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quem mostrar indícios de **pular a fila** passa a trabalhar com uma **cooperativa** específica: assim tem uma **fila única** e precisa fazer **todos os fluxos, sem exceção**."
+    }
+   ]
+  },
+  {
+   "id": "pe030",
+   "tags": [
+    "gestão",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem define a **qualidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **cliente**. A empresa pode ter o seu conceito de qualidade, mas o cliente pode pensar diferente — e é a visão dele que vale."
+    }
+   ]
+  },
+  {
+   "id": "pe031",
+   "tags": [
+    "dinheiro e vida",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a imagem da **árvore e as raízes** sobre o ambiente? (p. 322)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A árvore se transforma de acordo com o **lugar onde fincou as raízes**. Nós também crescemos ou definhamos **conforme o ambiente** em que estamos."
+    }
+   ]
+  },
+  {
+   "id": "pe032",
+   "tags": [
+    "dinheiro e vida",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **intuição** do líder? (p. 343)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Chega como um **flash** que parece não ter ligação com o que se conhece — porque o “conhecido” muitas vezes vem de **informação morta**: gráficos, estatísticas e projeções são opiniões, não a realidade.\nO líder capta o flash, monta a estratégia e **constrói a obra em silêncio**, sem pedir confirmação: a intuição é **autônoma**."
+    }
+   ]
+  },
+  {
+   "id": "pe033",
+   "tags": [
+    "dinheiro e vida",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que a economia exige **lógica fria**, mesmo para fins nobres? (p. 405)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A economia **não tem sentimentos**: é técnica. Pode-se usar o dinheiro para fins **espirituais e de civilidade**, mas para chegar lá é preciso usar a técnica com **lógica e poder**.\nEx.: quem quer abrir um hospital para ver as pessoas bem precisa, **antes**, vencer na lógica do mercado."
+    }
+   ]
+  },
+  {
+   "id": "pe034",
+   "tags": [
+    "dinheiro e vida",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as causas da **autossabotagem** com o dinheiro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Orgulho**: fazer para aparecer, para ficar por cima, para provar que é capaz\n• **Afeto**: a lógica do negócio passa a ser guiada por uma **pessoa**, e não pela técnica"
+    }
+   ]
+  },
+  {
+   "id": "pe035",
+   "tags": [
+    "dinheiro e vida",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **tempo livre**? (p. 428)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Nas **férias**, dedicar-se **plenamente a si mesmo**, ao que é real em você.\nO alerta do autor: é no tempo livre que a pessoa costuma **se perder** — dispersar a vida de modo irresponsável e se reduzir."
+    }
+   ]
+  }
+ ]
+}

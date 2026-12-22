@@ -201,6 +201,15 @@
       "section": "Windows",
       "cards": 24,
       "updated": "2026-12-20"
+    },
+    {
+      "id": "livro-psicologia-empresarial",
+      "version": 1,
+      "file": "inbox/livro-psicologia-empresarial.json",
+      "title": "Psicologia Empresarial",
+      "section": "Livros",
+      "cards": 35,
+      "updated": "2026-12-22"
     }
   ]
 }
