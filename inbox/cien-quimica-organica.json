@@ -1,0 +1,340 @@
+{
+ "id": "cien-quimica-organica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Química Orgânica",
+  "emoji": "🧬",
+  "color": 2,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qo001",
+   "tags": [
+    "carbono e cadeias",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que estuda a **química orgânica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os **compostos do carbono** (exceto alguns, como CO, CO₂ e carbonatos). O carbono é **tetravalente** (faz 4 ligações) e forma **cadeias** longas e estáveis, o que permite milhões de compostos: combustíveis, plásticos, medicamentos e as moléculas da vida."
+    }
+   ]
+  },
+  {
+   "id": "qo002",
+   "tags": [
+    "carbono e cadeias",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se classificam os **carbonos** numa cadeia?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Pelo número de outros carbonos ligados a ele:\n• **Primário**: liga-se a 1 carbono\n• **Secundário**: a 2\n• **Terciário**: a 3\n• **Quaternário**: a 4"
+    }
+   ]
+  },
+  {
+   "id": "qo003",
+   "tags": [
+    "carbono e cadeias",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se classificam as **cadeias carbônicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Aberta (acíclica)** × **fechada (cíclica)**; cíclicas podem ser **aromáticas** (com anel benzênico)\n• **Normal** × **ramificada**\n• **Saturada** (só ligações simples) × **insaturada** (dupla ou tripla entre carbonos)\n• **Homogênea** × **heterogênea** (com heteroátomo — O, N, S — entre carbonos)"
+    }
+   ]
+  },
+  {
+   "id": "qo004",
+   "tags": [
+    "carbono e cadeias",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **hibridização** do carbono em cada tipo de ligação?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **sp³**: 4 ligações simples — geometria **tetraédrica** (109,5°)\n• **sp²**: 1 ligação dupla — **trigonal plana** (120°)\n• **sp**: 1 tripla ou 2 duplas — **linear** (180°)"
+    }
+   ]
+  },
+  {
+   "id": "qo005",
+   "tags": [
+    "nomenclatura e hidrocarbonetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **nomenclatura IUPAC**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Prefixo** (nº de carbonos) + **infixo** (tipo de ligação) + **sufixo** (função)\n• Prefixos: **met** (1), **et** (2), **prop** (3), **but** (4), **pent** (5), **hex** (6), **hept** (7), **oct** (8), **non** (9), **dec** (10)\n• Infixos: **an** (simples), **en** (dupla), **in** (tripla)\n• Sufixo dos hidrocarbonetos: **o**\nEx.: CH₃–CH₂–CH₃ = **prop + an + o = propano**"
+    }
+   ]
+  },
+  {
+   "id": "qo006",
+   "tags": [
+    "nomenclatura e hidrocarbonetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os tipos de **hidrocarbonetos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Compostos só de **C e H**:\n• **Alcanos**: só simples, CₙH₂ₙ₊₂ — metano (gás natural), propano/butano (gás de cozinha)\n• **Alcenos**: uma dupla, CₙH₂ₙ — eteno (amadurece frutas, polietileno)\n• **Alcinos**: uma tripla, CₙH₂ₙ₋₂ — etino/acetileno (maçarico)\n• **Aromáticos**: anel benzênico — benzeno, tolueno"
+    }
+   ]
+  },
+  {
+   "id": "qo007",
+   "tags": [
+    "nomenclatura e hidrocarbonetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dê o nome: (a) CH₃–CH₂–CH₂–CH₃ (b) CH₂=CH–CH₃ (c) CH≡CH"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **butano** (4 C, só simples)\n(b) **propeno** (3 C, uma dupla)\n(c) **etino** (2 C, uma tripla — o acetileno)"
+    }
+   ]
+  },
+  {
+   "id": "qo008",
+   "tags": [
+    "funções orgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **funções oxigenadas** e seus grupos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Álcool**: –OH em carbono saturado → etanol (CH₃CH₂OH); sufixo **-ol**\n• **Fenol**: –OH ligado direto ao anel aromático\n• **Aldeído**: –CHO (na ponta) → metanal (formol); sufixo **-al**\n• **Cetona**: C=O no meio da cadeia → propanona (acetona); sufixo **-ona**\n• **Ácido carboxílico**: –COOH → ácido etanoico (acético, vinagre); **-oico**\n• **Éster**: –COO– → aromas de frutas; **-ato de -ila**\n• **Éter**: C–O–C → éter etílico (anestésico antigo)"
+    }
+   ]
+  },
+  {
+   "id": "qo009",
+   "tags": [
+    "funções orgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **funções nitrogenadas** e os **haletos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Amina**: derivada da amônia, –NH₂ → metilamina (cheiro de peixe)\n• **Amida**: –CONH₂ → ureia; as **proteínas** têm ligações amida (peptídicas)\n• **Nitrocompostos**: –NO₂ → TNT\n• **Haletos orgânicos**: com F, Cl, Br, I → clorofórmio, CFCs (destroem a camada de ozônio)"
+    }
+   ]
+  },
+  {
+   "id": "qo010",
+   "tags": [
+    "funções orgânicas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Identifique a função: (a) CH₃–CO–CH₃ (b) CH₃–COOH (c) CH₃–CH₂–OH (d) CH₃–COO–CH₂–CH₃"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Cetona** — propanona (acetona)\n(b) **Ácido carboxílico** — ácido etanoico (acético)\n(c) **Álcool** — etanol\n(d) **Éster** — etanoato de etila (aroma de frutas, solvente de esmalte)"
+    }
+   ]
+  },
+  {
+   "id": "qo011",
+   "tags": [
+    "isomeria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **isomeria** e quais os tipos de isomeria **plana**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Isômeros**: mesma **fórmula molecular**, estruturas diferentes.\nIsomeria **plana**:\n• **De cadeia**: cadeia diferente (butano × metilpropano)\n• **De posição**: grupo em posição diferente (propan-1-ol × propan-2-ol)\n• **De função**: funções diferentes (etanol × metoximetano, ambos C₂H₆O)\n• **Metameria**: heteroátomo em posição diferente\n• **Tautomeria**: equilíbrio entre duas formas (aldeído ⇌ enol)"
+    }
+   ]
+  },
+  {
+   "id": "qo012",
+   "tags": [
+    "isomeria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é isomeria **geométrica (cis-trans)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ocorre em compostos com **ligação dupla** (ou anel) em que cada carbono da dupla tem **dois ligantes diferentes**.\n• **Cis**: ligantes iguais do **mesmo lado**\n• **Trans**: em **lados opostos**\nEx.: but-2-eno tem cis e trans; but-1-eno **não** tem (um carbono da dupla tem dois H). As gorduras **trans** fazem mal à saúde."
+    }
+   ]
+  },
+  {
+   "id": "qo013",
+   "tags": [
+    "isomeria",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é isomeria **óptica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ocorre em moléculas **assimétricas**, em geral com **carbono quiral** (ligado a **4 grupos diferentes**). Os dois isômeros (**enantiômeros**) são imagens **especulares** não sobreponíveis, como as mãos, e desviam a luz polarizada em sentidos opostos (dextrogiro e levogiro).\nImportância: um enantiômero de um remédio pode curar e o outro ser tóxico (caso da **talidomida**)."
+    }
+   ]
+  },
+  {
+   "id": "qo014",
+   "tags": [
+    "reações e aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os principais tipos de **reações orgânicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Combustão**: com O₂ → CO₂ + H₂O (completa) ou CO e fuligem (incompleta)\n• **Substituição**: troca de um átomo (típica de alcanos e aromáticos)\n• **Adição**: quebra de dupla ou tripla (típica de alcenos — hidrogenação faz margarina)\n• **Eliminação**: forma dupla ligação\n• **Esterificação**: ácido + álcool ⇌ éster + água\n• **Saponificação**: gordura + base → **sabão** + glicerol"
+    }
+   ]
+  },
+  {
+   "id": "qo015",
+   "tags": [
+    "reações e aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **sabão**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A molécula tem uma **cabeça polar** (atraída pela água) e uma **cauda apolar** (atraída pela gordura). Na água, forma **micelas** que envolvem a gordura e permitem que ela seja levada pelo enxágue."
+    }
+   ]
+  },
+  {
+   "id": "qo016",
+   "tags": [
+    "reações e aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **polímeros**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Macromoléculas formadas pela repetição de unidades (**monômeros**).\n• **Adição**: polietileno (sacolas), PVC (canos), poliestireno (isopor), teflon\n• **Condensação**: PET (garrafas), náilon, poliéster\n• **Naturais**: amido, celulose, proteínas, borracha natural"
+    }
+   ]
+  },
+  {
+   "id": "qo017",
+   "tags": [
+    "reações e aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é feito o **refino do petróleo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **destilação fracionada**: o petróleo é aquecido e as frações se separam pelo **ponto de ebulição** — gás (GLP), gasolina, nafta, querosene (aviação), óleo diesel, óleos lubrificantes e, no fundo, asfalto.\nO **craqueamento** quebra moléculas grandes em menores, aumentando a produção de gasolina."
+    }
+   ]
+  }
+ ]
+}

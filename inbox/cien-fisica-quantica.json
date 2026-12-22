@@ -1,0 +1,302 @@
+{
+ "id": "cien-fisica-quantica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Física · Física Quântica",
+  "emoji": "⚛️",
+  "color": 5,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "fq001",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **física quântica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O ramo que descreve o comportamento da matéria e da energia na escala **atômica e subatômica**, onde a física clássica falha. Nela, a energia vem em **pacotes (quanta)**, as partículas se comportam também como **ondas** e os resultados são **probabilísticos**."
+    }
+   ]
+  },
+  {
+   "id": "fq002",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que propôs **Max Planck** em 1900?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Para explicar a radiação de corpo negro, que a energia é emitida em **pacotes discretos (quanta)**: **E = h·f**.\n**h = 6,63 × 10⁻³⁴ J·s** (constante de Planck). Marco de nascimento da física quântica."
+    }
+   ]
+  },
+  {
+   "id": "fq003",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **efeito fotoelétrico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A luz arranca **elétrons** de um metal. A física clássica não explicava por que só funcionava **acima de certa frequência**, não importa a intensidade.\n**Einstein (1905)**: a luz é feita de **fótons** de energia E = h·f; cada fóton precisa ter energia mínima para arrancar um elétron. Rendeu a ele o **Nobel de 1921**.\nAplicações: células solares, sensores de câmeras, portas automáticas."
+    }
+   ]
+  },
+  {
+   "id": "fq004",
+   "tags": [
+    "origens",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a energia de um fóton de luz visível com frequência 5 × 10¹⁴ Hz? (h = 6,63 × 10⁻³⁴ J·s)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "E = h·f = 6,63 × 10⁻³⁴ × 5 × 10¹⁴ ≈ **3,3 × 10⁻¹⁹ J** ≈ **2,1 eV**"
+    }
+   ]
+  },
+  {
+   "id": "fq005",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **dualidade onda-partícula**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Luz e matéria se comportam como **onda** ou como **partícula**, dependendo do experimento. **De Broglie (1924)**: toda partícula tem um comprimento de onda **λ = h/p** (p = m·v).\nPara objetos do dia a dia, λ é minúsculo demais para ser notado; para elétrons, é observável (microscópio eletrônico)."
+    }
+   ]
+  },
+  {
+   "id": "fq006",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que mostra o **experimento da dupla fenda**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Elétrons (ou fótons) enviados **um a um** por duas fendas formam, no conjunto, um **padrão de interferência** — como ondas. Mas, se medimos por qual fenda cada um passa, o padrão **desaparece** e eles se comportam como partículas. A **medição** altera o resultado."
+    }
+   ]
+  },
+  {
+   "id": "fq007",
+   "tags": [
+    "origens",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o **modelo atômico de Bohr** (1913)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Os elétrons ficam em **órbitas (níveis) de energia definidas**, sem emitir energia. Ao **saltar** de um nível mais alto para um mais baixo, **emitem um fóton** com energia exata (ΔE = h·f). Explica os **espectros de linhas** dos elementos (e as cores dos fogos de artifício)."
+    }
+   ]
+  },
+  {
+   "id": "fq008",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz o **princípio da incerteza** de Heisenberg?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É impossível conhecer, ao mesmo tempo e com precisão total, a **posição** e a **quantidade de movimento** de uma partícula: **Δx·Δp ≥ ħ/2**.\nNão é limitação dos instrumentos: é uma propriedade da natureza."
+    }
+   ]
+  },
+  {
+   "id": "fq009",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **função de onda** e a **equação de Schrödinger**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **função de onda (ψ)** descreve o estado quântico de um sistema; a **equação de Schrödinger** (1926) diz como ela evolui no tempo.\nPela interpretação de **Born**, |ψ|² dá a **probabilidade** de encontrar a partícula em cada lugar."
+    }
+   ]
+  },
+  {
+   "id": "fq010",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **superposição**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um sistema quântico pode estar numa **combinação de vários estados ao mesmo tempo** até ser medido; na medição, obtém-se **um** resultado, com certa probabilidade (o “colapso” da função de onda).\nO **gato de Schrödinger** é uma ilustração (crítica) de como isso pareceria absurdo em escala humana."
+    }
+   ]
+  },
+  {
+   "id": "fq011",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **emaranhamento quântico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Duas partículas emaranhadas têm estados **correlacionados**: medir uma determina instantaneamente o resultado da outra, mesmo muito longe. Einstein chamou de “ação fantasmagórica a distância”.\n⚠️ Não permite enviar informação mais rápido que a luz. Experimentos de Aspect, Clauser e Zeilinger (Nobel 2022) confirmaram o fenômeno."
+    }
+   ]
+  },
+  {
+   "id": "fq012",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **tunelamento quântico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma partícula pode **atravessar uma barreira de energia** que, classicamente, não teria energia para superar. Explica o decaimento alfa e a **fusão no Sol**, e é usado no **microscópio de tunelamento** e em memórias flash."
+    }
+   ]
+  },
+  {
+   "id": "fq013",
+   "tags": [
+    "princípios",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **spin** e o **princípio de exclusão de Pauli**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Spin**: uma propriedade quântica intrínseca das partículas (um “momento angular” sem análogo clássico exato); o elétron tem spin **+½ ou −½**.\n**Pauli**: dois elétrons **não podem** ter o mesmo conjunto de números quânticos num átomo — por isso os elétrons se distribuem em camadas, o que explica a **tabela periódica**."
+    }
+   ]
+  },
+  {
+   "id": "fq014",
+   "tags": [
+    "aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais tecnologias dependem da física quântica?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Transistores** e chips (todos os computadores e celulares)\n• **Laser** (leitores, cirurgias, fibra óptica)\n• **LED** e telas\n• **Ressonância magnética** (spin dos núcleos)\n• **Células solares**\n• **Relógios atômicos** (e o GPS)"
+    }
+   ]
+  },
+  {
+   "id": "fq015",
+   "tags": [
+    "aplicações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **computação quântica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Usa **qubits**, que podem estar em **superposição** de 0 e 1 e ficar **emaranhados**. Para certos problemas (simular moléculas, fatorar números, otimização), algoritmos quânticos podem ser muito mais rápidos que os clássicos. O grande desafio é a **decoerência**: os qubits perdem o estado quântico com facilidade."
+    }
+   ]
+  }
+ ]
+}

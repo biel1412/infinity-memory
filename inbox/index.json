@@ -219,6 +219,141 @@
       "section": "Livros",
       "cards": 25,
       "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-mecanica",
+      "version": 1,
+      "file": "inbox/cien-fisica-mecanica.json",
+      "title": "Física · Mecânica",
+      "section": "Ciências Aplicadas",
+      "cards": 23,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-termodinamica",
+      "version": 1,
+      "file": "inbox/cien-fisica-termodinamica.json",
+      "title": "Física · Termodinâmica",
+      "section": "Ciências Aplicadas",
+      "cards": 18,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-ondas",
+      "version": 1,
+      "file": "inbox/cien-fisica-ondas.json",
+      "title": "Física · Ondas e Acústica",
+      "section": "Ciências Aplicadas",
+      "cards": 14,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-optica",
+      "version": 1,
+      "file": "inbox/cien-fisica-optica.json",
+      "title": "Física · Óptica",
+      "section": "Ciências Aplicadas",
+      "cards": 15,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-eletricidade",
+      "version": 1,
+      "file": "inbox/cien-fisica-eletricidade.json",
+      "title": "Física · Eletricidade e Magnetismo",
+      "section": "Ciências Aplicadas",
+      "cards": 21,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-relatividade",
+      "version": 1,
+      "file": "inbox/cien-fisica-relatividade.json",
+      "title": "Física · Relatividade",
+      "section": "Ciências Aplicadas",
+      "cards": 15,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-quantica",
+      "version": 1,
+      "file": "inbox/cien-fisica-quantica.json",
+      "title": "Física · Física Quântica",
+      "section": "Ciências Aplicadas",
+      "cards": 15,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-fisica-nuclear",
+      "version": 1,
+      "file": "inbox/cien-fisica-nuclear.json",
+      "title": "Física · Nuclear e de Partículas",
+      "section": "Ciências Aplicadas",
+      "cards": 16,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-basica",
+      "version": 1,
+      "file": "inbox/cien-quimica-basica.json",
+      "title": "Química Básica",
+      "section": "Ciências Aplicadas",
+      "cards": 21,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-inorganica",
+      "version": 1,
+      "file": "inbox/cien-quimica-inorganica.json",
+      "title": "Química Inorgânica",
+      "section": "Ciências Aplicadas",
+      "cards": 16,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-organica",
+      "version": 1,
+      "file": "inbox/cien-quimica-organica.json",
+      "title": "Química Orgânica",
+      "section": "Ciências Aplicadas",
+      "cards": 17,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-fisico-quimica",
+      "version": 1,
+      "file": "inbox/cien-quimica-fisico-quimica.json",
+      "title": "Físico-Química",
+      "section": "Ciências Aplicadas",
+      "cards": 16,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-analitica",
+      "version": 1,
+      "file": "inbox/cien-quimica-analitica.json",
+      "title": "Química Analítica",
+      "section": "Ciências Aplicadas",
+      "cards": 15,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-quimica-bioquimica",
+      "version": 1,
+      "file": "inbox/cien-quimica-bioquimica.json",
+      "title": "Bioquímica",
+      "section": "Ciências Aplicadas",
+      "cards": 16,
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "cien-biologia-basica",
+      "version": 1,
+      "file": "inbox/cien-biologia-basica.json",
+      "title": "Biologia Básica",
+      "section": "Ciências Aplicadas",
+      "cards": 20,
+      "updated": "2026-12-22"
     }
   ]
 }

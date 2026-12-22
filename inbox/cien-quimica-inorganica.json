@@ -1,0 +1,321 @@
+{
+ "id": "cien-quimica-inorganica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Química Inorgânica",
+  "emoji": "🧂",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qi001",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **ácidos** e **bases** segundo **Arrhenius**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Ácido**: em água, libera **H⁺** (na verdade H₃O⁺) como único cátion — HCl → H⁺ + Cl⁻.\n**Base**: em água, libera **OH⁻** como único ânion — NaOH → Na⁺ + OH⁻.\nÁcidos: sabor azedo, deixam o tornassol vermelho. Bases: sabor amargo, sensação escorregadia, tornassol azul."
+    }
+   ]
+  },
+  {
+   "id": "qi002",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são ácidos e bases segundo **Brønsted-Lowry** e **Lewis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Brønsted-Lowry**: ácido **doa próton (H⁺)**; base **recebe próton**. Forma pares conjugados: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.\n**Lewis**: ácido **recebe par de elétrons**; base **doa par de elétrons** — o conceito mais amplo (vale mesmo sem H⁺)."
+    }
+   ]
+  },
+  {
+   "id": "qi003",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se dá **nome aos ácidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Hidrácidos** (sem oxigênio): ácido + nome + **ídrico** → HCl **clorídrico**, H₂S sulfídrico\n• **Oxiácidos**: terminação **-ico** (mais oxigênio) e **-oso** (menos) → H₂SO₄ **sulfúrico**, H₂SO₃ sulfuroso, HNO₃ **nítrico**, HNO₂ nitroso, H₂CO₃ **carbônico**, H₃PO₄ **fosfórico**"
+    }
+   ]
+  },
+  {
+   "id": "qi004",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais ácidos e bases são comuns no cotidiano?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **HCl**: suco gástrico; ácido muriático (limpeza)\n• **H₂SO₄**: baterias de carro; o mais produzido na indústria\n• **H₂CO₃**: refrigerantes\n• **Ácido acético**: vinagre · **Ácido cítrico**: limão\n• **NaOH** (soda cáustica): sabão e desentupidor\n• **Mg(OH)₂** (leite de magnésia): antiácido\n• **Ca(OH)₂** (cal hidratada): construção\n• **NH₃** (amônia): produtos de limpeza"
+    }
+   ]
+  },
+  {
+   "id": "qi005",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **sais** e a **reação de neutralização**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Sal**: composto iônico formado pelo cátion de uma base e o ânion de um ácido.\n**Neutralização**: **ácido + base → sal + água**\nHCl + NaOH → **NaCl + H₂O**\nNomenclatura: ídrico → **eto**; ico → **ato**; oso → **ito** (H₂SO₄ → sulfato; HCl → cloreto)."
+    }
+   ]
+  },
+  {
+   "id": "qi006",
+   "tags": [
+    "funções inorgânicas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Complete e dê o nome do sal: H₂SO₄ + 2 NaOH → ?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "H₂SO₄ + 2 NaOH → **Na₂SO₄ + 2 H₂O**\nO sal é o **sulfato de sódio** (sulfúr**ico** → sulf**ato**)."
+    }
+   ]
+  },
+  {
+   "id": "qi007",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **óxidos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Compostos binários com **oxigênio** como elemento mais eletronegativo.\n• **Ácidos**: de ametais; com água formam ácidos (CO₂, SO₂, SO₃, NO₂) — causam a **chuva ácida**\n• **Básicos**: de metais; com água formam bases (CaO — cal virgem, Na₂O)\n• **Neutros**: não reagem com água, ácido nem base (CO, NO)\n• **Anfóteros**: reagem com ácidos e bases (ZnO, Al₂O₃)"
+    }
+   ]
+  },
+  {
+   "id": "qi008",
+   "tags": [
+    "funções inorgânicas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se forma a **chuva ácida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A queima de combustíveis fósseis libera **SO₂** e **NOₓ**, que reagem com a água da atmosfera formando **H₂SO₄** e **HNO₃**. Corrói monumentos de mármore (CaCO₃), acidifica rios e solos e danifica florestas.\n(Toda chuva é levemente ácida, pH ~5,6, pelo CO₂; a “ácida” tem pH abaixo disso.)"
+    }
+   ]
+  },
+  {
+   "id": "qi009",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os tipos de **reações inorgânicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Síntese (adição)**: A + B → AB — 2 H₂ + O₂ → 2 H₂O\n• **Decomposição (análise)**: AB → A + B — CaCO₃ → CaO + CO₂\n• **Simples troca (deslocamento)**: A + BC → AC + B — Zn + 2 HCl → ZnCl₂ + H₂\n• **Dupla troca**: AB + CD → AD + CB — AgNO₃ + NaCl → AgCl↓ + NaNO₃"
+    }
+   ]
+  },
+  {
+   "id": "qi010",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando ocorre uma reação de **simples troca** com metais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando o metal isolado é **mais reativo** que o metal do composto. Fila de reatividade (simplificada):\n**K > Na > Ca > Mg > Al > Zn > Fe > H > Cu > Ag > Au**\nEx.: Zn + CuSO₄ → ZnSO₄ + Cu ✔; Cu + ZnSO₄ → não ocorre. Metais antes do H deslocam o hidrogênio dos ácidos."
+    }
+   ]
+  },
+  {
+   "id": "qi011",
+   "tags": [
+    "reações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando ocorre uma reação de **dupla troca**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando se forma pelo menos um produto: **precipitado** (insolúvel), **gás** ou **substância pouco ionizada** (como a água).\nEx.: NaCl + AgNO₃ → **AgCl↓** (precipitado branco) + NaNO₃."
+    }
+   ]
+  },
+  {
+   "id": "qi012",
+   "tags": [
+    "oxirredução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **número de oxidação (nox)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A carga, real ou aparente, de um átomo num composto. Regras:\n• Substância simples: **0**\n• H: **+1** (exceto hidretos metálicos, −1) · O: **−2** (peróxidos, −1)\n• Metais alcalinos +1; alcalino-terrosos +2\n• Soma dos nox num composto = **0**; num íon = carga do íon"
+    }
+   ]
+  },
+  {
+   "id": "qi013",
+   "tags": [
+    "oxirredução",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o nox do enxofre em H₂SO₄? E do manganês em KMnO₄?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "H₂SO₄: 2(+1) + S + 4(−2) = 0 → **S = +6**\nKMnO₄: (+1) + Mn + 4(−2) = 0 → **Mn = +7**"
+    }
+   ]
+  },
+  {
+   "id": "qi014",
+   "tags": [
+    "oxirredução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma reação de **oxirredução**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Há **transferência de elétrons**:\n• **Oxidação**: **perde** elétrons, o nox **aumenta**\n• **Redução**: **ganha** elétrons, o nox **diminui**\n• **Agente redutor**: a espécie que se **oxida**; **agente oxidante**: a que se **reduz**\nExemplos: ferrugem, combustão, pilhas, respiração."
+    }
+   ]
+  },
+  {
+   "id": "qi015",
+   "tags": [
+    "oxirredução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona uma **pilha** (célula galvânica)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Transforma energia **química em elétrica** com uma reação espontânea. Na **pilha de Daniell** (Zn/Cu):\n• **Ânodo** (polo −): onde ocorre a **oxidação** (Zn → Zn²⁺ + 2e⁻) — a placa de zinco **se desgasta**\n• **Cátodo** (polo +): onde ocorre a **redução** (Cu²⁺ + 2e⁻ → Cu) — o cobre **se deposita**\n• Os elétrons vão do ânodo ao cátodo; a **ponte salina** mantém o equilíbrio de cargas"
+    }
+   ]
+  },
+  {
+   "id": "qi016",
+   "tags": [
+    "oxirredução",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **eletrólise**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O inverso da pilha: usa **energia elétrica** para forçar uma reação **não espontânea**.\nUsos: produção de **alumínio**, **cloro** e **soda cáustica**, **galvanoplastia** (cromagem, banhos de ouro), obtenção de hidrogênio a partir da água."
+    }
+   ]
+  }
+ ]
+}

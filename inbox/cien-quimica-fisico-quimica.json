@@ -1,0 +1,321 @@
+{
+ "id": "cien-quimica-fisico-quimica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Físico-Química",
+  "emoji": "⚗️",
+  "color": 0,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qf001",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as formas de expressar **concentração**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Concentração comum**: C = m_soluto / V_solução (**g/L**)\n• **Concentração molar** (molaridade): M = n_soluto / V (**mol/L**)\n• **Título / porcentagem**: massa de soluto ÷ massa da solução\n• **ppm**: partes por milhão (traços de poluentes)"
+    }
+   ]
+  },
+  {
+   "id": "qf002",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dissolvem-se 20 g de NaCl em água até 500 mL de solução. Qual a concentração em g/L e em mol/L? (NaCl = 58,5 g/mol)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "C = 20 g / 0,5 L = **40 g/L**\nM = (20/58,5) mol / 0,5 L ≈ **0,68 mol/L**"
+    }
+   ]
+  },
+  {
+   "id": "qf003",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **diluição**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Acrescentar solvente **não muda a quantidade de soluto**:\n**C₁·V₁ = C₂·V₂**"
+    }
+   ]
+  },
+  {
+   "id": "qf004",
+   "tags": [
+    "soluções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · 100 mL de uma solução 2 mol/L são diluídos até 400 mL. Qual a nova concentração?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "2 × 100 = C₂ × 400 → **C₂ = 0,5 mol/L**"
+    }
+   ]
+  },
+  {
+   "id": "qf005",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **solubilidade** e o que são soluções **saturadas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Solubilidade**: a quantidade máxima de soluto que se dissolve numa quantidade de solvente, a uma temperatura.\n• **Insaturada**: abaixo do limite · **Saturada**: no limite · **Supersaturada**: acima do limite (instável, cristaliza fácil)\nPara a maioria dos sólidos, a solubilidade **aumenta** com a temperatura; para os **gases**, **diminui** (refrigerante quente perde gás)."
+    }
+   ]
+  },
+  {
+   "id": "qf006",
+   "tags": [
+    "soluções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **propriedades coligativas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Dependem só do **número de partículas** de soluto, não da natureza dele:\n• **Tonoscopia**: abaixa a pressão de vapor\n• **Ebulioscopia**: **aumenta** o ponto de ebulição (água com sal ferve acima de 100 °C)\n• **Crioscopia**: **diminui** o ponto de congelamento (sal nas estradas com neve; aditivo do radiador)\n• **Osmose**: solvente passa pela membrana do meio **menos** concentrado para o **mais** concentrado (salada murcha com sal)"
+    }
+   ]
+  },
+  {
+   "id": "qf007",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre reação **exotérmica** e **endotérmica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Exotérmica**: **libera** calor — **ΔH < 0** (combustão, respiração, neutralização).\n**Endotérmica**: **absorve** calor — **ΔH > 0** (fotossíntese, derreter gelo, bolsa de gelo instantânea).\nΔH = H_produtos − H_reagentes (entalpia)."
+    }
+   ]
+  },
+  {
+   "id": "qf008",
+   "tags": [
+    "termoquímica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **lei de Hess**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A variação de entalpia de uma reação **depende só dos estados inicial e final**, não do caminho. Por isso se podem **somar equações** (e seus ΔH) para obter o ΔH de uma reação desejada. Inverter a equação inverte o sinal do ΔH; multiplicar a equação multiplica o ΔH."
+    }
+   ]
+  },
+  {
+   "id": "qf009",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais fatores alteram a **velocidade de uma reação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Temperatura**: mais quente, mais rápido (alimentos na geladeira duram mais)\n• **Concentração** dos reagentes: maior, mais rápido\n• **Superfície de contato**: mais fragmentado, mais rápido (comprimido efervescente moído)\n• **Pressão** (gases)\n• **Catalisador**: acelera **sem ser consumido**, diminuindo a **energia de ativação** (enzimas, catalisador do carro)"
+    }
+   ]
+  },
+  {
+   "id": "qf010",
+   "tags": [
+    "cinética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **energia de ativação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A energia **mínima** que os reagentes precisam ter para a reação começar — a “montanha” a ser vencida. O **catalisador** cria um caminho com montanha **menor**, mas **não muda o ΔH** da reação."
+    }
+   ]
+  },
+  {
+   "id": "qf011",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **equilíbrio químico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Numa reação reversível, o estado em que a **velocidade direta = velocidade inversa**: as concentrações ficam **constantes** (não iguais!). É um equilíbrio **dinâmico**.\nPara aA + bB ⇌ cC + dD: **Kc = [C]ᶜ·[D]ᵈ / [A]ᵃ·[B]ᵇ** (sólidos e líquidos puros não entram)."
+    }
+   ]
+  },
+  {
+   "id": "qf012",
+   "tags": [
+    "equilíbrio",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz o **princípio de Le Chatelier**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se um sistema em equilíbrio é perturbado, ele **se desloca para reduzir a perturbação**:\n• Aumentar um reagente → desloca para os **produtos**\n• Aumentar a **pressão** → para o lado com **menos mols de gás**\n• Aumentar a **temperatura** → favorece o sentido **endotérmico**\n• **Catalisador não desloca** o equilíbrio (só chega mais rápido)"
+    }
+   ]
+  },
+  {
+   "id": "qf013",
+   "tags": [
+    "equilíbrio",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), ΔH < 0. Para produzir mais amônia, aumentar ou diminuir a pressão? E a temperatura?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Aumentar a pressão**: há 4 mols de gás nos reagentes e 2 nos produtos → desloca para a **amônia**.\n**Diminuir a temperatura**: a reação direta é **exotérmica**.\n(Na indústria — processo **Haber-Bosch** — usa-se temperatura intermediária e catalisador, porque frio demais deixa a reação lenta.)"
+    }
+   ]
+  },
+  {
+   "id": "qf014",
+   "tags": [
+    "pH",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **pH**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**pH = −log[H⁺]** — mede a acidez. A 25 °C:\n• **pH < 7**: ácido · **pH = 7**: neutro · **pH > 7**: básico\n• **pH + pOH = 14**\nA escala é **logarítmica**: pH 3 é **10 vezes** mais ácido que pH 4.\nExemplos: suco gástrico ~1–2; limão ~2; café ~5; sangue ~7,4; água sanitária ~12."
+    }
+   ]
+  },
+  {
+   "id": "qf015",
+   "tags": [
+    "pH",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o pH de uma solução com [H⁺] = 10⁻³ mol/L? E com [OH⁻] = 10⁻⁴ mol/L?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "pH = −log 10⁻³ = **3** (ácida)\npOH = 4 → pH = 14 − 4 = **10** (básica)"
+    }
+   ]
+  },
+  {
+   "id": "qf016",
+   "tags": [
+    "pH",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **solução-tampão**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma solução que **resiste a variações de pH** quando se adiciona um pouco de ácido ou base. Formada por um ácido fraco e seu sal (ou base fraca e seu sal). O **sangue** é tamponado (H₂CO₃/HCO₃⁻) e se mantém em pH ~7,4."
+    }
+   ]
+  }
+ ]
+}

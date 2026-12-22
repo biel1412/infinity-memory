@@ -1,0 +1,397 @@
+{
+ "id": "cien-biologia-basica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Biologia Básica",
+  "emoji": "🌱",
+  "color": 3,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "bb001",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **características dos seres vivos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Formados por **células**\n• **Metabolismo** (obtêm e usam energia)\n• **Reprodução** e **hereditariedade** (DNA)\n• **Crescimento** e desenvolvimento\n• Respondem a **estímulos**\n• **Homeostase** (mantêm o equilíbrio interno)\n• **Evoluem**\nOs **vírus** são uma exceção: não têm célula e só se reproduzem dentro de outras células."
+    }
+   ]
+  },
+  {
+   "id": "bb002",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **níveis de organização** da vida?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Átomo → molécula → organela → célula → tecido → órgão → sistema → organismo → população → comunidade → ecossistema → biosfera**"
+    }
+   ]
+  },
+  {
+   "id": "bb003",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que diz a **teoria celular**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. Todos os seres vivos são formados por **células**\n2. A célula é a **unidade básica** da vida\n3. Toda célula vem de **outra célula** preexistente\n(Schleiden, Schwann e Virchow, século XIX.)"
+    }
+   ]
+  },
+  {
+   "id": "bb004",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre célula **procariótica** e **eucariótica**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Procariótica**: **sem núcleo** definido (DNA solto no citoplasma) e sem organelas membranosas — **bactérias e arqueas**.\n**Eucariótica**: **com núcleo** envolto por membrana e organelas — animais, plantas, fungos e protozoários."
+    }
+   ]
+  },
+  {
+   "id": "bb005",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as principais **organelas** e suas funções?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Núcleo**: guarda o DNA, comanda a célula\n• **Mitocôndria**: **respiração celular** (energia, ATP)\n• **Ribossomo**: **síntese de proteínas**\n• **Retículo endoplasmático**: rugoso (proteínas) e liso (lipídios, desintoxicação)\n• **Complexo de Golgi**: modifica, empacota e **exporta** substâncias\n• **Lisossomo**: **digestão** intracelular\n• **Cloroplasto** (plantas): **fotossíntese**\n• **Membrana plasmática**: controla o que entra e sai"
+    }
+   ]
+  },
+  {
+   "id": "bb006",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferenças entre célula **animal** e **vegetal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **vegetal** tem:\n• **Parede celular** de celulose (rigidez)\n• **Cloroplastos** (fotossíntese)\n• **Vacúolo** central grande\nA **animal** tem **centríolos** e não tem parede celular."
+    }
+   ]
+  },
+  {
+   "id": "bb007",
+   "tags": [
+    "vida e célula",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **mitose** e **meiose**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Mitose**: 1 célula → **2 células idênticas**, com o **mesmo número** de cromossomos (2n → 2n). Crescimento, regeneração e reprodução assexuada.\n**Meiose**: 1 célula → **4 células** com **metade** dos cromossomos (2n → n). Forma os **gametas**; o *crossing-over* gera **variabilidade**.\nO ser humano tem **46 cromossomos** (2n); os gametas, **23** (n)."
+    }
+   ]
+  },
+  {
+   "id": "bb008",
+   "tags": [
+    "genética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Conceitos básicos de **genética**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Gene**: trecho do DNA que determina uma característica\n• **Alelos**: versões de um gene (A e a)\n• **Dominante** (A): se manifesta com uma cópia · **Recessivo** (a): só se manifesta em dose dupla (aa)\n• **Homozigoto** (AA ou aa) × **heterozigoto** (Aa)\n• **Genótipo**: os genes · **Fenótipo**: a característica observável (genótipo + ambiente)"
+    }
+   ]
+  },
+  {
+   "id": "bb009",
+   "tags": [
+    "genética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que dizem as **leis de Mendel**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**1ª lei (segregação)**: cada característica é determinada por **um par de fatores** (alelos), que se **separam** na formação dos gametas — cada gameta leva **um** deles.\n**2ª lei (segregação independente)**: genes de características diferentes, em cromossomos diferentes, se distribuem **independentemente**.\nMendel estudou **ervilhas** (1865)."
+    }
+   ]
+  },
+  {
+   "id": "bb010",
+   "tags": [
+    "genética",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Dois pais heterozigotos (Aa × Aa) para uma doença recessiva. Qual a chance de um filho ter a doença? E de ser portador?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cruzamento: **AA**, **Aa**, **Aa**, **aa**\n• Doente (aa): **1/4 = 25%**\n• Portador (Aa): **2/4 = 50%**\n• Proporção fenotípica: **3 normais : 1 afetado**"
+    }
+   ]
+  },
+  {
+   "id": "bb011",
+   "tags": [
+    "genética",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o sistema sanguíneo **ABO** e o fator **Rh**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Alelos **Iᴬ** e **Iᴮ** (codominantes) e **i** (recessivo):\n• **A**: IᴬIᴬ ou Iᴬi · **B**: IᴮIᴮ ou Iᴮi · **AB**: IᴬIᴮ · **O**: ii\n• **O−**: **doador universal** (hemácias sem antígenos A, B e Rh)\n• **AB+**: **receptor universal**"
+    }
+   ]
+  },
+  {
+   "id": "bb012",
+   "tags": [
+    "evolução e classificação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre as ideias de **Lamarck** e **Darwin**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Lamarck**: **uso e desuso** e **herança dos caracteres adquiridos** (a girafa esticou o pescoço e passou isso aos filhos) — ideia **refutada**.\n**Darwin** (A Origem das Espécies, 1859): **seleção natural** — há variação entre os indivíduos; os mais **adaptados ao ambiente** sobrevivem e se reproduzem mais, passando suas características. Hoje, somada à genética: **teoria sintética da evolução**."
+    }
+   ]
+  },
+  {
+   "id": "bb013",
+   "tags": [
+    "evolução e classificação",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Bactérias se tornam resistentes a um antibiótico usado de forma errada. Explique pela seleção natural."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Numa população de bactérias, algumas já têm, **por mutação ao acaso**, genes de resistência. O antibiótico **mata as sensíveis** e as resistentes **sobrevivem e se multiplicam**. Com o tempo, a população fica **resistente**. O antibiótico **não cria** a resistência: ele **seleciona** quem já a tinha."
+    }
+   ]
+  },
+  {
+   "id": "bb014",
+   "tags": [
+    "evolução e classificação",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como os seres vivos são **classificados**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Hierarquia (Lineu): **Domínio → Reino → Filo → Classe → Ordem → Família → Gênero → Espécie**.\n**3 domínios**: **Bacteria**, **Archaea** e **Eukarya**.\nNome científico **binomial**, em itálico: gênero + espécie — *Homo sapiens*, *Panthera onca* (onça-pintada)."
+    }
+   ]
+  },
+  {
+   "id": "bb015",
+   "tags": [
+    "ecologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona uma **cadeia alimentar**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Produtores**: fazem fotossíntese (plantas, algas)\n• **Consumidores** primários (herbívoros), secundários, terciários (carnívoros)\n• **Decompositores**: fungos e bactérias, que reciclam a matéria\nA cada nível trófico, só cerca de **10% da energia** passa adiante — por isso as cadeias são curtas. Várias cadeias interligadas formam uma **teia alimentar**."
+    }
+   ]
+  },
+  {
+   "id": "bb016",
+   "tags": [
+    "ecologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as principais **relações ecológicas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Mutualismo** (+/+, obrigatório): líquen (fungo + alga)\n• **Protocooperação** (+/+, opcional): pássaro-palito e crocodilo\n• **Comensalismo** (+/0): rêmora e tubarão\n• **Parasitismo** (+/−): carrapato e cão\n• **Predação** (+/−): onça e capivara\n• **Competição** (−/−): disputa pelo mesmo recurso"
+    }
+   ]
+  },
+  {
+   "id": "bb017",
+   "tags": [
+    "ecologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **biomas brasileiros**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Amazônia**: a maior floresta tropical, enorme biodiversidade\n• **Cerrado**: savana, “berço das águas”, árvores de galhos tortos\n• **Mata Atlântica**: muito devastada (restam cerca de 12% da cobertura original), alta biodiversidade\n• **Caatinga**: semiárido, exclusivamente brasileira\n• **Pantanal**: a maior planície alagável do mundo\n• **Pampa**: campos do Rio Grande do Sul"
+    }
+   ]
+  },
+  {
+   "id": "bb018",
+   "tags": [
+    "ecologia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **ciclo do carbono**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O CO₂ do ar é fixado pela **fotossíntese**, passa pelas cadeias alimentares e volta à atmosfera pela **respiração**, **decomposição** e **queima** de combustíveis e florestas. A queima de combustíveis fósseis aumenta o CO₂ e intensifica o **efeito estufa**."
+    }
+   ]
+  },
+  {
+   "id": "bb019",
+   "tags": [
+    "corpo humano",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os principais **sistemas do corpo humano**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Digestório**: digere e absorve nutrientes\n• **Respiratório**: trocas gasosas nos alvéolos\n• **Cardiovascular**: coração e vasos transportam sangue, O₂ e nutrientes\n• **Nervoso**: comando e integração (cérebro, medula, nervos)\n• **Endócrino**: hormônios\n• **Urinário**: rins filtram o sangue\n• **Imunológico**: defesa\n• **Locomotor** (esqueleto e músculos) e **reprodutor**"
+    }
+   ]
+  },
+  {
+   "id": "bb020",
+   "tags": [
+    "corpo humano",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **vacina** e **soro**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Vacina**: estimula o corpo a **produzir** os próprios anticorpos e células de memória — imunização **ativa**, demorada e **duradoura**; **prevenção**.\n**Soro**: já traz os **anticorpos prontos** — imunização **passiva**, imediata e **temporária**; **tratamento** (picada de cobra, tétano)."
+    }
+   ]
+  }
+ ]
+}

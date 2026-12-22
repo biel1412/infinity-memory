@@ -1,0 +1,283 @@
+{
+ "id": "cien-fisica-ondas",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Física · Ondas e Acústica",
+  "emoji": "🌊",
+  "color": 1,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "fo001",
+   "tags": [
+    "ondas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **onda**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma perturbação que se propaga transportando **energia**, mas **não matéria**.\n• **Mecânicas**: precisam de um meio (som, ondas na água) — **não** se propagam no vácuo\n• **Eletromagnéticas**: não precisam de meio (luz, rádio, raio X)"
+    }
+   ]
+  },
+  {
+   "id": "fo002",
+   "tags": [
+    "ondas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre onda **transversal** e **longitudinal**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Transversal**: a vibração é **perpendicular** à propagação (corda, luz).\n**Longitudinal**: a vibração é **na mesma direção** da propagação (som no ar: compressões e rarefações).\nSó ondas **transversais** podem ser **polarizadas**."
+    }
+   ]
+  },
+  {
+   "id": "fo003",
+   "tags": [
+    "ondas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as grandezas de uma onda?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Comprimento de onda (λ)**: distância entre duas cristas\n• **Frequência (f)**: oscilações por segundo (Hz)\n• **Período (T)**: T = 1/f\n• **Amplitude**: “altura” da onda, ligada à energia\n• **Velocidade**: **v = λ·f**"
+    }
+   ]
+  },
+  {
+   "id": "fo004",
+   "tags": [
+    "ondas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um som de 340 Hz se propaga no ar a 340 m/s. Qual o comprimento de onda? E um de 20.000 Hz?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "λ = v/f = 340/340 = **1 m**\nλ = 340/20000 = **1,7 cm**"
+    }
+   ]
+  },
+  {
+   "id": "fo005",
+   "tags": [
+    "ondas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **fenômenos ondulatórios**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Reflexão**: a onda bate e volta (eco)\n• **Refração**: muda de meio e de **velocidade** (a **frequência não muda**)\n• **Difração**: contorna obstáculos (ouvimos atrás de um muro)\n• **Interferência**: ondas se somam (construtiva) ou se anulam (destrutiva) — base do fone com cancelamento de ruído\n• **Ressonância**: um corpo vibra com amplitude máxima ao receber a sua frequência natural\n• **Polarização**: só ondas transversais"
+    }
+   ]
+  },
+  {
+   "id": "fo006",
+   "tags": [
+    "ondas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **espectro eletromagnético**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Da **menor** para a **maior frequência** (e energia):\n**ondas de rádio → micro-ondas → infravermelho → luz visível → ultravioleta → raios X → raios gama**\nTodas viajam no vácuo a **c ≈ 3 × 10⁸ m/s**. Na luz visível: vermelho (menor frequência) → violeta (maior)."
+    }
+   ]
+  },
+  {
+   "id": "fo007",
+   "tags": [
+    "acústica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é o **som**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Onda **mecânica longitudinal**. Velocidade: ~**340 m/s no ar**, ~1.500 m/s na água, ~5.000 m/s no aço — mais rápido nos sólidos. **Não** se propaga no vácuo.\nAudição humana: **20 Hz a 20.000 Hz**. Abaixo: **infrassom**; acima: **ultrassom** (usado em exames e por morcegos)."
+    }
+   ]
+  },
+  {
+   "id": "fo008",
+   "tags": [
+    "acústica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **qualidades do som**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Altura**: depende da **frequência** — som **agudo** (alta) ou **grave** (baixa)\n• **Intensidade**: depende da **amplitude** — som **forte** ou **fraco**, medido em **decibéis (dB)**\n• **Timbre**: o “formato” da onda — distingue um violão de um piano tocando a mesma nota\n⚠️ “Abaixe o volume” é mudar a **intensidade**, não a altura."
+    }
+   ]
+  },
+  {
+   "id": "fo009",
+   "tags": [
+    "acústica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a escala de **decibéis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "É **logarítmica**: a cada **+10 dB**, a intensidade fica **10 vezes** maior.\nConversa ~60 dB; trânsito ~80 dB; show ~110 dB; limiar de dor ~120–130 dB. Exposição longa acima de ~85 dB pode causar perda auditiva."
+    }
+   ]
+  },
+  {
+   "id": "fo010",
+   "tags": [
+    "acústica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Você grita diante de um paredão e ouve o eco 2 s depois. A que distância está o paredão? (v = 340 m/s)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O som vai e volta: 2·d = v·t → d = 340 × 2/2 = **340 m**.\nPara haver eco distinto, o som precisa voltar em ≥ 0,1 s → distância mínima de ~**17 m**."
+    }
+   ]
+  },
+  {
+   "id": "fo011",
+   "tags": [
+    "acústica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **efeito Doppler**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A mudança na **frequência percebida** quando a fonte e o observador se movem um em relação ao outro: **aproximando → som mais agudo**; **afastando → mais grave** (a sirene da ambulância).\nNa luz, galáxias que se afastam mostram **desvio para o vermelho** — evidência da expansão do universo."
+    }
+   ]
+  },
+  {
+   "id": "fo012",
+   "tags": [
+    "oscilações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **movimento harmônico simples (MHS)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Oscilação periódica em que a força restauradora é proporcional ao deslocamento.\n• **Massa-mola**: T = 2π·√(m/k)\n• **Pêndulo simples** (pequenas oscilações): **T = 2π·√(L/g)** — o período **não depende da massa** nem da amplitude"
+    }
+   ]
+  },
+  {
+   "id": "fo013",
+   "tags": [
+    "oscilações",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual o período de um pêndulo de 1 m (g = 9,8 m/s²)? E se o fio tiver 4 m?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "T = 2π·√(1/9,8) ≈ **2,01 s**\nCom 4 m, o período **dobra** (√4 = 2): ≈ **4,01 s**."
+    }
+   ]
+  },
+  {
+   "id": "fo014",
+   "tags": [
+    "oscilações",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **ondas estacionárias**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Resultam da interferência de ondas iguais em sentidos opostos (numa corda presa nas pontas). Formam **nós** (pontos parados) e **ventres** (vibração máxima). Numa corda de comprimento L: **λ = 2L/n** — é assim que funcionam as cordas de instrumentos."
+    }
+   ]
+  }
+ ]
+}

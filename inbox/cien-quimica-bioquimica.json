@@ -1,0 +1,321 @@
+{
+ "id": "cien-quimica-bioquimica",
+ "version": 1,
+ "section": {
+  "name": "Ciências Aplicadas",
+  "emoji": "🔬",
+  "color": 1
+ },
+ "deck": {
+  "name": "Bioquímica",
+  "emoji": "🧫",
+  "color": 5,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "qq001",
+   "tags": [
+    "biomoléculas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **biomoléculas** principais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Carboidratos**: energia e estrutura\n• **Lipídios**: reserva de energia, membranas, hormônios\n• **Proteínas**: estrutura, enzimas, transporte, defesa\n• **Ácidos nucleicos** (DNA e RNA): informação genética\nE ainda **água** (~70% do corpo), **sais minerais** e **vitaminas**."
+    }
+   ]
+  },
+  {
+   "id": "qq002",
+   "tags": [
+    "biomoléculas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se classificam os **carboidratos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Monossacarídeos**: glicose (energia das células), frutose, galactose\n• **Dissacarídeos**: sacarose (glicose + frutose — açúcar de mesa), lactose (leite), maltose\n• **Polissacarídeos**: **amido** (reserva das plantas), **glicogênio** (reserva dos animais, no fígado e músculos), **celulose** (parede das plantas — não digerimos, são as fibras), quitina"
+    }
+   ]
+  },
+  {
+   "id": "qq003",
+   "tags": [
+    "biomoléculas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os tipos de **lipídios**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Triglicerídeos**: glicerol + 3 ácidos graxos — gorduras (sólidas, saturadas, de origem animal) e óleos (líquidos, insaturados, vegetais)\n• **Fosfolipídios**: formam a **membrana celular** (cabeça polar, cauda apolar)\n• **Esteroides**: **colesterol** (membranas e hormônios), testosterona, estrogênio\n• **Ceras**"
+    }
+   ]
+  },
+  {
+   "id": "qq004",
+   "tags": [
+    "biomoléculas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como são formadas as **proteínas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por **aminoácidos** (20 tipos) unidos por **ligações peptídicas**. Os **essenciais** precisam vir da alimentação.\nEstruturas:\n• **Primária**: a sequência de aminoácidos\n• **Secundária**: alfa-hélice e folha-beta\n• **Terciária**: o dobramento 3D\n• **Quaternária**: várias cadeias juntas (hemoglobina)"
+    }
+   ]
+  },
+  {
+   "id": "qq005",
+   "tags": [
+    "biomoléculas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **desnaturação** de uma proteína?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A perda da forma 3D (e da função) por **calor**, **pH** extremo, álcool ou metais pesados — a sequência de aminoácidos **continua igual**. Ex.: a clara do ovo cozinhando. Por isso a febre muito alta é perigosa."
+    }
+   ]
+  },
+  {
+   "id": "qq006",
+   "tags": [
+    "enzimas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **enzimas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Proteínas que **catalisam** reações biológicas, **diminuindo a energia de ativação**, sem serem consumidas. São **específicas**: o substrato se encaixa no **sítio ativo** (modelos **chave-fechadura** e **encaixe induzido**).\nNomes terminam em **-ase**: amilase (amido), lipase (gordura), protease (proteína)."
+    }
+   ]
+  },
+  {
+   "id": "qq007",
+   "tags": [
+    "enzimas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais fatores afetam a **atividade enzimática**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Temperatura**: aumenta até um **ótimo** (~37 °C nas humanas); acima disso, desnatura\n• **pH**: cada enzima tem o seu ótimo (pepsina do estômago ~2; amilase da saliva ~7)\n• **Concentração** de substrato e de enzima\n• **Inibidores**: competitivos (disputam o sítio ativo) e não competitivos"
+    }
+   ]
+  },
+  {
+   "id": "qq008",
+   "tags": [
+    "ácidos nucleicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **DNA** e **RNA**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**DNA**: açúcar **desoxirribose**; bases **A, T, C, G**; **fita dupla** em hélice (Watson e Crick, 1953, com dados de Rosalind Franklin); guarda a informação genética no núcleo.\n**RNA**: açúcar **ribose**; bases **A, U, C, G** (uracila no lugar da timina); **fita simples**; atua na síntese de proteínas (RNAm, RNAt, RNAr)."
+    }
+   ]
+  },
+  {
+   "id": "qq009",
+   "tags": [
+    "ácidos nucleicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como as bases se **pareiam**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "No DNA: **A–T** (2 ligações de hidrogênio) e **C–G** (3 ligações).\nNa transcrição para RNA: A → **U**, T → A, C → G, G → C.\nMacete: “**A**gora **T**udo **C**erto **G**ente”."
+    }
+   ]
+  },
+  {
+   "id": "qq010",
+   "tags": [
+    "ácidos nucleicos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Uma fita de DNA tem a sequência ATGCCA. Qual a fita complementar? E o RNAm transcrito a partir dela?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fita complementar de DNA: **TACGGT**\nRNAm transcrito da fita ATGCCA: **UACGGU** (troca T por U)"
+    }
+   ]
+  },
+  {
+   "id": "qq011",
+   "tags": [
+    "ácidos nucleicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **síntese de proteínas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Transcrição** (no núcleo): o DNA serve de molde para o **RNA mensageiro**\n2. **Tradução** (no ribossomo): cada **códon** (3 bases do RNAm) corresponde a um aminoácido, trazido pelo **RNA transportador**\nÉ o **dogma central**: **DNA → RNA → proteína**. O códon **AUG** inicia a tradução."
+    }
+   ]
+  },
+  {
+   "id": "qq012",
+   "tags": [
+    "metabolismo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **ATP**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **adenosina trifosfato**: a “moeda de energia” da célula. Ao perder um fosfato (ATP → ADP + P), libera energia para contração muscular, transporte ativo e síntese de moléculas."
+    }
+   ]
+  },
+  {
+   "id": "qq013",
+   "tags": [
+    "metabolismo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as etapas da **respiração celular**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia\n1. **Glicólise** (citoplasma): glicose → 2 piruvatos, saldo de 2 ATP; não precisa de O₂\n2. **Ciclo de Krebs** (matriz da mitocôndria): libera CO₂ e produz NADH e FADH₂\n3. **Cadeia respiratória** (membrana interna da mitocôndria): usa o **O₂** e produz a maior parte do ATP\nRendimento total: cerca de **30 a 32 ATP** por glicose."
+    }
+   ]
+  },
+  {
+   "id": "qq014",
+   "tags": [
+    "metabolismo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **fermentação**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Obtenção de energia **sem oxigênio**, rendendo só **2 ATP** por glicose (só a glicólise).\n• **Alcoólica** (leveduras): produz **etanol + CO₂** — pão, cerveja, vinho, álcool combustível\n• **Lática** (bactérias e músculos sob esforço intenso): produz **ácido lático** — iogurte, coalhada"
+    }
+   ]
+  },
+  {
+   "id": "qq015",
+   "tags": [
+    "metabolismo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a equação da **fotossíntese** e onde ela ocorre?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂**\nOcorre nos **cloroplastos**, com a **clorofila**.\n• **Fase clara** (tilacoides): usa a luz, **quebra a água** e libera **O₂** (o oxigênio vem da água!), produzindo ATP e NADPH\n• **Fase escura / ciclo de Calvin** (estroma): fixa o **CO₂** e produz a glicose"
+    }
+   ]
+  },
+  {
+   "id": "qq016",
+   "tags": [
+    "metabolismo",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **vitaminas** e como se classificam?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Compostos orgânicos necessários em **pequenas quantidades**, que o corpo não produz o suficiente.\n• **Lipossolúveis** (armazenadas na gordura): **A, D, E, K**\n• **Hidrossolúveis** (eliminadas na urina): **C** e o **complexo B**\nCarências: vitamina C → escorbuto; D → raquitismo; A → cegueira noturna; B12 → anemia."
+    }
+   ]
+  }
+ ]
+}
