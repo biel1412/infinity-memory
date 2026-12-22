@@ -1,0 +1,492 @@
+{
+ "id": "livro-o-principe",
+ "version": 1,
+ "section": {
+  "name": "Livros",
+  "emoji": "📚",
+  "color": 7
+ },
+ "deck": {
+  "name": "O Príncipe",
+  "emoji": "👑",
+  "color": 0,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "mq001",
+   "tags": [
+    "o livro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "De que livro são estas notas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "MAQUIAVEL, Nicolau. *O Príncipe*. São Paulo: Jardim dos Livros, 2007.\nEscrito por volta de **1513** e publicado em **1532**, depois da morte do autor. Dedicado a **Lourenço de Médici**, é um manual de como **conquistar e manter o poder**."
+    }
+   ]
+  },
+  {
+   "id": "mq002",
+   "tags": [
+    "o livro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os conceitos-chave de **virtù** e **fortuna**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Virtù**: a capacidade, energia e habilidade do governante para agir e se impor às circunstâncias.\n**Fortuna**: o acaso, as circunstâncias que o governante não controla.\nPara Maquiavel, o bom príncipe usa a **virtù** para aproveitar e domar a **fortuna**."
+    }
+   ]
+  },
+  {
+   "id": "mq003",
+   "tags": [
+    "o livro",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que Maquiavel é considerado um marco da **ciência política**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque analisa a política **como ela é**, e não como deveria ser: separa a política da moral religiosa e foca no que **funciona** para manter o Estado. Daí o adjetivo “maquiavélico” — que simplifica demais o autor."
+    }
+   ]
+  },
+  {
+   "id": "mq004",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que acontece com quem **ajuda outro a se tornar poderoso**? (p. 46)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Caminha para a **própria ruína**. O poder do outro foi conseguido pela **esperteza** ou pela **força** — e esses dois meios passam a ser vistos com **desconfiança** por quem se tornou poderoso."
+    }
+   ]
+  },
+  {
+   "id": "mq005",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como governar cidades que, antes da conquista, **viviam sob as próprias leis**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Há **3 formas**:\n1. **Destruí-las**\n2. **Ir morar** nelas pessoalmente\n3. Deixá-las viver com as próprias leis, **cobrando tributo** e mantendo um **governo amigo** (de poucos, leais ao conquistador)"
+    }
+   ]
+  },
+  {
+   "id": "mq006",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que, para Maquiavel, a forma mais segura de manter uma cidade livre é **destruí-la**? (p. 54)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque quem deixa livre uma cidade acostumada à liberdade pode esperar ser **destruído por ela**. Os cidadãos sempre terão como bandeira de rebelião a **liberdade** e as **antigas leis**, que não esquecem nem com o tempo nem com os benefícios recebidos."
+    }
+   ]
+  },
+  {
+   "id": "mq007",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que mantém viva a **memória das antigas instituições**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se o Estado não for desfeito e os habitantes não forem dispersos, a lembrança das antigas leis **nunca se apaga** — e, na primeira ocasião, leva a todo tipo de **revolta**."
+    }
+   ]
+  },
+  {
+   "id": "mq008",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual o comentário de **Cristina da Suécia** nesta edição?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Que as nações **acostumadas à monarquia** não conseguem se adaptar a outra forma de governo — o inverso do caso das cidades acostumadas à liberdade."
+    }
+   ]
+  },
+  {
+   "id": "mq009",
+   "tags": [
+    "conquista e poder",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quem foi **Agátocles** e o que ele ilustra?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Exemplo de quem chega ao poder por **meios criminosos**. O siciliano teve vida criminosa e conquistou Siracusa por meios ilegais. Certa manhã, convocou o **senado** para tratar de assuntos importantes e, num sinal combinado, seus soldados **mataram os senadores e os mais ricos** do povo. Depois governou sem oposição.\nPara Maquiavel, assim se conquista **poder**, mas **não glória**."
+    }
+   ]
+  },
+  {
+   "id": "mq010",
+   "tags": [
+    "conquista e poder",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Por que Agátocles conseguiu manter o poder, apesar da crueldade?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por ter usado a crueldade **de uma vez só**, logo no início, para garantir a segurança — e depois **não insistir** nela. Maquiavel distingue a crueldade **bem usada** (rápida, necessária) da **mal usada** (que cresce com o tempo)."
+    }
+   ]
+  },
+  {
+   "id": "mq011",
+   "tags": [
+    "armas e exércitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **fundamentos** de todo principado? (p. 109)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Boas leis e boas armas**. As duas andam juntas: onde há boas armas convém haver boas leis, e vice-versa."
+    }
+   ]
+  },
+  {
+   "id": "mq012",
+   "tags": [
+    "armas e exércitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que a **Itália** se dividiu em vários Estados? (p. 116)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque muitas das grandes cidades **pegaram em armas contra os nobres**, que as tinham oprimido enquanto contavam com o favor do imperador."
+    }
+   ]
+  },
+  {
+   "id": "mq013",
+   "tags": [
+    "armas e exércitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "*Quod nihil sit tam infirmum aut instabile quam fama potentiae non sua vi nixa*"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“Nada é tão **frágil e instável** quanto a fama de um poder que **não se apoia nas próprias forças**.”\nIdeia que Maquiavel tira de **Tácito** (*Anais*, XIII) para defender **exércitos próprios**, em vez de mercenários ou tropas emprestadas."
+    }
+   ]
+  },
+  {
+   "id": "mq014",
+   "tags": [
+    "armas e exércitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a relação entre o príncipe e a **arte da guerra**? (p. 127)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Descuidar** da arte da guerra é o primeiro passo para a **ruína**; **dominá-la** é o caminho para chegar ao poder."
+    }
+   ]
+  },
+  {
+   "id": "mq015",
+   "tags": [
+    "armas e exércitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que o príncipe **desarmado** não é obedecido? (p. 128)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Há uma enorme desproporção entre o **armado** e o **desarmado**: não é lógico que o armado obedeça de bom grado ao desarmado, nem que o desarmado se sinta seguro entre servidores armados. De um lado há **desprezo**; do outro, **desconfiança**."
+    }
+   ]
+  },
+  {
+   "id": "mq016",
+   "tags": [
+    "amado ou temido",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O príncipe deve temer a **fama de cruel**? (p. 143)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**, quando se trata de manter os súditos **unidos e leais**. Um pouco de rigor evita desordens que causariam muito mais mortes e roubos."
+    }
+   ]
+  },
+  {
+   "id": "mq017",
+   "tags": [
+    "amado ou temido",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "*Res dura et regni novitas me talia cogunt / moliri, et late fines custode tueri*"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“A **dura necessidade** e a **novidade do reino** me obrigam a tomar essas medidas e a guardar as fronteiras por toda parte.”\nVersos de **Virgílio** (*Eneida*, I), na voz da rainha **Dido**: o governante **novo** precisa de mais rigor."
+    }
+   ]
+  },
+  {
+   "id": "mq018",
+   "tags": [
+    "amado ou temido",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "É melhor ser **amado ou temido**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O ideal seria **as duas coisas**; como é difícil unir as duas, é **mais seguro ser temido**.\nMotivo: os homens são **ingratos, volúveis, fingidos**, fogem do perigo e são **ávidos por ganho**. Enquanto você os favorece, prometem tudo — sangue, bens, vida, filhos —, desde que a necessidade esteja **longe**. Quando ela chega, **se revoltam**."
+    }
+   ]
+  },
+  {
+   "id": "mq019",
+   "tags": [
+    "amado ou temido",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que o **temor** é um vínculo mais forte que o **amor**? (p. 146)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O amor se baseia numa **obrigação**, que a maldade humana rompe sempre que for conveniente. O temor se baseia no **medo do castigo**, que nunca abandona a pessoa.\n⚠️ Maquiavel ressalva: ser temido, **mas não odiado** — respeitando os **bens** e as **mulheres** dos súditos."
+    }
+   ]
+  },
+  {
+   "id": "mq020",
+   "tags": [
+    "amado ou temido",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que os homens esquecem mais depressa? (p. 146)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A **morte do pai**, mais do que a perda do **patrimônio**. Por isso o príncipe deve, sobretudo, **não tocar nos bens** dos súditos."
+    }
+   ]
+  },
+  {
+   "id": "mq021",
+   "tags": [
+    "amado ou temido",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Um gestor quer ser respeitado pela equipe. Como aplicar a ideia de “temido, mas não odiado” sem ser cruel?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma leitura atual: ser **firme e previsível** nas regras e nas consequências (gera respeito), sem humilhar nem **tirar o que é justo** das pessoas (o que gera ódio). Reflexão: o próprio Maquiavel escreve sobre o **Estado**, não sobre relações de trabalho — o paralelo é uma adaptação."
+    }
+   ]
+  },
+  {
+   "id": "mq022",
+   "tags": [
+    "o príncipe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a imagem da **raposa e do leão**? (p. 152)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O príncipe deve saber usar a sua parte **animal**, tomando como modelo os dois:\n• o **leão** não se defende das **armadilhas**\n• a **raposa** não se defende dos **lobos**\nÉ preciso ser **raposa** para reconhecer as armadilhas e **leão** para assustar os lobos: **astúcia e força**."
+    }
+   ]
+  },
+  {
+   "id": "mq023",
+   "tags": [
+    "o príncipe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **funções** do príncipe para ganhar estima? (p. 193)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Mostrar-se **amante das virtudes**\n• **Honrar** quem se destaca numa arte ou ofício\n• **Incentivar** os cidadãos a exercer tranquilamente as suas atividades — comércio, agricultura e qualquer outra — sem medo de perder o que conquistaram"
+    }
+   ]
+  },
+  {
+   "id": "mq024",
+   "tags": [
+    "o príncipe",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "*Iustum enim est bellum quibus necessarium, et pia arma ubi nulla nisi in armis spes est* (p. 217)"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "“É **justa** a guerra para quem ela é **necessária**, e **sagradas** as armas para quem não tem outra esperança senão nelas.”\nFrase de **Tito Lívio** (*História de Roma*, IX), usada no último capítulo, a exortação para **libertar a Itália** dos estrangeiros."
+    }
+   ]
+  },
+  {
+   "id": "mq025",
+   "tags": [
+    "o príncipe",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Ligue a citação latina ao autor: (a) a fama de um poder sem forças próprias; (b) a dura necessidade do reino novo; (c) a guerra justa por necessidade."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **Tácito**\n(b) **Virgílio** (Eneida, fala de Dido)\n(c) **Tito Lívio**"
+    }
+   ]
+  }
+ ]
+}
