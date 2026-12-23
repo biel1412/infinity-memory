@@ -966,8 +966,8 @@
       <div class="section-head"><h2>Como funciona</h2></div>
       <div class="panel" style="font-size:14px;line-height:1.6;color:var(--muted)">
         O Infinity Memory usa <b style="color:var(--text)">repetição espaçada</b>, o mesmo princípio do Anki. Cada resposta define quando o card volta:
-        <b style="color:var(--red)">Errei</b> repete em minutos, <b style="color:var(--amber)">Difícil</b> volta um pouco antes,
-        <b style="color:var(--green)">Bom</b> aumenta o intervalo e <b style="color:var(--blue)">Fácil</b> aumenta bastante. Estude um pouco todo dia e os intervalos crescem para semanas e meses.
+        <b style="color:var(--red)">Errei</b> volta em <b>5 minutos</b>, <b style="color:var(--amber)">Difícil</b> volta em <b>20 minutos</b>,
+        <b style="color:var(--green)">Bom</b> volta em <b>5 dias</b> e <b style="color:var(--blue)">Fácil</b> em <b>30 dias</b>. Nas revisões seguintes, Bom e Fácil aumentam o intervalo (semanas, meses), e um erro faz o card voltar a ser treinado.
       </div>
       <p class="about">${infinity(60, 30, 'ga')}<br>Infinity Memory · v1.0<br>Instale na tela inicial para usar como app, até offline.</p>`;
   }
