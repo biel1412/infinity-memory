@@ -1,0 +1,602 @@
+{
+ "id": "linguagens-java",
+ "version": 1,
+ "section": {
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
+ },
+ "deck": {
+  "name": "Java",
+  "emoji": "☕",
+  "color": 7,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "jv001",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **Java**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Linguagem **orientada a objetos**, de **tipagem estática e forte**, criada pela Sun (1995), hoje da **Oracle**. O código é compilado para **bytecode**, executado pela **JVM** — “escreva uma vez, rode em qualquer lugar”.\nUsos: sistemas corporativos e bancários, back-end (Spring), Android (junto com Kotlin), big data.\nVersões **LTS** recentes: 17, **21** e 25."
+    }
+   ]
+  },
+  {
+   "id": "jv002",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **JDK**, **JRE** e **JVM**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **JVM**: a máquina virtual que **executa** o bytecode\n• **JRE**: JVM + bibliotecas — o necessário para **rodar** programas\n• **JDK**: JRE + ferramentas de desenvolvimento (`javac`, `jar`, depurador) — o necessário para **programar**"
+    }
+   ]
+  },
+  {
+   "id": "jv003",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a estrutura de um **programa Java**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Olá, mundo!\");\n    }\n}"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "javac Main.java   # compila para Main.class (bytecode)\njava Main         # executa\njava Main.java    # Java 11+: compila e roda direto"
+    },
+    {
+     "type": "text",
+     "text": "O nome do arquivo deve ser igual ao da classe **public**."
+    }
+   ]
+  },
+  {
+   "id": "jv004",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **tipos primitivos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "byte    8 bits      short  16 bits\nint     32 bits     long   64 bits   (10L)\nfloat   32 bits (1.5f)   double 64 bits\nchar    'A' (16 bits, Unicode)\nboolean true / false"
+    },
+    {
+     "type": "text",
+     "text": "**String** não é primitivo: é uma **classe** (imutável). Cada primitivo tem uma classe *wrapper*: Integer, Double, Boolean…"
+    }
+   ]
+  },
+  {
+   "id": "jv005",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int a = 7, b = 2;\nSystem.out.println(a / b);\nSystem.out.println(a / 2.0);\nSystem.out.println(a % b);\nSystem.out.println((double) a / b);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "3\n3.5\n1\n3.5"
+    },
+    {
+     "type": "text",
+     "text": "Divisão entre **int** descarta a parte decimal. Basta um operando ser double para o resultado ser double."
+    }
+   ]
+  },
+  {
+   "id": "jv006",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (Strings)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "String s1 = \"java\";\nString s2 = new String(\"java\");\nSystem.out.println(s1 == s2);\nSystem.out.println(s1.equals(s2));\nSystem.out.println(\"1\" + 2 + 3);\nSystem.out.println(1 + 2 + \"3\");"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "false\ntrue\n123\n33"
+    },
+    {
+     "type": "text",
+     "text": "`==` compara **referências** (se é o mesmo objeto); para comparar **texto**, use `.equals()`. A concatenação é avaliada da esquerda para a direita."
+    }
+   ]
+  },
+  {
+   "id": "jv007",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **var** (Java 10+)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Inferência de tipo para variáveis **locais**: o compilador descobre o tipo. A tipagem continua **estática**."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "var nome = \"Ana\";              // String\nvar lista = new ArrayList<Integer>();\n// nome = 10;  → erro de compilação"
+    }
+   ]
+  },
+  {
+   "id": "jv008",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como escrever **condições** e o **switch moderno**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "if (nota >= 7) { ... } else if (nota >= 5) { ... } else { ... }\n\nString status = nota >= 7 ? \"aprovado\" : \"reprovado\";\n\n// switch expression (Java 14+)\nString dia = switch (n) {\n    case 1, 7 -> \"fim de semana\";\n    case 2, 3, 4, 5, 6 -> \"dia útil\";\n    default -> \"inválido\";\n};"
+    }
+   ]
+  },
+  {
+   "id": "jv009",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as formas de **laço**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "for (int i = 0; i < 5; i++) { }\nfor (String nome : nomes) { }      // for-each\nwhile (cond) { }\ndo { } while (cond);\n// break e continue funcionam em todos"
+    }
+   ]
+  },
+  {
+   "id": "jv010",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar uma **classe** com encapsulamento?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Conta {\n    private String titular;          // atributo privado\n    private double saldo;\n\n    public Conta(String titular) {   // construtor\n        this.titular = titular;\n    }\n\n    public void depositar(double v) {\n        if (v <= 0) throw new IllegalArgumentException(\"Valor inválido\");\n        saldo += v;\n    }\n\n    public double getSaldo() { return saldo; }   // getter\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv011",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **modificadores de acesso**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **public**: acessível de qualquer lugar\n• **protected**: mesmo pacote + subclasses\n• *(nenhum)* (package-private): só o mesmo pacote\n• **private**: só dentro da própria classe\nOutros: **static** (pertence à classe, não ao objeto), **final** (não pode mudar / ser sobrescrito / ser herdado), **abstract**."
+    }
+   ]
+  },
+  {
+   "id": "jv012",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **herança** e o **polimorfismo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public abstract class Animal {\n    public abstract String som();\n}\npublic class Cachorro extends Animal {\n    @Override\n    public String som() { return \"Au\"; }\n}\n\nAnimal a = new Cachorro();   // polimorfismo\na.som();                     // \"Au\""
+    },
+    {
+     "type": "text",
+     "text": "Java tem herança **simples** de classes (um só `extends`), mas uma classe pode **implementar várias interfaces**."
+    }
+   ]
+  },
+  {
+   "id": "jv013",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **classe abstrata** e **interface**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Classe abstrata**: pode ter atributos, construtores e métodos concretos; uma classe herda de **uma só**. Use para “**é um**” com código compartilhado.\n**Interface**: define um **contrato** (o que fazer); pode ter métodos `default` e `static`; uma classe implementa **várias**. Use para “**é capaz de**” (Comparable, Runnable)."
+    }
+   ]
+  },
+  {
+   "id": "jv014",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **records** (Java 16+)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Classes **imutáveis** de dados, que geram construtor, getters, `equals`, `hashCode` e `toString`."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public record Produto(String nome, double preco) { }\n\nvar p = new Produto(\"Café\", 7.5);\np.nome();     // \"Café\" (sem 'get')\nSystem.out.println(p);   // Produto[nome=Café, preco=7.5]"
+    }
+   ]
+  },
+  {
+   "id": "jv015",
+   "tags": [
+    "orientação a objetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (sobrecarga)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Main {\n    static int soma(int a, int b) { return a + b; }\n    static double soma(double a, double b) { return a + b + 0.5; }\n\n    public static void main(String[] args) {\n        System.out.println(soma(1, 2));\n        System.out.println(soma(1.0, 2));\n    }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "3\n3.5"
+    },
+    {
+     "type": "text",
+     "text": "**Sobrecarga**: mesmo nome, parâmetros diferentes; o compilador escolhe pela assinatura. Com um double, vale a segunda versão."
+    }
+   ]
+  },
+  {
+   "id": "jv016",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as principais **coleções**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "List<String> lista = new ArrayList<>();   // ordenada, aceita repetidos\nSet<String> conj = new HashSet<>();       // sem repetidos\nMap<String, Integer> idade = new HashMap<>();  // chave → valor\n\nlista.add(\"Ana\"); lista.get(0); lista.size();\nidade.put(\"Ana\", 30); idade.getOrDefault(\"Bia\", 0);\nfor (var e : idade.entrySet()) { e.getKey(); e.getValue(); }\n\nList<Integer> fixa = List.of(1, 2, 3);   // imutável"
+    },
+    {
+     "type": "text",
+     "text": "Coleções guardam **objetos**: usa-se `Integer`, não `int` (o *autoboxing* converte sozinho)."
+    }
+   ]
+  },
+  {
+   "id": "jv017",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **generics**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Permitem que classes e métodos trabalhem com **tipos parametrizados**, com segurança em tempo de compilação."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Caixa<T> {\n    private T valor;\n    public void guardar(T v) { valor = v; }\n    public T pegar() { return valor; }\n}\nCaixa<String> c = new Caixa<>();"
+    }
+   ]
+  },
+  {
+   "id": "jv018",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **lambdas** e a **Stream API**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "List<String> nomes = List.of(\"Ana\", \"Bruno\", \"Bia\", \"Carlos\");\n\nList<String> comB = nomes.stream()\n    .filter(n -> n.startsWith(\"B\"))\n    .map(String::toUpperCase)        // referência de método\n    .sorted()\n    .toList();                       // [BIA, BRUNO]\n\nint total = pedidos.stream().mapToInt(Pedido::valor).sum();"
+    }
+   ]
+  },
+  {
+   "id": "jv019",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "List<Integer> n = List.of(5, 2, 8, 1, 9);\nint soma = n.stream().filter(x -> x > 2).mapToInt(x -> x * 10).sum();\nSystem.out.println(soma);\nSystem.out.println(n.stream().sorted().map(String::valueOf).collect(Collectors.joining(\"-\")));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "220\n1-2-5-8-9"
+    },
+    {
+     "type": "text",
+     "text": "Filtra 5, 8 e 9 → multiplica por 10 → soma 220."
+    }
+   ]
+  },
+  {
+   "id": "jv020",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como tratar **exceções**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "try {\n    int r = 10 / divisor;\n} catch (ArithmeticException e) {\n    System.out.println(\"Divisão por zero\");\n} catch (Exception e) {\n    System.out.println(\"Erro: \" + e.getMessage());\n} finally {\n    System.out.println(\"sempre roda\");\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv021",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre exceções **checked** e **unchecked**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Checked** (filhas de `Exception`): o compilador **obriga** a tratar (`try/catch`) ou declarar (`throws`) — ex.: `IOException`, `SQLException`.\n**Unchecked** (filhas de `RuntimeException`): não obrigatórias, em geral erros de programação — `NullPointerException`, `IllegalArgumentException`, `ArrayIndexOutOfBoundsException`."
+    }
+   ]
+  },
+  {
+   "id": "jv022",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **try-with-resources**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Fecha automaticamente recursos (arquivos, conexões) que implementam `AutoCloseable`."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "try (var leitor = Files.newBufferedReader(Path.of(\"dados.txt\"))) {\n    String linha;\n    while ((linha = leitor.readLine()) != null) {\n        System.out.println(linha);\n    }\n} // leitor.close() é chamado sozinho"
+    }
+   ]
+  },
+  {
+   "id": "jv023",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como evitar **NullPointerException** com **Optional**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "Optional<Usuario> u = repositorio.buscarPorEmail(email);\n\nString nome = u.map(Usuario::nome).orElse(\"Visitante\");\nu.ifPresent(x -> System.out.println(x.nome()));\nUsuario certo = u.orElseThrow(() -> new IllegalStateException(\"Não achou\"));"
+    }
+   ]
+  },
+  {
+   "id": "jv024",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **Maven** e **Gradle**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ferramentas de **build** e de **dependências**: baixam bibliotecas, compilam, testam e empacotam o projeto.\n• **Maven**: configuração em `pom.xml`; `mvn package`, `mvn test`\n• **Gradle**: `build.gradle` (Groovy ou Kotlin); `gradle build` — padrão no Android"
+    }
+   ]
+  },
+  {
+   "id": "jv025",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Spring Boot**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O framework mais usado para **back-end Java**: cria APIs REST e aplicações web com pouca configuração — servidor embutido, injeção de dependências, acesso a banco (Spring Data JPA), segurança (Spring Security)."
+    }
+   ]
+  },
+  {
+   "id": "jv026",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **memória** em Java?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Stack**: variáveis locais e chamadas de métodos (rápida, por thread)\n• **Heap**: os **objetos** (criados com `new`)\n• **Garbage Collector**: libera automaticamente objetos que não são mais referenciados — não há `free` manual como em C"
+    }
+   ]
+  }
+ ]
+}

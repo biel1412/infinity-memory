@@ -1,0 +1,585 @@
+{
+ "id": "linguagens-git-github",
+ "version": 1,
+ "section": {
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
+ },
+ "deck": {
+  "name": "Git e GitHub",
+  "emoji": "🐙",
+  "color": 5,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "gt001",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **controle de versão** e o que é o **Git**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Controle de versão**: registrar o histórico de mudanças dos arquivos, permitindo voltar a versões antigas, saber quem mudou o quê e trabalhar em equipe sem sobrescrever o trabalho dos outros.\n**Git**: o sistema de controle de versão **distribuído** mais usado, criado por **Linus Torvalds** (2005) — cada pessoa tem uma **cópia completa** do histórico."
+    }
+   ]
+  },
+  {
+   "id": "gt002",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **Git** e **GitHub**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Git**: a **ferramenta** de versionamento, que roda no seu computador.\n**GitHub**: um **serviço na nuvem** que hospeda repositórios Git e acrescenta colaboração: Pull Requests, Issues, Actions (CI/CD), Pages, revisão de código.\nAlternativas: GitLab, Bitbucket, Azure DevOps."
+    }
+   ]
+  },
+  {
+   "id": "gt003",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **3 áreas** do Git?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Working directory**: os arquivos como estão na sua pasta\n2. **Staging area (index)**: o que foi preparado com `git add` para o próximo commit\n3. **Repositório (.git)**: o histórico de **commits**\nFluxo: **editar → `git add` → `git commit` → `git push`**."
+    }
+   ]
+  },
+  {
+   "id": "gt004",
+   "tags": [
+    "conceitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **commit**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma “foto” do projeto num momento, com **autor**, **data**, **mensagem** e um identificador único (**hash** SHA, como `a1b2c3d`). Cada commit aponta para o anterior, formando o histórico.\nBoas mensagens: no imperativo, curtas e claras — “Corrige cálculo do frete”, e não “mudanças”."
+    }
+   ]
+  },
+  {
+   "id": "gt005",
+   "tags": [
+    "comandos básicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **configurar** o Git pela primeira vez?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git config --global user.name \"Seu Nome\"\ngit config --global user.email \"voce@email.com\"\ngit config --global init.defaultBranch main\ngit config --list"
+    }
+   ]
+  },
+  {
+   "id": "gt006",
+   "tags": [
+    "comandos básicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **criar** ou **clonar** um repositório?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git init                           # transforma a pasta atual em repositório\ngit clone https://github.com/usuario/projeto.git\ngit clone <url> outra-pasta        # clona com outro nome"
+    }
+   ]
+  },
+  {
+   "id": "gt007",
+   "tags": [
+    "comandos básicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos do **dia a dia**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git status                 # o que mudou\ngit add arquivo.txt        # prepara um arquivo\ngit add .                  # prepara tudo\ngit commit -m \"Mensagem\"   # registra\ngit push                   # envia para o remoto\ngit pull                   # traz e integra as mudanças do remoto\ngit log --oneline --graph  # histórico resumido"
+    }
+   ]
+  },
+  {
+   "id": "gt008",
+   "tags": [
+    "comandos básicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ver **diferenças** e o **histórico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git diff                   # mudanças ainda não preparadas\ngit diff --staged          # o que vai no próximo commit\ngit log -p arquivo.txt     # histórico com alterações de um arquivo\ngit log --author=\"Ana\" --since=\"2 weeks ago\"\ngit show a1b2c3d           # detalhes de um commit\ngit blame arquivo.txt      # quem alterou cada linha"
+    }
+   ]
+  },
+  {
+   "id": "gt009",
+   "tags": [
+    "comandos básicos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve o **.gitignore**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Lista arquivos e pastas que o Git deve **ignorar**: dependências, arquivos gerados e, principalmente, **segredos**."
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "node_modules/\nbin/\nobj/\n.venv/\n*.log\n.env\n.DS_Store"
+    }
+   ]
+  },
+  {
+   "id": "gt010",
+   "tags": [
+    "branches",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **branch** e como usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma **linha de desenvolvimento independente**: permite criar uma funcionalidade sem mexer na versão principal (`main`)."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git branch                    # lista\ngit switch -c nova-tela       # cria e muda (antigo: git checkout -b)\ngit switch main               # volta para a main\ngit branch -d nova-tela       # apaga (já integrada)\ngit push -u origin nova-tela  # envia a branch e passa a rastreá-la"
+    }
+   ]
+  },
+  {
+   "id": "gt011",
+   "tags": [
+    "branches",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **juntar** branches com **merge**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git switch main\ngit pull\ngit merge nova-tela"
+    },
+    {
+     "type": "text",
+     "text": "Se as duas branches mexeram nas **mesmas linhas**, ocorre um **conflito**."
+    }
+   ]
+  },
+  {
+   "id": "gt012",
+   "tags": [
+    "branches",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como resolver um **conflito de merge**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O Git marca o trecho no arquivo:"
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "<<<<<<< HEAD\npreco = 10\n=======\npreco = 12\n>>>>>>> nova-tela"
+    },
+    {
+     "type": "text",
+     "text": "1. Edite o arquivo deixando a versão correta (e apague as marcas)\n2. `git add arquivo`\n3. `git commit` (ou `git merge --continue`)\nPara desistir: `git merge --abort`."
+    }
+   ]
+  },
+  {
+   "id": "gt013",
+   "tags": [
+    "branches",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **merge** e **rebase**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Merge**: une as branches criando um **commit de merge**; preserva o histórico exatamente como aconteceu.\n**Rebase** (`git rebase main`): **reaplica** os seus commits em cima da main, deixando o histórico **linear**.\n⚠️ Regra de ouro: **não faça rebase de commits que já foram enviados** e que outras pessoas usam — ele reescreve o histórico."
+    }
+   ]
+  },
+  {
+   "id": "gt014",
+   "tags": [
+    "remotos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **repositórios remotos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git remote -v                         # lista os remotos\ngit remote add origin https://github.com/usuario/projeto.git\ngit push -u origin main               # 1º envio, liga a main local à remota\ngit fetch                             # baixa sem integrar\ngit pull --rebase                     # baixa e reaplica seus commits por cima"
+    }
+   ]
+  },
+  {
+   "id": "gt015",
+   "tags": [
+    "remotos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **git fetch** e **git pull**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**fetch**: só **baixa** as novidades do remoto (atualiza `origin/main`), sem mexer nos seus arquivos — seguro para olhar antes.\n**pull**: **fetch + merge** (ou rebase) — baixa e já integra na sua branch."
+    }
+   ]
+  },
+  {
+   "id": "gt016",
+   "tags": [
+    "remotos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Ao dar `git push`, aparece “rejected — the remote contains work that you do not have locally”. O que fazer?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Alguém enviou commits antes de você. Traga-os primeiro:\n`git pull --rebase` (ou `git pull`), resolva eventuais conflitos e depois `git push`.\n⚠️ Não use `git push --force` numa branch compartilhada: apagaria o trabalho dos outros."
+    }
+   ]
+  },
+  {
+   "id": "gt017",
+   "tags": [
+    "desfazer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **desfazer** mudanças ainda não commitadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git restore arquivo.txt          # descarta alterações no arquivo\ngit restore --staged arquivo.txt # tira do staging (mantém a alteração)\ngit stash                        # guarda as mudanças temporariamente\ngit stash pop                    # traz de volta\ngit clean -n                     # mostra arquivos não rastreados (−f apaga)"
+    }
+   ]
+  },
+  {
+   "id": "gt018",
+   "tags": [
+    "desfazer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como corrigir o **último commit**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git commit --amend -m \"Mensagem corrigida\"\ngit add esquecido.txt && git commit --amend --no-edit   # inclui arquivo esquecido"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ Só faça isso se o commit **ainda não foi enviado** (o amend cria um commit novo)."
+    }
+   ]
+  },
+  {
+   "id": "gt019",
+   "tags": [
+    "desfazer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **revert** e **reset**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git revert a1b2c3d        # cria um NOVO commit que desfaz o a1b2c3d (seguro, já publicado)\ngit reset --soft HEAD~1   # desfaz o último commit, mantém as mudanças preparadas\ngit reset --mixed HEAD~1  # (padrão) desfaz e mantém as mudanças nos arquivos\ngit reset --hard HEAD~1   # desfaz e APAGA as mudanças — cuidado!"
+    },
+    {
+     "type": "text",
+     "text": "Em commits já enviados para o remoto, prefira **revert**."
+    }
+   ]
+  },
+  {
+   "id": "gt020",
+   "tags": [
+    "desfazer",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como recuperar algo que parecia **perdido**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git reflog                 # histórico de onde o HEAD esteve (até após reset --hard)\ngit switch -c resgate a1b2c3d   # cria uma branch no commit recuperado"
+    },
+    {
+     "type": "text",
+     "text": "O **reflog** é local e guarda as referências por cerca de 90 dias."
+    }
+   ]
+  },
+  {
+   "id": "gt021",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **Pull Request (PR)**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um pedido para **integrar** as mudanças de uma branch em outra (geralmente na `main`), com espaço para **revisão de código**, comentários, aprovação e execução de testes automáticos antes do merge.\nFluxo típico: branch → commits → push → **abrir PR** → revisão → ajustes → **merge** → apagar a branch."
+    }
+   ]
+  },
+  {
+   "id": "gt022",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **fork**, **issue** e **README**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Fork**: sua cópia de um repositório de outra pessoa, para propor mudanças via PR (comum em código aberto)\n• **Issue**: registro de bug, tarefa ou sugestão, com discussão e etiquetas\n• **README.md**: a página de apresentação do repositório (em Markdown)\nOutros: **Releases** (versões publicadas), **Projects** (quadros de tarefas), **Pages** (sites estáticos — como este app!)."
+    }
+   ]
+  },
+  {
+   "id": "gt023",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **GitHub Actions**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A ferramenta de **CI/CD** do GitHub: roda **workflows** automaticamente (testes, build, deploy) em eventos como push e PR. Os arquivos ficam em `.github/workflows/`."
+    },
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "name: Testes\non: [push, pull_request]\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-node@v4\n        with: { node-version: 22 }\n      - run: npm ci\n      - run: npm test"
+    }
+   ]
+  },
+  {
+   "id": "gt024",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como se autenticar no GitHub pelo terminal?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "A senha da conta **não funciona** para `git push` por HTTPS. Use:\n• **Token de acesso pessoal (PAT)** no lugar da senha, ou\n• **Chave SSH**: `ssh-keygen -t ed25519`, cadastre a chave pública em *Settings → SSH keys* e use a URL `git@github.com:usuario/repo.git`, ou\n• **GitHub CLI**: `gh auth login`"
+    }
+   ]
+  },
+  {
+   "id": "gt025",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **tags** e versionamento semântico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "git tag -a v1.2.0 -m \"Versão 1.2.0\"\ngit push origin v1.2.0\ngit tag                    # lista"
+    },
+    {
+     "type": "text",
+     "text": "Padrão **MAJOR.MINOR.PATCH**: MAJOR para mudanças incompatíveis, MINOR para novidades compatíveis, PATCH para correções."
+    }
+   ]
+  },
+  {
+   "id": "gt026",
+   "tags": [
+    "github",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **boas práticas** com Git?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Commits **pequenos** e com **um propósito** cada\n• Mensagens claras, no imperativo\n• Uma **branch por funcionalidade** e PRs para revisão\n• `git pull` antes de começar a trabalhar\n• **Nunca** commitar senhas, chaves ou `.env` (se acontecer, troque a credencial: ela fica no histórico)\n• Não usar `push --force` em branches compartilhadas (se precisar, `--force-with-lease`)"
+    }
+   ]
+  },
+  {
+   "id": "gt027",
+   "tags": [
+    "github",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Você commitou um arquivo `.env` com a senha do banco e já deu push. Apagar o arquivo resolve?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Não**: a senha continua no **histórico** do Git, visível para quem tiver acesso ao repositório.\n1. **Troque a senha/credencial imediatamente** (o mais importante)\n2. Remova o arquivo, adicione `.env` ao `.gitignore` e faça commit\n3. Se necessário, limpe o histórico com `git filter-repo` ou o BFG — e todos precisarão clonar de novo"
+    }
+   ]
+  }
+ ]
+}

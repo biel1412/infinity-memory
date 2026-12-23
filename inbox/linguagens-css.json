@@ -1,0 +1,435 @@
+{
+ "id": "linguagens-css",
+ "version": 1,
+ "section": {
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
+ },
+ "deck": {
+  "name": "CSS",
+  "emoji": "🎨",
+  "color": 6,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "css001",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **CSS**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Cascading Style Sheets**: a linguagem que define a **aparência** das páginas — cores, fontes, espaçamentos, layout, animações. Separa o visual do conteúdo (HTML)."
+    }
+   ]
+  },
+  {
+   "id": "css002",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as formas de **aplicar CSS**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<!-- 1. Arquivo externo (recomendado) -->\n<link rel=\"stylesheet\" href=\"estilo.css\">\n\n<!-- 2. Interno -->\n<style> p { color: gray; } </style>\n\n<!-- 3. Inline (evite) -->\n<p style=\"color: red\">Texto</p>"
+    }
+   ]
+  },
+  {
+   "id": "css003",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **sintaxe** de uma regra CSS?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "seletor {\n  propriedade: valor;\n  propriedade: valor;\n}\n\nh1 { color: #4F46E5; font-size: 2rem; }\n/* comentário */"
+    }
+   ]
+  },
+  {
+   "id": "css004",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os principais **seletores**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "p            { }   /* tipo (tag) */\n.botao       { }   /* classe */\n#topo        { }   /* id */\n*            { }   /* todos */\nnav a        { }   /* descendente: a dentro de nav */\nul > li      { }   /* filho direto */\nh2 + p       { }   /* irmão logo depois */\na[target=\"_blank\"] { }   /* atributo */\nh1, h2       { }   /* agrupamento */"
+    }
+   ]
+  },
+  {
+   "id": "css005",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **pseudo-classes** e **pseudo-elementos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "a:hover            { }   /* mouse em cima */\ninput:focus        { }   /* com foco */\nbutton:disabled    { }\nli:first-child     { }\nli:nth-child(2n)   { }   /* pares */\ninput:invalid      { }\n:not(.ativo)       { }\n\np::first-line      { }\n.obrigatorio::after { content: \" *\"; color: red; }\n::selection        { background: yellow; }"
+    }
+   ]
+  },
+  {
+   "id": "css006",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **especificidade**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando várias regras se aplicam, vence a mais **específica**:\n**inline** > **#id** > **.classe / :pseudo-classe / [atributo]** > **tag**\nEx.: `#menu a` (1 id + 1 tag) vence `.menu a` (1 classe + 1 tag).\nEm empate, vence a que vem **por último** (a “cascata”). `!important` passa por cima de tudo — evite."
+    }
+   ]
+  },
+  {
+   "id": "css007",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual cor o parágrafo terá?"
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<p class=\"aviso\" id=\"msg\">Oi</p>"
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "p      { color: black; }\n#msg   { color: blue; }\n.aviso { color: red; }"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Azul**: o seletor de **id** (#msg) é mais específico que a classe e a tag, mesmo vindo antes."
+    }
+   ]
+  },
+  {
+   "id": "css008",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **herança** no CSS?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Algumas propriedades passam dos pais para os filhos — principalmente as de **texto**: `color`, `font-family`, `font-size`, `line-height`. As de **caixa** (`margin`, `padding`, `border`, `background`) **não** são herdadas.\nValores especiais: `inherit`, `initial`, `unset`."
+    }
+   ]
+  },
+  {
+   "id": "css009",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **box model**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Todo elemento é uma caixa: **conteúdo** → **padding** (espaço interno) → **border** → **margin** (espaço externo)."
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "*, *::before, *::after { box-sizing: border-box; }\n/* com border-box, a largura inclui padding e borda:\n   width: 200px = 200px no total — muito mais previsível */\n\n.card {\n  padding: 16px 24px;          /* vertical horizontal */\n  margin: 0 auto;              /* centraliza bloco com largura */\n  border: 1px solid #ddd;\n  border-radius: 12px;\n}"
+    }
+   ]
+  },
+  {
+   "id": "css010",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **unidades** de medida usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **px**: fixa\n• **rem**: relativa à fonte da **raiz** (16px por padrão) — ótima para fontes e espaçamentos\n• **em**: relativa à fonte do **próprio elemento**\n• **%**: relativa ao pai\n• **vw / vh**: % da largura/altura da tela (`100dvh` é mais confiável no celular)\n• **fr**: fração do espaço livre no Grid\n• `clamp(1rem, 2.5vw, 2rem)`: valor fluido com mínimo e máximo"
+    }
+   ]
+  },
+  {
+   "id": "css011",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como definir **cores**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "color: red;\ncolor: #4F46E5;                 /* hexadecimal */\ncolor: rgb(79 70 229);\ncolor: rgb(79 70 229 / 50%);   /* com transparência */\ncolor: hsl(243 75% 59%);        /* matiz, saturação, luminosidade */\nbackground: linear-gradient(135deg, #4F46E5, #06B6D4);"
+    }
+   ]
+  },
+  {
+   "id": "css012",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **variáveis CSS** (custom properties)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ":root {\n  --cor-primaria: #4F46E5;\n  --raio: 12px;\n}\n.botao {\n  background: var(--cor-primaria);\n  border-radius: var(--raio);\n}\n@media (prefers-color-scheme: dark) {\n  :root { --cor-primaria: #818CF8; }   /* tema escuro */\n}"
+    }
+   ]
+  },
+  {
+   "id": "css013",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que serve a propriedade **display**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **block**: ocupa a linha toda\n• **inline**: no fluxo do texto (ignora width/height)\n• **inline-block**: na linha, mas aceita width/height\n• **flex**: layout flexível em **uma dimensão**\n• **grid**: layout em **duas dimensões**\n• **none**: some (e não ocupa espaço)"
+    }
+   ]
+  },
+  {
+   "id": "css014",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **Flexbox**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".container {\n  display: flex;\n  flex-direction: row;          /* ou column */\n  justify-content: space-between; /* eixo principal */\n  align-items: center;          /* eixo cruzado */\n  gap: 16px;\n  flex-wrap: wrap;              /* quebra linha */\n}\n.item { flex: 1; }              /* divide o espaço igualmente */"
+    },
+    {
+     "type": "text",
+     "text": "Centralizar algo: `display: flex; justify-content: center; align-items: center;`"
+    }
+   ]
+  },
+  {
+   "id": "css015",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **CSS Grid**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".galeria {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}\n/* responsivo sem media query: */\n.cards {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n}\n.destaque { grid-column: span 2; }"
+    }
+   ]
+  },
+  {
+   "id": "css016",
+   "tags": [
+    "layout",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Quando usar Flexbox e quando usar Grid?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Flexbox**: alinhar itens numa **linha ou coluna** — menus, barras de botões, centralizar um item.\n**Grid**: layouts em **linhas e colunas ao mesmo tempo** — galerias, painéis, a estrutura da página.\nÉ comum usar os dois juntos: Grid na estrutura e Flex dentro dos componentes."
+    }
+   ]
+  },
+  {
+   "id": "css017",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **position**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **static**: padrão, no fluxo\n• **relative**: desloca a partir da posição normal; serve de **referência** para filhos absolutos\n• **absolute**: sai do fluxo e se posiciona em relação ao ancestral **posicionado** mais próximo\n• **fixed**: em relação à **tela** (fica parado ao rolar)\n• **sticky**: normal até rolar, depois “gruda” (cabeçalho de tabela)\nUsa `top/right/bottom/left` e `z-index` para a sobreposição."
+    }
+   ]
+  },
+  {
+   "id": "css018",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer um site **responsivo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "/* mobile first: estilo base para celular */\n.menu { flex-direction: column; }\n\n@media (min-width: 768px) {      /* tablet ou maior */\n  .menu { flex-direction: row; }\n}\n@media (min-width: 1200px) { ... }\n\nimg { max-width: 100%; height: auto; }"
+    },
+    {
+     "type": "text",
+     "text": "Não esqueça a meta `viewport` no HTML."
+    }
+   ]
+  },
+  {
+   "id": "css019",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer **transições** e **animações**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".botao { transition: transform .2s ease, background .2s; }\n.botao:hover { transform: scale(1.05); }\n\n@keyframes pulsar {\n  from { opacity: 1; }\n  to   { opacity: .4; }\n}\n.carregando { animation: pulsar 1s ease-in-out infinite alternate; }\n\n@media (prefers-reduced-motion: reduce) {\n  * { animation: none !important; transition: none !important; }\n}"
+    },
+    {
+     "type": "text",
+     "text": "Anime de preferência `transform` e `opacity`: são as mais leves para o navegador."
+    }
+   ]
+  },
+  {
+   "id": "css020",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Propriedades de **texto e fontes** mais usadas."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "body {\n  font-family: \"Inter\", system-ui, sans-serif;\n  font-size: 1rem;\n  line-height: 1.6;\n  color: #1f2937;\n}\nh1 { font-weight: 700; letter-spacing: -0.02em; }\n.centro { text-align: center; }\n.cortado { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }"
+    }
+   ]
+  }
+ ]
+}

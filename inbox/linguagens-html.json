@@ -1,0 +1,419 @@
+{
+ "id": "linguagens-html",
+ "version": 1,
+ "section": {
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
+ },
+ "deck": {
+  "name": "HTML",
+  "emoji": "🟧",
+  "color": 7,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "ht001",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **HTML**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**HyperText Markup Language**: a linguagem de **marcação** que define a **estrutura e o conteúdo** das páginas web. Não é linguagem de programação.\nA página usa três camadas: **HTML** (estrutura), **CSS** (aparência) e **JavaScript** (comportamento)."
+    }
+   ]
+  },
+  {
+   "id": "ht002",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a **estrutura básica** de um documento HTML?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<!DOCTYPE html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Minha página</title>\n  <link rel=\"stylesheet\" href=\"estilo.css\">\n</head>\n<body>\n  <h1>Olá!</h1>\n  <script src=\"app.js\" defer></script>\n</body>\n</html>"
+    },
+    {
+     "type": "text",
+     "text": "O `<head>` traz informações **sobre** a página; o `<body>`, o conteúdo **visível**. A meta `viewport` é essencial para o celular."
+    }
+   ]
+  },
+  {
+   "id": "ht003",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é a anatomia de uma **tag**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<a href=\"https://site.com\" target=\"_blank\">Visite</a>\n<!-- tag de abertura, atributos, conteúdo, tag de fechamento -->\n\n<img src=\"foto.jpg\" alt=\"Descrição\">   <!-- elemento vazio: sem fechamento -->"
+    },
+    {
+     "type": "text",
+     "text": "**Atributos** ficam na abertura (`nome=\"valor\"`). Comentários: `<!-- ... -->`."
+    }
+   ]
+  },
+  {
+   "id": "ht004",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as tags de **texto** mais usadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<h1>…<h6>       títulos (só um h1 por página, de preferência)\n<p>             parágrafo\n<strong>        importância (negrito)\n<em>            ênfase (itálico)\n<br>            quebra de linha\n<hr>            separação temática\n<blockquote>    citação\n<code>, <pre>   código\n<span>          trecho sem significado (para estilizar)"
+    }
+   ]
+  },
+  {
+   "id": "ht005",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **listas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<ul>              <!-- não ordenada -->\n  <li>Arroz</li>\n  <li>Feijão</li>\n</ul>\n\n<ol start=\"3\">    <!-- ordenada -->\n  <li>Passo 3</li>\n</ol>\n\n<dl>              <!-- definição -->\n  <dt>HTML</dt><dd>Linguagem de marcação</dd>\n</dl>"
+    }
+   ]
+  },
+  {
+   "id": "ht006",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **links**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<a href=\"sobre.html\">Sobre</a>                 <!-- relativo -->\n<a href=\"https://site.com\" target=\"_blank\" rel=\"noopener\">Externo</a>\n<a href=\"#contato\">Ir para Contato</a>          <!-- âncora: id=\"contato\" -->\n<a href=\"mailto:ana@email.com\">E-mail</a>\n<a href=\"tel:+5511999999999\">Ligar</a>\n<a href=\"arquivo.pdf\" download>Baixar PDF</a>"
+    }
+   ]
+  },
+  {
+   "id": "ht007",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como inserir **imagens** corretamente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<img src=\"gato.jpg\" alt=\"Gato laranja dormindo no sofá\"\n     width=\"600\" height=\"400\" loading=\"lazy\">\n\n<figure>\n  <img src=\"grafico.png\" alt=\"Vendas subindo 20% em 2026\">\n  <figcaption>Vendas de 2026</figcaption>\n</figure>"
+    },
+    {
+     "type": "text",
+     "text": "O **alt** é obrigatório para acessibilidade (leitores de tela) e aparece se a imagem não carregar. `width`/`height` evitam que a página “pule” ao carregar; `loading=\"lazy\"` adia imagens fora da tela."
+    }
+   ]
+  },
+  {
+   "id": "ht008",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como inserir **áudio, vídeo e iframes**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<video src=\"aula.mp4\" controls width=\"640\" poster=\"capa.jpg\"></video>\n<audio src=\"musica.mp3\" controls></audio>\n\n<picture>   <!-- imagem responsiva por formato/tamanho -->\n  <source srcset=\"foto.webp\" type=\"image/webp\">\n  <img src=\"foto.jpg\" alt=\"...\">\n</picture>\n\n<iframe src=\"https://www.youtube.com/embed/ID\" title=\"Vídeo\"></iframe>"
+    }
+   ]
+  },
+  {
+   "id": "ht009",
+   "tags": [
+    "semântica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **HTML semântico**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Usar a tag que descreve o **significado** do conteúdo, e não só `<div>` para tudo. Melhora **acessibilidade**, **SEO** e a leitura do código."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<header>   cabeçalho da página ou seção\n<nav>      menu de navegação\n<main>     conteúdo principal (um por página)\n<article>  conteúdo independente (post, notícia)\n<section>  seção temática com título\n<aside>    conteúdo lateral, relacionado\n<footer>   rodapé"
+    }
+   ]
+  },
+  {
+   "id": "ht010",
+   "tags": [
+    "semântica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre elementos **block** e **inline**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Block** (`div`, `p`, `h1`, `section`, `ul`): ocupam a **linha inteira** e começam em nova linha.\n**Inline** (`span`, `a`, `strong`, `img`): ocupam só o **necessário** e ficam na mesma linha do texto.\nO CSS pode mudar isso com `display`."
+    }
+   ]
+  },
+  {
+   "id": "ht011",
+   "tags": [
+    "semântica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **id** e **class**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**id**: identificador **único** na página (`id=\"topo\"`) — para âncoras e JavaScript.\n**class**: pode se repetir e um elemento pode ter várias (`class=\"botao primario\"`) — para estilizar com CSS."
+    }
+   ]
+  },
+  {
+   "id": "ht012",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como montar uma **tabela**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<table>\n  <caption>Notas</caption>\n  <thead>\n    <tr><th scope=\"col\">Aluno</th><th scope=\"col\">Nota</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Ana</td><td>9</td></tr>\n    <tr><td colspan=\"2\">Média: 9</td></tr>\n  </tbody>\n</table>"
+    },
+    {
+     "type": "text",
+     "text": "Tabelas são para **dados**, não para montar o layout da página."
+    }
+   ]
+  },
+  {
+   "id": "ht013",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como montar um **formulário**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<form action=\"/cadastro\" method=\"post\">\n  <label for=\"nome\">Nome</label>\n  <input id=\"nome\" name=\"nome\" required>\n\n  <label for=\"email\">E-mail</label>\n  <input id=\"email\" name=\"email\" type=\"email\" placeholder=\"voce@email.com\">\n\n  <button type=\"submit\">Enviar</button>\n</form>"
+    },
+    {
+     "type": "text",
+     "text": "O `for` do **label** liga ao `id` do campo (clicar no texto foca o campo). O **name** é a chave enviada ao servidor."
+    }
+   ]
+  },
+  {
+   "id": "ht014",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **tipos de input** existem?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "text  email  password  number  tel  url  search\ndate  time  datetime-local  month  color  range\ncheckbox  radio  file  hidden  submit"
+    },
+    {
+     "type": "text",
+     "text": "Em celulares, `email`, `tel` e `number` abrem o **teclado certo**."
+    }
+   ]
+  },
+  {
+   "id": "ht015",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Outros campos e **validações** nativas."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<select name=\"uf\"><option value=\"SP\">São Paulo</option></select>\n<textarea name=\"msg\" rows=\"4\"></textarea>\n\n<input type=\"radio\" name=\"plano\" value=\"basico\" checked> Básico\n<input type=\"checkbox\" name=\"aceito\" required> Aceito os termos\n\n<input name=\"cep\" pattern=\"\\d{5}-\\d{3}\" title=\"00000-000\">\n<input type=\"number\" min=\"1\" max=\"10\" step=\"1\">\n<input minlength=\"8\" maxlength=\"30\" autocomplete=\"new-password\" type=\"password\">"
+    }
+   ]
+  },
+  {
+   "id": "ht016",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como deixar o HTML **acessível**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **alt** em todas as imagens (vazio `alt=\"\"` se for decorativa)\n• **label** para cada campo de formulário\n• Hierarquia correta de títulos (h1 → h2 → h3)\n• Tags **semânticas** e `<button>` para ações (não `<div onclick>`)\n• Contraste de cores suficiente\n• `lang=\"pt-BR\"` no `<html>`\n• Atributos **ARIA** só quando o HTML nativo não resolver"
+    }
+   ]
+  },
+  {
+   "id": "ht017",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais metatags ajudam no **SEO** e no compartilhamento?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<title>Curso de HTML — Escola X</title>\n<meta name=\"description\" content=\"Aprenda HTML do zero.\">\n<link rel=\"icon\" href=\"favicon.ico\">\n<link rel=\"canonical\" href=\"https://site.com/curso\">\n<!-- Open Graph: prévia no WhatsApp, LinkedIn etc. -->\n<meta property=\"og:title\" content=\"Curso de HTML\">\n<meta property=\"og:image\" content=\"https://site.com/capa.jpg\">"
+    }
+   ]
+  },
+  {
+   "id": "ht018",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre `<script>`, `async` e `defer`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• `<script>` comum: **bloqueia** a leitura do HTML até baixar e executar\n• **async**: baixa em paralelo e executa **assim que chegar** (ordem não garantida) — bom para scripts independentes, como analytics\n• **defer**: baixa em paralelo e executa **depois do HTML pronto**, na ordem — o ideal para o script da página\n(Scripts `type=\"module\"` já são *defer* por padrão.)"
+    }
+   ]
+  },
+  {
+   "id": "ht019",
+   "tags": [
+    "boas práticas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que há de errado neste código?\n`<div onclick=\"enviar()\">Enviar</div>`\n`<img src=\"logo.png\">`"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Ação em **div**: não recebe foco do teclado nem é anunciada como botão → use `<button type=\"button\" onclick=\"enviar()\">Enviar</button>`\n• Imagem sem **alt** → `<img src=\"logo.png\" alt=\"Logo da Empresa X\">`"
+    }
+   ]
+  }
+ ]
+}

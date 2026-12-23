@@ -1,0 +1,418 @@
+{
+ "id": "linguagens-nodejs",
+ "version": 1,
+ "section": {
+  "name": "Linguagens",
+  "emoji": "🧑‍💻",
+  "color": 0
+ },
+ "deck": {
+  "name": "Node.js",
+  "emoji": "🟩",
+  "color": 3,
+  "ttsLang": "pt-BR"
+ },
+ "cards": [
+  {
+   "id": "nd001",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **Node.js**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um **ambiente de execução de JavaScript fora do navegador**, construído sobre o motor **V8** do Chrome. Permite usar JS no **servidor**, em scripts e ferramentas de linha de comando.\nModelo **não bloqueante**, orientado a **eventos** e com uma única thread principal: excelente para muitas conexões de E/S (APIs, chats, tempo real).\nVersões **LTS** (pares): 20, **22**, 24."
+    }
+   ]
+  },
+  {
+   "id": "nd002",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferenças entre JavaScript no **navegador** e no **Node**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Navegador**: tem `window`, `document` (DOM), `localStorage`; roda num ambiente isolado.\n**Node**: não tem DOM; tem acesso a **arquivos**, **rede**, **processos** e variáveis de ambiente, com módulos como `fs`, `http`, `path`, `os`. O objeto global é `globalThis` (ou `global`)."
+    }
+   ]
+  },
+  {
+   "id": "nd003",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como rodar código **Node**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "node                 # REPL interativo\nnode app.js          # executa um arquivo\nnode --watch app.js  # reinicia ao salvar (Node 18+)\nnode -v              # versão"
+    }
+   ]
+  },
+  {
+   "id": "nd004",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **npm** e o **package.json**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O **npm** é o gerenciador de pacotes do Node; o **package.json** descreve o projeto: nome, versão, scripts e dependências."
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "npm init -y                 # cria o package.json\nnpm install express         # dependência (vai para node_modules)\nnpm install -D nodemon      # dependência só de desenvolvimento\nnpm uninstall express\nnpm run dev                 # roda um script do package.json\nnpx create-vite meu-app     # executa um pacote sem instalar globalmente"
+    }
+   ]
+  },
+  {
+   "id": "nd005",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Qual a função do **package-lock.json** e da pasta **node_modules**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **node_modules**: onde ficam os pacotes instalados — **nunca** vai para o Git (coloque no `.gitignore`); recria-se com `npm install`\n• **package-lock.json**: trava as **versões exatas** de toda a árvore de dependências, para todos instalarem igual — **deve** ir para o Git\n• Em servidores e CI, use `npm ci` (instala exatamente o que está no lock)"
+    }
+   ]
+  },
+  {
+   "id": "nd006",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que significam `^1.2.3` e `~1.2.3` no package.json?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Versionamento semântico **MAJOR.MINOR.PATCH**:\n• `^1.2.3`: aceita atualizações **minor e patch** (1.x.x, até antes do 2.0.0)\n• `~1.2.3`: aceita só **patch** (1.2.x)\n• `1.2.3`: versão exata\nMAJOR = mudança incompatível; MINOR = nova função compatível; PATCH = correção."
+    }
+   ]
+  },
+  {
+   "id": "nd007",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **CommonJS** e **ES Modules**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// CommonJS (padrão antigo do Node)\nconst fs = require(\"fs\");\nmodule.exports = { soma };\n\n// ES Modules (padrão moderno) — use \"type\": \"module\" no package.json ou .mjs\nimport fs from \"node:fs\";\nexport function soma(a, b) { return a + b; }"
+    },
+    {
+     "type": "text",
+     "text": "O prefixo `node:` deixa claro que é um módulo **nativo**."
+    }
+   ]
+  },
+  {
+   "id": "nd008",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ler e gravar **arquivos** (fs)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { readFile, writeFile, mkdir } from \"node:fs/promises\";\n\nconst texto = await readFile(\"dados.txt\", \"utf8\");\nawait writeFile(\"saida.json\", JSON.stringify({ ok: true }, null, 2));\nawait mkdir(\"logs\", { recursive: true });"
+    },
+    {
+     "type": "text",
+     "text": "Prefira as versões **assíncronas** (`fs/promises`) num servidor: as síncronas (`readFileSync`) **bloqueiam** todas as requisições enquanto rodam."
+    }
+   ]
+  },
+  {
+   "id": "nd009",
+   "tags": [
+    "módulos nativos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import path from \"node:path\";\nconsole.log(path.join(\"/projetos\", \"app\", \"../src\", \"index.js\"));\nconsole.log(path.extname(\"relatorio.final.pdf\"));\nconsole.log(path.basename(\"/a/b/foto.png\", \".png\"));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "/projetos/src/index.js\n.pdf\nfoto"
+    },
+    {
+     "type": "text",
+     "text": "Use o módulo **path** para montar caminhos: ele resolve `..` e usa o separador certo em cada sistema."
+    }
+   ]
+  },
+  {
+   "id": "nd010",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar um **servidor HTTP** sem frameworks?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import http from \"node:http\";\n\nconst servidor = http.createServer((req, res) => {\n  if (req.url === \"/api/ping\") {\n    res.writeHead(200, { \"Content-Type\": \"application/json\" });\n    return res.end(JSON.stringify({ ok: true }));\n  }\n  res.writeHead(404).end(\"Não encontrado\");\n});\n\nservidor.listen(3000, () => console.log(\"http://localhost:3000\"));"
+    }
+   ]
+  },
+  {
+   "id": "nd011",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **variáveis de ambiente**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const porta = process.env.PORT ?? 3000;\nconst chave = process.env.API_KEY;   // nunca escreva segredos no código"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "PORT=8080 node app.js\nnode --env-file=.env app.js   # Node 20.6+: lê o arquivo .env"
+    },
+    {
+     "type": "text",
+     "text": "O arquivo `.env` com segredos **não** vai para o Git."
+    }
+   ]
+  },
+  {
+   "id": "nd012",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que mais o objeto **process** oferece?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "process.argv          // argumentos: node app.js arq.txt → [..., 'arq.txt']\nprocess.cwd()         // pasta atual\nprocess.exit(1)       // encerra com código de erro\nprocess.on(\"SIGINT\", () => { /* Ctrl+C: fechar conexões */ });\nprocess.memoryUsage()"
+    }
+   ]
+  },
+  {
+   "id": "nd013",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **EventEmitter** e **streams**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**EventEmitter**: base do modelo de eventos (`.on`, `.emit`).\n**Streams**: processam dados **em pedaços**, sem carregar tudo na memória — ideais para arquivos grandes e respostas HTTP."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { createReadStream } from \"node:fs\";\nimport { pipeline } from \"node:stream/promises\";\nimport { createGzip } from \"node:zlib\";\nimport { createWriteStream } from \"node:fs\";\n\nawait pipeline(createReadStream(\"log.txt\"), createGzip(), createWriteStream(\"log.txt.gz\"));"
+    }
+   ]
+  },
+  {
+   "id": "nd014",
+   "tags": [
+    "módulos nativos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (ordem no event loop do Node)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { readFile } from \"node:fs\";\n\nreadFile(process.argv[1], () => {   // dentro de um callback de E/S\n  setTimeout(() => console.log(\"timeout\"), 0);\n  setImmediate(() => console.log(\"immediate\"));\n  Promise.resolve().then(() => console.log(\"promise\"));\n  process.nextTick(() => console.log(\"nextTick\"));\n  console.log(\"callback\");\n});\nconsole.log(\"síncrono\");"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "síncrono\ncallback\nnextTick\npromise\nimmediate\ntimeout"
+    },
+    {
+     "type": "text",
+     "text": "O síncrono roda antes do callback do arquivo. Dentro do callback: primeiro o código dele, depois `process.nextTick`, depois as Promises (microtarefas). Por fim as fases do event loop: depois de uma E/S, a fase *check* (`setImmediate`) vem **antes** dos timers (`setTimeout`)."
+    }
+   ]
+  },
+  {
+   "id": "nd015",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar uma **API com Express**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import express from \"express\";\nconst app = express();\napp.use(express.json());               // lê corpo JSON\n\nconst tarefas = [];\napp.get(\"/tarefas\", (req, res) => res.json(tarefas));\napp.post(\"/tarefas\", (req, res) => {\n  const t = { id: Date.now(), titulo: req.body.titulo };\n  tarefas.push(t);\n  res.status(201).json(t);\n});\napp.get(\"/tarefas/:id\", (req, res) => {\n  const t = tarefas.find(x => x.id == req.params.id);\n  t ? res.json(t) : res.sendStatus(404);\n});\napp.listen(3000);"
+    }
+   ]
+  },
+  {
+   "id": "nd016",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **middleware** no Express?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma função que roda **entre a requisição e a resposta**, com acesso a `req`, `res` e `next`. Usado para logs, autenticação, CORS, validação e tratamento de erros."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "app.use((req, res, next) => {\n  console.log(req.method, req.url);\n  next();                     // passa adiante\n});\n\nfunction autenticar(req, res, next) {\n  if (!req.headers.authorization) return res.status(401).json({ erro: \"Sem token\" });\n  next();\n}\napp.get(\"/privado\", autenticar, (req, res) => res.json({ ok: true }));\n\napp.use((err, req, res, next) => res.status(500).json({ erro: err.message }));  // erros"
+    }
+   ]
+  },
+  {
+   "id": "nd017",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais os **métodos HTTP** e códigos de status principais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Métodos (REST)**: **GET** (ler), **POST** (criar), **PUT** (substituir), **PATCH** (alterar parte), **DELETE** (apagar).\n**Status**: **200** OK · **201** criado · **204** sem conteúdo · **400** requisição inválida · **401** não autenticado · **403** sem permissão · **404** não encontrado · **409** conflito · **500** erro no servidor"
+    }
+   ]
+  },
+  {
+   "id": "nd018",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas de **segurança** numa API Node."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Segredos em **variáveis de ambiente**, nunca no código\n• **Validar** todas as entradas (zod, joi)\n• Senhas com **hash** (bcrypt ou argon2), nunca em texto\n• Consultas ao banco **parametrizadas** (evita SQL injection)\n• **helmet** (cabeçalhos de segurança), **CORS** restrito e **rate limit**\n• Manter dependências atualizadas: `npm audit`, `npm outdated`"
+    }
+   ]
+  }
+ ]
+}
