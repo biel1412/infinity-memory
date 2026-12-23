@@ -1,6 +1,6 @@
 {
  "id": "linguagens-python",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -260,6 +260,182 @@
    ]
   },
   {
+   "id": "py068",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam os **operadores** em Python?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "# aritméticos:  +  -  *  /  //  %  **\n# comparação:   ==  !=  <  >  <=  >=\n# lógicos:      and  or  not\n# pertencimento: in  not in\n# identidade:   is  is not   (use is só com None, True, False)\n\nx = 5\nx += 2      # 7\nx **= 2     # 49\n1 < x < 100  # comparações encadeadas: True"
+    }
+   ]
+  },
+  {
+   "id": "py069",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (and / or devolvem valores)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "print(0 or \"padrão\")\nprint(\"a\" and \"b\")\nprint(None or [] or \"fim\")\nprint(not [])"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "padrão\nb\nfim\nTrue"
+    },
+    {
+     "type": "text",
+     "text": "`or` devolve o primeiro valor **truthy** (ou o último); `and` devolve o primeiro **falsy** (ou o último). Lista vazia é falsy."
+    }
+   ]
+  },
+  {
+   "id": "py070",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (int, float e arredondamento)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "print(int(\"42\") + int(3.99))\nprint(round(2.5), round(3.5), round(2.675, 2))\nprint(10 / 4, 10 // 4, -10 // 4)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "45\n2 4 2.67\n2.5 2 -3"
+    },
+    {
+     "type": "text",
+     "text": "`int()` corta a parte decimal. `round` usa o **arredondamento bancário** (para o par mais próximo: 2.5 → 2, 3.5 → 4), e 2.675 é na verdade 2.67499… em binário."
+    }
+   ]
+  },
+  {
+   "id": "py071",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **Decimal** para dinheiro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from decimal import Decimal, ROUND_HALF_UP\n\nprint(0.1 + 0.2)                      # 0.30000000000000004\nprint(Decimal(\"0.1\") + Decimal(\"0.2\"))  # 0.3  (crie a partir de string!)\n\nvalor = Decimal(\"19.995\").quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP)\n# Decimal('20.00')"
+    }
+   ]
+  },
+  {
+   "id": "py072",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (mutável × imutável)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def adiciona(lista, n):\n    lista.append(n)\n    n += 1\n\nnums = [1]\nvalor = 10\nadiciona(nums, valor)\nprint(nums, valor)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[1, 10] 10"
+    },
+    {
+     "type": "text",
+     "text": "A função recebe **referências**: alterar a lista (mutável) afeta quem chamou; o `n += 1` cria um novo int (imutável) só dentro da função."
+    }
+   ]
+  },
+  {
+   "id": "py073",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **formatar números** com f-strings?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "v = 1234567.891\nf\"{v:.2f}\"        # '1234567.89'\nf\"{v:,.2f}\"       # '1,234,567.89'\nf\"{v:,.2f}\".replace(\",\", \"X\").replace(\".\", \",\").replace(\"X\", \".\")   # '1.234.567,89'\nf\"{0.256:.1%}\"    # '25.6%'\nf\"{42:05d}\"       # '00042'\nf\"{255:x}\"  f\"{5:b}\"   # 'ff'  '101'\nf\"{'ok':^10}\"     # '    ok    ' (centralizado)"
+    }
+   ]
+  },
+  {
+   "id": "py074",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "itens = [(\"Café\", 7.5), (\"Bolo de cenoura\", 12)]\nfor nome, preco in itens:\n    print(f\"{nome:<16}R$ {preco:>6.2f}\")"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Café            R$   7.50\nBolo de cenoura R$  12.00"
+    },
+    {
+     "type": "text",
+     "text": "`<16` alinha à esquerda em 16 caracteres; `>6.2f` alinha à direita com 2 decimais — ótimo para montar tabelas no terminal."
+    }
+   ]
+  },
+  {
    "id": "py011",
    "tags": [
     "controle de fluxo",
@@ -397,6 +573,84 @@
    ]
   },
   {
+   "id": "py075",
+   "tags": [
+    "controle de fluxo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (match com padrões)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def classificar(cmd):\n    match cmd.split():\n        case [\"ir\", direcao]:\n            return f\"indo para {direcao}\"\n        case [\"pegar\", *itens] if itens:\n            return f\"pegou {len(itens)} itens\"\n        case [\"sair\"]:\n            return \"tchau\"\n        case _:\n            return \"comando inválido\"\n\nfor c in [\"ir norte\", \"pegar faca corda\", \"sair\", \"dançar\"]:\n    print(classificar(c))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "indo para norte\npegou 2 itens\ntchau\ncomando inválido"
+    },
+    {
+     "type": "text",
+     "text": "O `match` desmonta a lista e captura partes em variáveis — muito mais que um simples switch."
+    }
+   ]
+  },
+  {
+   "id": "py076",
+   "tags": [
+    "controle de fluxo",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo: validar entrada com **while** até dar certo."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "while True:\n    texto = input(\"Idade: \")\n    try:\n        idade = int(texto)\n        if idade < 0:\n            raise ValueError\n        break                       # entrada válida: sai do laço\n    except ValueError:\n        print(\"Digite um número inteiro positivo.\")\nprint(f\"Você tem {idade} anos\")"
+    }
+   ]
+  },
+  {
+   "id": "py077",
+   "tags": [
+    "controle de fluxo",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (FizzBuzz)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "saida = [\"Fizz\" * (i % 3 == 0) + \"Buzz\" * (i % 5 == 0) or str(i)\n         for i in range(1, 16)]\nprint(\" \".join(saida))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz"
+    },
+    {
+     "type": "text",
+     "text": "Truque: `\"Fizz\" * True` = \"Fizz\" e `* False` = \"\". Se as duas forem vazias, o `or` devolve o número."
+    }
+   ]
+  },
+  {
    "id": "py017",
    "tags": [
     "strings",
@@ -495,6 +749,104 @@
     {
      "type": "text",
      "text": "Strings são **imutáveis**: para “mudar”, crie uma nova string."
+    }
+   ]
+  },
+  {
+   "id": "py078",
+   "tags": [
+    "strings",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **verificar** o conteúdo de strings?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "\"123\".isdigit()      # True\n\"abc\".isalpha()      # True\n\"abc123\".isalnum()   # True\n\"   \".isspace()      # True\n\"Olá\".islower()      # False\n\"relatorio.pdf\".endswith((\".pdf\", \".docx\"))   # aceita tupla\n\"python\" in \"eu uso python\"    # True\n\"banana\".count(\"an\")  # 2"
+    }
+   ]
+  },
+  {
+   "id": "py079",
+   "tags": [
+    "strings",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (split e join)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "linha = \"  Ana ; 30 ;  Rio  \"\npartes = [p.strip() for p in linha.split(\";\")]\nprint(partes)\nprint(\" | \".join(partes).upper())\nprint(\"a  b   c\".split())"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "['Ana', '30', 'Rio']\nANA | 30 | RIO\n['a', 'b', 'c']"
+    },
+    {
+     "type": "text",
+     "text": "`split()` **sem argumento** separa por qualquer sequência de espaços e ignora as pontas."
+    }
+   ]
+  },
+  {
+   "id": "py080",
+   "tags": [
+    "strings",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo: contar **palavras** de um texto."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from collections import Counter\nimport re\n\ntexto = \"O rato roeu a roupa do rei. O rei ficou bravo!\"\npalavras = re.findall(r\"\\w+\", texto.lower())\nfor palavra, n in Counter(palavras).most_common(3):\n    print(palavra, n)\n# o 2 / rei 2 / rato 1"
+    }
+   ]
+  },
+  {
+   "id": "py081",
+   "tags": [
+    "strings",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (palíndromo com acentos)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import unicodedata\n\ndef sem_acento(s):\n    return \"\".join(c for c in unicodedata.normalize(\"NFD\", s) if unicodedata.category(c) != \"Mn\")\n\ndef palindromo(s, ignorar_acentos=True):\n    if ignorar_acentos:\n        s = sem_acento(s)\n    limpo = \"\".join(c.lower() for c in s if c.isalnum())\n    return limpo == limpo[::-1]\n\nfrase = \"Socorram-me, subi no ônibus em Marrocos\"\nprint(palindromo(frase), palindromo(frase, ignorar_acentos=False))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "True False"
+    },
+    {
+     "type": "text",
+     "text": "Sem tirar os acentos, “ô” é diferente de “o” e o teste falha. A normalização **NFD** separa a letra do acento (categoria `Mn`), que então é descartado."
     }
    ]
   },
@@ -729,6 +1081,133 @@
    ]
   },
   {
+   "id": "py082",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (dicionário aninhado)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "alunos = {\"Ana\": {\"notas\": [8, 9]}, \"Bia\": {\"notas\": [6, 5]}}\nfor nome, dados in alunos.items():\n    media = sum(dados[\"notas\"]) / len(dados[\"notas\"])\n    dados[\"situacao\"] = \"aprovada\" if media >= 7 else \"reprovada\"\n    print(nome, media, dados[\"situacao\"])"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Ana 8.5 aprovada\nBia 5.5 reprovada"
+    }
+   ]
+  },
+  {
+   "id": "py083",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (ordenar dicionários)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "produtos = [{\"nome\": \"uva\", \"preco\": 8}, {\"nome\": \"maçã\", \"preco\": 5}, {\"nome\": \"kiwi\", \"preco\": 8}]\nordenados = sorted(produtos, key=lambda p: (-p[\"preco\"], p[\"nome\"]))\nprint([p[\"nome\"] for p in ordenados])\nprint(max(produtos, key=lambda p: p[\"preco\"])[\"nome\"])"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "['kiwi', 'uva', 'maçã']\nuva"
+    },
+    {
+     "type": "text",
+     "text": "Uma **tupla** como chave ordena por vários critérios: preço decrescente (o `-`) e, no empate, nome. `max` devolve o **primeiro** máximo encontrado."
+    }
+   ]
+  },
+  {
+   "id": "py084",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (zip e enumerate)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "nomes = [\"Ana\", \"Bia\", \"Caio\"]\nnotas = [9, 7]\nprint(list(zip(nomes, notas)))\nprint(dict(zip(nomes, notas)))\nprint([f\"{i}:{n}\" for i, n in enumerate(nomes, 1)])"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[('Ana', 9), ('Bia', 7)]\n{'Ana': 9, 'Bia': 7}\n['1:Ana', '2:Bia', '3:Caio']"
+    },
+    {
+     "type": "text",
+     "text": "`zip` para no **menor** iterável (Caio ficou de fora). Use `itertools.zip_longest` para manter todos."
+    }
+   ]
+  },
+  {
+   "id": "py085",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quando usar **list, tuple, set ou dict**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **list**: sequência **ordenada e alterável**, com repetidos — itens de um carrinho\n• **tuple**: dados **fixos** e agrupados — coordenadas, linhas de banco, retorno múltiplo\n• **set**: elementos **únicos** e busca rápida (`in`) — tags, IDs já vistos\n• **dict**: **chave → valor** com busca rápida — cadastro por CPF, configurações\nBuscar com `in` numa lista é lento (percorre tudo); em set e dict é praticamente instantâneo."
+    }
+   ]
+  },
+  {
+   "id": "py086",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (set na prática)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "turma_a = {\"Ana\", \"Bia\", \"Caio\"}\nturma_b = {\"Caio\", \"Davi\"}\nprint(sorted(turma_a & turma_b), sorted(turma_a - turma_b))\nemails = [\"a@x.com\", \"b@x.com\", \"a@x.com\"]\nprint(len(emails), len(set(emails)))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "['Caio'] ['Ana', 'Bia']\n3 2"
+    }
+   ]
+  },
+  {
    "id": "py031",
    "tags": [
     "funções",
@@ -898,6 +1377,108 @@
    ]
   },
   {
+   "id": "py087",
+   "tags": [
+    "funções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (escopo e nonlocal)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def contador():\n    n = 0\n    def inc():\n        nonlocal n\n        n += 1\n        return n\n    return inc\n\nc = contador()\nc(); c()\nprint(c())"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "3"
+    },
+    {
+     "type": "text",
+     "text": "Sem `nonlocal`, o `n += 1` daria **UnboundLocalError**: o Python acharia que `n` é uma variável local nova."
+    }
+   ]
+  },
+  {
+   "id": "py088",
+   "tags": [
+    "funções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam as **funções recursivas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def fatorial(n):\n    if n <= 1:           # caso base: para a recursão\n        return 1\n    return n * fatorial(n - 1)\n\ndef soma_pasta(pasta):   # útil em estruturas em árvore\n    return sum(soma_pasta(p) if p.is_dir() else p.stat().st_size for p in pasta.iterdir())"
+    },
+    {
+     "type": "text",
+     "text": "O Python limita a profundidade (~1000 chamadas, `sys.getrecursionlimit()`). Para muitos níveis, prefira um laço."
+    }
+   ]
+  },
+  {
+   "id": "py089",
+   "tags": [
+    "funções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (map, filter e reduce)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from functools import reduce\nnums = [1, 2, 3, 4, 5]\nprint(list(map(lambda x: x ** 2, nums)))\nprint(list(filter(lambda x: x % 2, nums)))\nprint(reduce(lambda a, b: a * b, nums))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[1, 4, 9, 16, 25]\n[1, 3, 5]\n120"
+    },
+    {
+     "type": "text",
+     "text": "Em Python, **comprehensions** costumam ser mais legíveis: `[x**2 for x in nums]` e `[x for x in nums if x % 2]`."
+    }
+   ]
+  },
+  {
+   "id": "py090",
+   "tags": [
+    "funções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **docstrings** e como documentar funções?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def calcular_frete(peso_kg: float, cep: str, expresso: bool = False) -> float:\n    \"\"\"Calcula o frete de uma encomenda.\n\n    Args:\n        peso_kg: peso total em quilos.\n        cep: CEP de destino, com ou sem traço.\n        expresso: se True, usa a entrega rápida.\n\n    Returns:\n        Valor do frete em reais.\n    \"\"\"\n    ...\n\nhelp(calcular_frete)   # mostra a docstring"
+    }
+   ]
+  },
+  {
    "id": "py038",
    "tags": [
     "exceções e arquivos",
@@ -1027,6 +1608,98 @@
      "type": "code",
      "lang": "python",
      "code": "import json, csv\n\nwith open(\"c.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump({\"a\": 1}, f, ensure_ascii=False, indent=2)\ndados = json.loads('{\"a\": 1}')   # str → dict\n\nwith open(\"v.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for linha in csv.DictReader(f):\n        print(linha[\"nome\"])"
+    }
+   ]
+  },
+  {
+   "id": "py091",
+   "tags": [
+    "exceções e arquivos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (várias exceções)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def converte(v):\n    try:\n        return 100 / int(v)\n    except ValueError:\n        return \"não é número\"\n    except ZeroDivisionError:\n        return \"divisão por zero\"\n\nfor v in [\"4\", \"abc\", \"0\"]:\n    print(converte(v))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "25.0\nnão é número\ndivisão por zero"
+    }
+   ]
+  },
+  {
+   "id": "py092",
+   "tags": [
+    "exceções e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **exceções** mais comuns?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **ValueError**: valor inválido (`int(\"abc\")`)\n• **TypeError**: tipo errado (`\"1\" + 1`)\n• **KeyError**: chave inexistente no dict\n• **IndexError**: índice fora da lista\n• **AttributeError**: atributo/método que não existe\n• **FileNotFoundError**: arquivo não encontrado\n• **ZeroDivisionError**\n• **NameError**: variável não definida\nLeia o **traceback de baixo para cima**: a última linha diz o erro e o arquivo/linha onde ocorreu."
+    }
+   ]
+  },
+  {
+   "id": "py093",
+   "tags": [
+    "exceções e arquivos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo: ler um **CSV** e somar por categoria."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import csv\nfrom collections import defaultdict\n\ntotais = defaultdict(float)\nwith open(\"vendas.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for linha in csv.DictReader(f, delimiter=\";\"):\n        totais[linha[\"categoria\"]] += float(linha[\"valor\"].replace(\",\", \".\"))\n\nfor cat, total in sorted(totais.items(), key=lambda x: -x[1]):\n    print(f\"{cat:<12} R$ {total:>10.2f}\")"
+    },
+    {
+     "type": "text",
+     "text": "Planilhas brasileiras costumam usar **;** como separador e **vírgula** nos decimais."
+    }
+   ]
+  },
+  {
+   "id": "py094",
+   "tags": [
+    "exceções e arquivos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **logging** em vez de print?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import logging\n\nlogging.basicConfig(\n    level=logging.INFO,\n    format=\"%(asctime)s %(levelname)s %(message)s\",\n    filename=\"app.log\",\n)\nlog = logging.getLogger(__name__)\n\nlog.info(\"Processando %s arquivos\", 12)\nlog.warning(\"Disco quase cheio\")\ntry:\n    1 / 0\nexcept ZeroDivisionError:\n    log.exception(\"Falha no cálculo\")   # inclui o traceback"
+    },
+    {
+     "type": "text",
+     "text": "Níveis: DEBUG < INFO < WARNING < ERROR < CRITICAL."
     }
    ]
   },
@@ -1286,6 +1959,100 @@
      "type": "code",
      "lang": "python",
      "code": "from abc import ABC, abstractmethod\n\nclass Forma(ABC):\n    @abstractmethod\n    def area(self) -> float: ...\n\nclass Quadrado(Forma):\n    def __init__(self, l): self.l = l\n    def area(self): return self.l ** 2\n\nForma()   # TypeError: não pode instanciar classe abstrata"
+    }
+   ]
+  },
+  {
+   "id": "py095",
+   "tags": [
+    "orientação a objetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (herança e super)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "class Funcionario:\n    def __init__(self, nome, salario):\n        self.nome, self.salario = nome, salario\n    def bonus(self):\n        return self.salario * 0.10\n    def __str__(self):\n        return f\"{self.nome}: bônus {self.bonus():.0f}\"\n\nclass Gerente(Funcionario):\n    def bonus(self):\n        return super().bonus() * 2\n\nfor f in [Funcionario(\"Ana\", 3000), Gerente(\"Bia\", 5000)]:\n    print(f)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Ana: bônus 300\nBia: bônus 1000"
+    },
+    {
+     "type": "text",
+     "text": "**Polimorfismo**: o `__str__` da classe mãe chama o `bonus()` de cada objeto."
+    }
+   ]
+  },
+  {
+   "id": "py096",
+   "tags": [
+    "orientação a objetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (property com validação)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "class Produto:\n    def __init__(self, preco):\n        self.preco = preco          # passa pelo setter\n    @property\n    def preco(self):\n        return self._preco\n    @preco.setter\n    def preco(self, v):\n        if v < 0:\n            raise ValueError(\"preço negativo\")\n        self._preco = v\n\np = Produto(10)\np.preco = 15\nprint(p.preco)\ntry:\n    p.preco = -1\nexcept ValueError as e:\n    print(\"erro:\", e)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "15\nerro: preço negativo"
+    }
+   ]
+  },
+  {
+   "id": "py097",
+   "tags": [
+    "orientação a objetos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo: classe **ContaBancária** completa."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "class SaldoInsuficiente(Exception):\n    pass\n\nclass Conta:\n    def __init__(self, titular: str, saldo: float = 0):\n        self.titular = titular\n        self._saldo = saldo\n        self._extrato: list[tuple[str, float]] = []\n\n    @property\n    def saldo(self) -> float:\n        return self._saldo\n\n    def depositar(self, valor: float) -> None:\n        if valor <= 0:\n            raise ValueError(\"Valor deve ser positivo\")\n        self._saldo += valor\n        self._extrato.append((\"depósito\", valor))\n\n    def sacar(self, valor: float) -> None:\n        if valor > self._saldo:\n            raise SaldoInsuficiente(f\"Saldo {self._saldo:.2f} < {valor:.2f}\")\n        self._saldo -= valor\n        self._extrato.append((\"saque\", -valor))\n\n    def __repr__(self):\n        return f\"Conta({self.titular!r}, saldo={self._saldo:.2f})\""
+    }
+   ]
+  },
+  {
+   "id": "py098",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **Enum** e **Protocol**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from enum import Enum\nfrom typing import Protocol\n\nclass Status(Enum):\n    PENDENTE = \"pendente\"\n    PAGO = \"pago\"\n\nStatus(\"pago\")        # Status.PAGO\nStatus.PAGO.value     # \"pago\"\n\nclass Imprimivel(Protocol):   # “tipagem pato”: basta ter o método\n    def imprimir(self) -> str: ..."
     }
    ]
   },
@@ -1568,6 +2335,201 @@
      "type": "code",
      "lang": "text",
      "code": "3\nprecisa nomear"
+    }
+   ]
+  },
+  {
+   "id": "py099",
+   "tags": [
+    "avançado",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (decorador com argumentos)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import functools\n\ndef repetir(vezes):\n    def decorador(func):\n        @functools.wraps(func)\n        def wrapper(*args, **kwargs):\n            return [func(*args, **kwargs) for _ in range(vezes)]\n        return wrapper\n    return decorador\n\n@repetir(3)\ndef ola(nome):\n    return f\"oi {nome}\"\n\nprint(ola(\"Ana\"))\nprint(ola.__name__)"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "['oi Ana', 'oi Ana', 'oi Ana']\nola"
+    },
+    {
+     "type": "text",
+     "text": "Um decorador com argumentos tem **três** níveis de função. O `functools.wraps` preserva o nome e a docstring da função original."
+    }
+   ]
+  },
+  {
+   "id": "py100",
+   "tags": [
+    "avançado",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (gerador infinito)"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from itertools import islice\n\ndef fibonacci():\n    a, b = 0, 1\n    while True:\n        yield a\n        a, b = b, a + b\n\nprint(list(islice(fibonacci(), 10)))"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]"
+    },
+    {
+     "type": "text",
+     "text": "O gerador é **infinito**, mas só calcula o que for pedido — `islice` pega os 10 primeiros."
+    }
+   ]
+  },
+  {
+   "id": "py101",
+   "tags": [
+    "avançado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **JSON de APIs** (requests)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import requests\n\nresp = requests.get(\n    \"https://api.github.com/users/octocat\",\n    timeout=10,\n)\nresp.raise_for_status()           # erro se status for 4xx ou 5xx\ndados = resp.json()\nprint(dados[\"name\"], dados[\"public_repos\"])\n\nr = requests.post(\"https://api.exemplo.com/tarefas\", json={\"titulo\": \"Estudar\"}, timeout=10)"
+    },
+    {
+     "type": "text",
+     "text": "Sempre use **timeout**; sem ele, o programa pode esperar para sempre."
+    }
+   ]
+  },
+  {
+   "id": "py102",
+   "tags": [
+    "avançado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **SQLite** (banco embutido)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import sqlite3\n\ncon = sqlite3.connect(\"loja.db\")\ncon.execute(\"CREATE TABLE IF NOT EXISTS produtos (id INTEGER PRIMARY KEY, nome TEXT, preco REAL)\")\n\ncon.execute(\"INSERT INTO produtos (nome, preco) VALUES (?, ?)\", (\"Café\", 7.5))   # ? evita SQL injection\ncon.commit()\n\nfor nome, preco in con.execute(\"SELECT nome, preco FROM produtos WHERE preco < ?\", (10,)):\n    print(nome, preco)\ncon.close()"
+    }
+   ]
+  },
+  {
+   "id": "py103",
+   "tags": [
+    "avançado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **pandas** e como começar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "import pandas as pd\n\ndf = pd.read_csv(\"vendas.csv\", sep=\";\", decimal=\",\")\ndf.head()                      # 5 primeiras linhas\ndf.info(); df.describe()       # tipos e estatísticas\ndf[df[\"valor\"] > 100]          # filtro\ndf.groupby(\"categoria\")[\"valor\"].sum().sort_values(ascending=False)\ndf[\"mes\"] = pd.to_datetime(df[\"data\"]).dt.month\ndf.to_excel(\"resumo.xlsx\", index=False)"
+    },
+    {
+     "type": "text",
+     "text": "A biblioteca mais usada para **análise de dados** em Python (tabelas = *DataFrames*)."
+    }
+   ]
+  },
+  {
+   "id": "py104",
+   "tags": [
+    "avançado",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar uma **API web** com FastAPI?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from fastapi import FastAPI, HTTPException\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\nclass Tarefa(BaseModel):\n    titulo: str\n    feita: bool = False\n\ntarefas: list[Tarefa] = []\n\n@app.get(\"/tarefas\")\ndef listar() -> list[Tarefa]:\n    return tarefas\n\n@app.post(\"/tarefas\", status_code=201)\ndef criar(t: Tarefa) -> Tarefa:      # valida o JSON automaticamente\n    tarefas.append(t)\n    return t"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "pip install \"fastapi[standard]\"\nfastapi dev main.py      # documentação automática em /docs"
+    }
+   ]
+  },
+  {
+   "id": "py105",
+   "tags": [
+    "avançado",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script de **automação**: renomear fotos pela data."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "from pathlib import Path\nfrom datetime import datetime\n\npasta = Path.home() / \"Fotos\" / \"viagem\"\nfor i, foto in enumerate(sorted(pasta.glob(\"*.jpg\")), 1):\n    data = datetime.fromtimestamp(foto.stat().st_mtime)\n    novo = foto.with_name(f\"{data:%Y-%m-%d}_{i:03d}.jpg\")\n    if not novo.exists():\n        foto.rename(novo)\n        print(f\"{foto.name} → {novo.name}\")"
+    }
+   ]
+  },
+  {
+   "id": "py106",
+   "tags": [
+    "avançado",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Encontre os 4 problemas:"
+    },
+    {
+     "type": "code",
+     "lang": "python",
+     "code": "def media(lista=[]):\n    total = 0\n    for i in range(len(lista)):\n        total = total + lista[i]\n    return total / len(lista)\n\nif media([7, 8]) == None:\n    print(\"vazio\")"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **Padrão mutável** `lista=[]` → use `lista=None`\n2. `range(len(...))` → itere direto: `for n in lista` (ou use `sum(lista)`)\n3. **Divisão por zero** com lista vazia → trate antes: `if not lista: return None`\n4. `== None` → use **`is None`**\nVersão melhor:\n`def media(lista): return sum(lista) / len(lista) if lista else None`"
     }
    ]
   }

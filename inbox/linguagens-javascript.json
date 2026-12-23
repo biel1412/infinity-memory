@@ -1,6 +1,6 @@
 {
  "id": "linguagens-javascript",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -236,6 +236,279 @@
    ]
   },
   {
+   "id": "js037",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **declarar e nomear** variáveis corretamente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Use **camelCase**: `totalVendas`, `usuarioAtivo`\n• Constantes “de configuração” em MAIÚSCULAS: `TAXA_JUROS`\n• Classes em **PascalCase**: `ContaCorrente`\n• Nomes podem ter letras, números, `_` e `$`, mas **não começam com número**\n• Diferencia maiúsculas: `nome` ≠ `Nome`"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const TAXA_JUROS = 0.02;\nlet totalVendas = 0;\nconst usuarioAtivo = true;\nclass ContaCorrente {}"
+    }
+   ]
+  },
+  {
+   "id": "js038",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **converter tipos** explicitamente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "Number(\"42\")        // 42\nNumber(\"42abc\")     // NaN\nparseInt(\"42px\")    // 42 (lê até onde der)\nparseFloat(\"3.14\")  // 3.14\nString(10)          // \"10\"\n(10).toString(2)    // \"1010\" (binário)\nBoolean(\"\")         // false\n!!\"texto\"           // true (dupla negação)\n+\"7\"                // 7 (atalho)"
+    }
+   ]
+  },
+  {
+   "id": "js039",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "console.log(parseInt(\"08\"), parseInt(\"3.9\"), Number(\"\"), Number(\" 12 \"));\nconsole.log(Number(\"1e3\"), parseInt(\"1e3\"));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "8 3 0 12\n1000 1"
+    }
+   ]
+  },
+  {
+   "id": "js040",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **números** com segurança?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "(0.1 + 0.2).toFixed(2)          // \"0.30\" (string)\nMath.round(2.5)                // 3\nMath.floor(-2.5)               // -3\nMath.trunc(-2.5)               // -2 (corta)\nMath.max(...[3, 9, 1])         // 9\nNumber.isInteger(5.0)          // true\nNumber.MAX_SAFE_INTEGER        // 9007199254740991\n12345678901234567890n          // BigInt para inteiros enormes\n\n// moeda em reais:\nnew Intl.NumberFormat(\"pt-BR\", { style: \"currency\", currency: \"BRL\" }).format(1234.5)\n// \"R$ 1.234,50\""
+    }
+   ]
+  },
+  {
+   "id": "js041",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const fmt = new Intl.NumberFormat(\"pt-BR\", { style: \"currency\", currency: \"BRL\" });\nconsole.log(fmt.format(1234.5));\nconsole.log((1234.567).toFixed(1));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "R$ 1.234,50\n1234.6"
+    },
+    {
+     "type": "text",
+     "text": "Use `Intl.NumberFormat` para exibir valores no padrão brasileiro. `toFixed` arredonda e retorna **string**."
+    }
+   ]
+  },
+  {
+   "id": "js042",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Principais **métodos de string**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const s = \"  Olá, Mundo  \";\ns.trim()                    // \"Olá, Mundo\"\ns.toUpperCase()\ns.includes(\"Mundo\")         // true\ns.startsWith(\"  O\")\n\"a,b,c\".split(\",\")          // [\"a\",\"b\",\"c\"]\n[\"a\",\"b\"].join(\" - \")       // \"a - b\"\n\"abc\".at(-1)                // \"c\"\n\"Python\".slice(0, 3)        // \"Pyt\"\n\"5\".padStart(3, \"0\")        // \"005\"\n\"oi \".repeat(3)\n\"a-b-c\".replaceAll(\"-\", \"/\") // \"a/b/c\""
+    }
+   ]
+  },
+  {
+   "id": "js043",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const nome = \"maria da silva\";\nconst capitalizado = nome\n  .split(\" \")\n  .map(p => p.length > 2 ? p[0].toUpperCase() + p.slice(1) : p)\n  .join(\" \");\nconsole.log(capitalizado);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Maria da Silva"
+    },
+    {
+     "type": "text",
+     "text": "Divide em palavras, capitaliza as com mais de 2 letras (mantém “da”) e junta de novo."
+    }
+   ]
+  },
+  {
+   "id": "js044",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **expressões regulares**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const cpf = /^\\d{3}\\.\\d{3}\\.\\d{3}-\\d{2}$/;\ncpf.test(\"123.456.789-00\");          // true\n\n\"Tel: 11 9999-8888\".match(/\\d+/g);   // [\"11\", \"9999\", \"8888\"]\n\"a1b2\".replace(/\\d/g, \"#\");          // \"a#b#\"\n\nconst { groups } = \"2026-12-23\".match(/(?<ano>\\d{4})-(?<mes>\\d{2})/);\ngroups.ano;   // \"2026\""
+    },
+    {
+     "type": "text",
+     "text": "Flags: `g` (todas), `i` (ignora maiúsculas), `m` (multilinha)."
+    }
+   ]
+  },
+  {
+   "id": "js045",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **datas**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const agora = new Date();\nconst natal = new Date(2026, 11, 25);   // ⚠️ mês começa em 0 (11 = dezembro)\nagora.getFullYear(); agora.getMonth() + 1; agora.getDate();\nagora.toISOString();                    // \"2026-12-23T16:05:00.000Z\"\nagora.toLocaleDateString(\"pt-BR\");      // \"23/12/2026\"\n\nconst dias = Math.ceil((natal - agora) / 86_400_000);   // diferença em ms"
+    },
+    {
+     "type": "text",
+     "text": "Para cálculos complexos de datas e fusos, use bibliotecas como **date-fns** ou **dayjs** (o **Temporal** está chegando aos navegadores)."
+    }
+   ]
+  },
+  {
+   "id": "js046",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (operadores lógicos)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "console.log(true && \"sim\", false && \"sim\");\nconsole.log(null || \"padrão\", \"valor\" || \"padrão\");\nlet x = null;\nx ??= 5;\nx ||= 9;\nconsole.log(x);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "sim false\npadrão valor\n5"
+    },
+    {
+     "type": "text",
+     "text": "`&&` devolve o 1º falsy ou o último valor; `||` devolve o 1º truthy. `??=` só atribui se for null/undefined; `||=` só se for falsy (5 não é)."
+    }
+   ]
+  },
+  {
+   "id": "js047",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (escopo)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "let a = 1;\n{\n  let a = 2;\n  console.log(a);\n}\nconsole.log(a);\nconst f = () => { a = 10; };\nf();\nconsole.log(a);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "2\n1\n10"
+    },
+    {
+     "type": "text",
+     "text": "`let` dentro do bloco cria **outra** variável. A arrow function altera a variável externa porque não declarou uma nova."
+    }
+   ]
+  },
+  {
    "id": "js010",
    "tags": [
     "funções",
@@ -353,6 +626,185 @@
     {
      "type": "text",
      "text": "Declarações de função são “içadas” inteiras; `var` é içada **sem o valor** (fica `undefined`). Com `let`/`const`, daria **ReferenceError**."
+    }
+   ]
+  },
+  {
+   "id": "js048",
+   "tags": [
+    "funções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **funções de ordem superior**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Funções que **recebem** ou **retornam** outras funções. São a base de `map`, `filter`, `addEventListener` e de muitos padrões."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const aplicar = (fn, valor) => fn(valor);\naplicar(x => x * 2, 5);      // 10\n\nconst multiplicador = fator => x => x * fator;\nconst dobro = multiplicador(2);\ndobro(7);                    // 14"
+    }
+   ]
+  },
+  {
+   "id": "js049",
+   "tags": [
+    "funções",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como criar um **debounce** (esperar a pessoa parar de digitar)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function debounce(fn, ms) {\n  let timer;\n  return (...args) => {\n    clearTimeout(timer);\n    timer = setTimeout(() => fn(...args), ms);\n  };\n}\n\nconst buscar = debounce(texto => console.log(\"buscando\", texto), 300);\ncampo.addEventListener(\"input\", e => buscar(e.target.value));"
+    },
+    {
+     "type": "text",
+     "text": "Só chama a busca **300 ms depois da última tecla**, em vez de a cada letra. Usa **closure** para guardar o `timer`."
+    }
+   ]
+  },
+  {
+   "id": "js050",
+   "tags": [
+    "funções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (closure e memoização)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function memo(fn) {\n  const cache = new Map();\n  return n => {\n    if (!cache.has(n)) { console.log(\"calculando\", n); cache.set(n, fn(n)); }\n    return cache.get(n);\n  };\n}\nconst quadrado = memo(n => n * n);\nconsole.log(quadrado(4));\nconsole.log(quadrado(4));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "calculando 4\n16\n16"
+    },
+    {
+     "type": "text",
+     "text": "Na segunda chamada o resultado vem do **cache**, sem recalcular."
+    }
+   ]
+  },
+  {
+   "id": "js051",
+   "tags": [
+    "funções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **recursão**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma função que **chama a si mesma**, com um **caso base** para parar. Ótima para estruturas em árvore (pastas, menus, JSON aninhado)."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function fatorial(n) {\n  if (n <= 1) return 1;        // caso base\n  return n * fatorial(n - 1);\n}\n\nfunction somarArvore(no) {\n  return no.valor + (no.filhos ?? []).reduce((s, f) => s + somarArvore(f), 0);\n}"
+    }
+   ]
+  },
+  {
+   "id": "js052",
+   "tags": [
+    "funções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const achatar = arr => arr.reduce((acc, x) => Array.isArray(x) ? acc.concat(achatar(x)) : acc.concat(x), []);\nconsole.log(achatar([1, [2, [3, [4]]], 5]));\nconsole.log([1, [2, [3, [4]]]].flat(Infinity));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[ 1, 2, 3, 4, 5 ]\n[ 1, 2, 3, 4 ]"
+    },
+    {
+     "type": "text",
+     "text": "A versão recursiva e o método nativo `flat(Infinity)` fazem o mesmo."
+    }
+   ]
+  },
+  {
+   "id": "js053",
+   "tags": [
+    "funções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **call**, **apply** e **bind**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function apresentar(saudacao, pontuacao) {\n  return `${saudacao}, sou ${this.nome}${pontuacao}`;\n}\nconst ana = { nome: \"Ana\" };\n\napresentar.call(ana, \"Oi\", \"!\");      // argumentos separados\napresentar.apply(ana, [\"Oi\", \"!\"]);   // argumentos em array\nconst fixa = apresentar.bind(ana);     // nova função com this fixo\nfixa(\"Olá\", \".\");"
+    }
+   ]
+  },
+  {
+   "id": "js054",
+   "tags": [
+    "funções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (this perdido)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const relogio = {\n  segundos: 0,\n  tickNormal() { return function () { return typeof this; }; },\n  tickArrow() { return () => this.segundos + 1; },\n};\nconsole.log(relogio.tickNormal()());\nconsole.log(relogio.tickArrow()());"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "undefined\n1"
+    },
+    {
+     "type": "text",
+     "text": "A função comum interna perde o `this` (em módulos, fica `undefined`); a arrow herda o `this` do método."
     }
    ]
   },
@@ -568,6 +1020,257 @@
    ]
   },
   {
+   "id": "js055",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **criar arrays** de várias formas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const a = [1, 2, 3];\nconst zeros = new Array(5).fill(0);          // [0,0,0,0,0]\nconst de1a5 = Array.from({ length: 5 }, (_, i) => i + 1);   // [1..5]\nconst letras = [...\"abc\"];                   // [\"a\",\"b\",\"c\"]\nconst copia = [...a];\nconst juntos = [...a, ...[4, 5]];\nArray.isArray(a);                            // true"
+    }
+   ]
+  },
+  {
+   "id": "js056",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **agrupar** e **contar** dados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const vendas = [\n  { vendedor: \"Ana\", valor: 100 },\n  { vendedor: \"Bia\", valor: 50 },\n  { vendedor: \"Ana\", valor: 30 },\n];\n\n// soma por vendedor\nconst porVendedor = vendas.reduce((acc, v) => {\n  acc[v.vendedor] = (acc[v.vendedor] ?? 0) + v.valor;\n  return acc;\n}, {});\n// { Ana: 130, Bia: 50 }\n\nconst grupos = Object.groupBy(vendas, v => v.vendedor);   // ES2024"
+    }
+   ]
+  },
+  {
+   "id": "js057",
+   "tags": [
+    "objetos e arrays",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const notas = [7, 9, 4, 10, 6];\nconst media = notas.reduce((s, n) => s + n, 0) / notas.length;\nconst aprovados = notas.filter(n => n >= 7).length;\nconst maior = Math.max(...notas);\nconsole.log(media, aprovados, maior);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "7.2 3 10"
+    }
+   ]
+  },
+  {
+   "id": "js058",
+   "tags": [
+    "objetos e arrays",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const palavras = [\"maçã\", \"uva\", \"maçã\", \"pera\", \"uva\", \"maçã\"];\nconst cont = {};\nfor (const p of palavras) cont[p] = (cont[p] || 0) + 1;\nconst top = Object.entries(cont).sort((a, b) => b[1] - a[1])[0];\nconsole.log(cont);\nconsole.log(top);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "{ 'maçã': 3, uva: 2, pera: 1 }\n[ 'maçã', 3 ]"
+    },
+    {
+     "type": "text",
+     "text": "Padrão clássico: contar ocorrências num objeto e ordenar as entradas pela contagem."
+    }
+   ]
+  },
+  {
+   "id": "js059",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ordenar objetos** por uma ou mais propriedades?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const pessoas = [{ nome: \"Bia\", idade: 30 }, { nome: \"Ana\", idade: 30 }, { nome: \"Caio\", idade: 25 }];\n\npessoas.sort((a, b) => a.idade - b.idade);            // número\npessoas.sort((a, b) => a.nome.localeCompare(b.nome)); // texto com acentos\n\n// idade crescente e, no empate, nome\npessoas.sort((a, b) => a.idade - b.idade || a.nome.localeCompare(b.nome, \"pt-BR\"));"
+    }
+   ]
+  },
+  {
+   "id": "js060",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Métodos úteis: **findIndex, at, slice, splice, flatMap**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const l = [\"a\", \"b\", \"c\", \"d\"];\nl.findIndex(x => x === \"c\");   // 2\nl.at(-1);                       // \"d\" (último)\nl.slice(1, 3);                  // [\"b\",\"c\"] — não altera\nl.splice(1, 2, \"X\");            // remove 2 a partir do 1 e insere \"X\" — ALTERA\n// l agora é [\"a\",\"X\",\"d\"]\n[[1, 2], [3]].flatMap(x => x);  // [1, 2, 3]\nl.indexOf(\"d\"); l.lastIndexOf(\"a\");"
+    }
+   ]
+  },
+  {
+   "id": "js061",
+   "tags": [
+    "objetos e arrays",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const l = [1, 2, 3, 4, 5];\nconst removidos = l.splice(1, 2);\nconsole.log(removidos, l);\nconsole.log(l.slice(-2), l);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[ 2, 3 ] [ 1, 4, 5 ]\n[ 4, 5 ] [ 1, 4, 5 ]"
+    },
+    {
+     "type": "text",
+     "text": "`splice` **altera** o array e devolve os removidos; `slice` só **copia** um pedaço."
+    }
+   ]
+  },
+  {
+   "id": "js062",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **iterar** sobre objetos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const precos = { cafe: 5, pao: 1.5, bolo: 12 };\n\nfor (const [item, valor] of Object.entries(precos)) {\n  console.log(`${item}: R$ ${valor}`);\n}\nObject.keys(precos).length;          // 3\nObject.values(precos).reduce((a, b) => a + b);\nObject.fromEntries(\n  Object.entries(precos).map(([k, v]) => [k, v * 1.1])\n);                                   // aumenta 10% em todos"
+    }
+   ]
+  },
+  {
+   "id": "js063",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **cópia rasa** e **cópia profunda**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const original = { nome: \"Ana\", endereco: { cidade: \"Rio\" } };\n\nconst rasa = { ...original };\nrasa.endereco.cidade = \"SP\";      // ⚠️ altera o original também!\n\nconst profunda = structuredClone(original);\nprofunda.endereco.cidade = \"BH\";   // não afeta o original"
+    },
+    {
+     "type": "text",
+     "text": "O spread copia só o **primeiro nível**; objetos internos continuam compartilhados."
+    }
+   ]
+  },
+  {
+   "id": "js064",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **congelar** e proteger objetos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const config = Object.freeze({ api: \"/v1\", tentativas: 3 });\nconfig.api = \"/v2\";        // ignorado (erro em modo estrito)\nObject.isFrozen(config);    // true\n\nObject.seal(obj);           // não adiciona nem remove chaves, mas pode alterar valores"
+    },
+    {
+     "type": "text",
+     "text": "`freeze` é **raso**: objetos internos continuam alteráveis."
+    }
+   ]
+  },
+  {
+   "id": "js065",
+   "tags": [
+    "objetos e arrays",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **getters, setters** e propriedades computadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const campo = \"preco\";\nconst produto = {\n  _preco: 10,\n  [campo + \"Final\"]: 12,           // chave computada: precoFinal\n  get preco() { return this._preco; },\n  set preco(v) {\n    if (v < 0) throw new Error(\"Preço negativo\");\n    this._preco = v;\n  },\n};\nproduto.preco = 20;   // usa o setter"
+    }
+   ]
+  },
+  {
    "id": "js024",
    "tags": [
     "controle e erros",
@@ -604,6 +1307,127 @@
      "type": "code",
      "lang": "javascript",
      "code": "try {\n  const dados = JSON.parse(texto);\n} catch (erro) {\n  console.error(\"JSON inválido:\", erro.message);\n} finally {\n  console.log(\"sempre roda\");\n}\n\nif (idade < 0) throw new Error(\"Idade inválida\");\n\nclass ValidacaoErro extends Error {\n  constructor(msg) { super(msg); this.name = \"ValidacaoErro\"; }\n}"
+    }
+   ]
+  },
+  {
+   "id": "js066",
+   "tags": [
+    "controle e erros",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **switch**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function diaUtil(dia) {\n  switch (dia) {\n    case \"sáb\":\n    case \"dom\":\n      return false;\n    case \"seg\": case \"ter\": case \"qua\": case \"qui\": case \"sex\":\n      return true;\n    default:\n      throw new Error(\"Dia inválido\");\n  }\n}"
+    },
+    {
+     "type": "text",
+     "text": "Compara com **===**. Sem `break` (ou `return`), a execução **continua** no próximo case."
+    }
+   ]
+  },
+  {
+   "id": "js067",
+   "tags": [
+    "controle e erros",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (switch sem break)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "let s = \"\";\nswitch (2) {\n  case 1: s += \"um \";\n  case 2: s += \"dois \";\n  case 3: s += \"três \";\n  default: s += \"fim\";\n}\nconsole.log(s);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "dois três fim"
+    },
+    {
+     "type": "text",
+     "text": "Sem `break`, entra no `case 2` e “cai” nos seguintes (*fall-through*)."
+    }
+   ]
+  },
+  {
+   "id": "js068",
+   "tags": [
+    "controle e erros",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como sair de laços aninhados e pular iterações?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "externo: for (const linha of matriz) {\n  for (const valor of linha) {\n    if (valor < 0) continue;          // pula este valor\n    if (valor === 999) break externo; // sai dos dois laços\n  }\n}"
+    }
+   ]
+  },
+  {
+   "id": "js069",
+   "tags": [
+    "controle e erros",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (try/finally)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function teste() {\n  try {\n    throw new Error(\"falhou\");\n  } catch (e) {\n    console.log(\"pegou:\", e.message);\n    return \"catch\";\n  } finally {\n    console.log(\"finally\");\n  }\n}\nconsole.log(teste());"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "pegou: falhou\nfinally\ncatch"
+    },
+    {
+     "type": "text",
+     "text": "O `finally` roda **antes** de a função realmente retornar."
+    }
+   ]
+  },
+  {
+   "id": "js070",
+   "tags": [
+    "controle e erros",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **tipos de erro** nativos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **SyntaxError**: código mal escrito (ou JSON inválido no `JSON.parse`)\n• **ReferenceError**: variável que não existe\n• **TypeError**: operação no tipo errado (`undefined.nome`, chamar algo que não é função)\n• **RangeError**: valor fora do intervalo (`new Array(-1)`)\nUse `erro instanceof TypeError` para tratar cada caso. Em `catch`, prefira mostrar `erro.message` ao usuário e registrar o `erro.stack` no log."
     }
    ]
   },
@@ -647,6 +1471,108 @@
     {
      "type": "text",
      "text": "Depende de **como a função é chamada**:\n• Método (`obj.metodo()`): `this` = `obj`\n• Função solta: `undefined` (em modo estrito/módulos)\n• `new Classe()`: o novo objeto\n• **Arrow function**: herda o `this` de fora\n• `fn.call(obj)`, `fn.apply(obj)`, `fn.bind(obj)`: definem o `this` manualmente"
+    }
+   ]
+  },
+  {
+   "id": "js071",
+   "tags": [
+    "classes e this",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam os **protótipos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Todo objeto tem um **protótipo** de onde herda propriedades. Se algo não existe no objeto, o JS procura no protótipo, e no protótipo dele, até `null` (a **cadeia de protótipos**). As classes são uma forma mais clara de escrever isso."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const animal = { respirar() { return \"respirando\"; } };\nconst gato = Object.create(animal);\ngato.miar = () => \"miau\";\ngato.respirar();                    // herdado\nObject.getPrototypeOf(gato) === animal;   // true"
+    }
+   ]
+  },
+  {
+   "id": "js072",
+   "tags": [
+    "classes e this",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Classe completa com herança, `super`, estáticos e privados."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "class Funcionario {\n  static #total = 0;\n  #salario;\n\n  constructor(nome, salario) {\n    this.nome = nome;\n    this.#salario = salario;\n    Funcionario.#total++;\n  }\n  get salario() { return this.#salario; }\n  bonus() { return this.#salario * 0.1; }\n  static get total() { return Funcionario.#total; }\n}\n\nclass Gerente extends Funcionario {\n  bonus() { return super.bonus() * 2; }   // reaproveita o da classe mãe\n}\n\nconst g = new Gerente(\"Ana\", 10000);\ng.bonus();            // 2000\nFuncionario.total;    // 1"
+    }
+   ]
+  },
+  {
+   "id": "js073",
+   "tags": [
+    "classes e this",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "class Forma { area() { return 0; } descrever() { return `${this.constructor.name}: ${this.area()}`; } }\nclass Quadrado extends Forma { constructor(l) { super(); this.l = l; } area() { return this.l ** 2; } }\nclass Circulo extends Forma { constructor(r) { super(); this.r = r; } area() { return +(Math.PI * this.r ** 2).toFixed(1); } }\nfor (const f of [new Quadrado(3), new Circulo(1)]) console.log(f.descrever());"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Quadrado: 9\nCirculo: 3.1"
+    },
+    {
+     "type": "text",
+     "text": "**Polimorfismo**: o mesmo método `descrever` chama a `area()` de cada subclasse."
+    }
+   ]
+  },
+  {
+   "id": "js074",
+   "tags": [
+    "classes e this",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "class A {}\nclass B extends A {}\nconst b = new B();\nconsole.log(b instanceof B, b instanceof A, b instanceof Object);\nconsole.log(typeof B);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "true true true\nfunction"
+    },
+    {
+     "type": "text",
+     "text": "Classes são, por baixo, **funções** construtoras."
     }
    ]
   },
@@ -766,6 +1692,168 @@
    ]
   },
   {
+   "id": "js075",
+   "tags": [
+    "assíncrono",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **criar** uma Promise?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "function esperar(ms) {\n  return new Promise(resolve => setTimeout(resolve, ms));\n}\n\nfunction dividir(a, b) {\n  return new Promise((resolve, reject) => {\n    if (b === 0) reject(new Error(\"Divisão por zero\"));\n    else resolve(a / b);\n  });\n}\n\nawait esperar(1000);\nconst r = await dividir(10, 2);"
+    }
+   ]
+  },
+  {
+   "id": "js076",
+   "tags": [
+    "assíncrono",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const espera = (ms, v) => new Promise(r => setTimeout(() => r(v), ms));\nconst inicio = Date.now();\nconst [a, b] = await Promise.all([espera(100, \"A\"), espera(100, \"B\")]);\nconst tempo = Date.now() - inicio;\nconsole.log(a, b, tempo < 180 ? \"em paralelo\" : \"em sequência\");"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "A B em paralelo"
+    },
+    {
+     "type": "text",
+     "text": "Com `Promise.all`, as duas esperas acontecem **ao mesmo tempo** (~100 ms no total, não 200)."
+    }
+   ]
+  },
+  {
+   "id": "js077",
+   "tags": [
+    "assíncrono",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (erro em async)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "async function falha() { throw new Error(\"ops\"); }\ntry {\n  await falha();\n} catch (e) {\n  console.log(\"capturado:\", e.message);\n}\nconst r = await Promise.allSettled([falha(), Promise.resolve(1)]);\nconsole.log(r.map(x => x.status));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "capturado: ops\n[ 'rejected', 'fulfilled' ]"
+    }
+   ]
+  },
+  {
+   "id": "js078",
+   "tags": [
+    "assíncrono",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como fazer uma requisição **POST** com fetch e tratar erros?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "async function criarTarefa(titulo) {\n  const resp = await fetch(\"/api/tarefas\", {\n    method: \"POST\",\n    headers: { \"Content-Type\": \"application/json\" },\n    body: JSON.stringify({ titulo }),\n  });\n  if (!resp.ok) {                       // fetch NÃO rejeita em 404 ou 500!\n    throw new Error(`Erro ${resp.status}`);\n  }\n  return resp.json();\n}"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ O `fetch` só rejeita em **falha de rede**. Erros HTTP (404, 500) precisam ser verificados com `resp.ok`."
+    }
+   ]
+  },
+  {
+   "id": "js079",
+   "tags": [
+    "assíncrono",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como colocar **timeout** e **cancelar** uma requisição?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// timeout de 5 segundos\nconst resp = await fetch(url, { signal: AbortSignal.timeout(5000) });\n\n// cancelamento manual\nconst controle = new AbortController();\nfetch(url, { signal: controle.signal });\nbotaoCancelar.onclick = () => controle.abort();"
+    }
+   ]
+  },
+  {
+   "id": "js080",
+   "tags": [
+    "assíncrono",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como **repetir** uma tentativa que falhou (retry)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "async function comRetry(fn, tentativas = 3, espera = 500) {\n  for (let i = 1; i <= tentativas; i++) {\n    try {\n      return await fn();\n    } catch (e) {\n      if (i === tentativas) throw e;\n      await new Promise(r => setTimeout(r, espera * i));   // espera crescente\n    }\n  }\n}\n\nconst dados = await comRetry(() => fetch(\"/api\").then(r => r.json()));"
+    }
+   ]
+  },
+  {
+   "id": "js081",
+   "tags": [
+    "assíncrono",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a diferença de tempo entre os dois trechos?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// A\nconst u = await buscarUsuario();\nconst p = await buscarPedidos();\n\n// B\nconst [u, p] = await Promise.all([buscarUsuario(), buscarPedidos()]);"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Se cada chamada leva 1 s e uma não depende da outra:\n**A** leva ~**2 s** (uma depois da outra).\n**B** leva ~**1 s** (as duas ao mesmo tempo).\nUse `await` em sequência só quando a 2ª chamada **depende** do resultado da 1ª."
+    }
+   ]
+  },
+  {
    "id": "js033",
    "tags": [
     "navegador",
@@ -850,6 +1938,233 @@
      "type": "code",
      "lang": "html",
      "code": "<script type=\"module\" src=\"app.js\"></script>"
+    }
+   ]
+  },
+  {
+   "id": "js082",
+   "tags": [
+    "navegador",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Lista de tarefas completa com DOM."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<form id=\"form\"><input id=\"txt\" required><button>Adicionar</button></form>\n<ul id=\"lista\"></ul>"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const form = document.querySelector(\"#form\");\nconst lista = document.querySelector(\"#lista\");\nconst tarefas = JSON.parse(localStorage.getItem(\"tarefas\") ?? \"[]\");\n\nfunction render() {\n  lista.replaceChildren(...tarefas.map((t, i) => {\n    const li = document.createElement(\"li\");\n    li.textContent = t;\n    li.dataset.i = i;\n    return li;\n  }));\n  localStorage.setItem(\"tarefas\", JSON.stringify(tarefas));\n}\n\nform.addEventListener(\"submit\", e => {\n  e.preventDefault();\n  tarefas.push(form.txt.value.trim());\n  form.reset();\n  render();\n});\n\nlista.addEventListener(\"click\", e => {        // delegação: remove ao clicar\n  if (e.target.matches(\"li\")) { tarefas.splice(e.target.dataset.i, 1); render(); }\n});\nrender();"
+    }
+   ]
+  },
+  {
+   "id": "js083",
+   "tags": [
+    "navegador",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **atributos data-*** e o **dataset**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<button data-id=\"42\" data-acao=\"excluir\">Excluir</button>"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "botao.dataset.id;     // \"42\" (sempre string)\nbotao.dataset.acao;   // \"excluir\"\nbotao.dataset.confirmado = \"sim\";   // cria data-confirmado"
+    },
+    {
+     "type": "text",
+     "text": "Servem para guardar dados no HTML e lê-los no JS, sem inventar atributos."
+    }
+   ]
+  },
+  {
+   "id": "js084",
+   "tags": [
+    "navegador",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **propagação de eventos**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um clique dispara o evento no elemento e ele **sobe** pelos pais (*bubbling*) até o `document`. Por isso a **delegação** funciona.\n• `e.target`: onde o clique realmente aconteceu\n• `e.currentTarget`: o elemento que tem o ouvinte\n• `e.stopPropagation()`: impede de subir\n• `e.preventDefault()`: impede a ação padrão (enviar formulário, seguir link)\n• Opções: `{ once: true }` (roda uma vez), `{ passive: true }` (rolagem fluida)"
+    }
+   ]
+  },
+  {
+   "id": "js085",
+   "tags": [
+    "navegador",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **observar** elementos: IntersectionObserver."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Detecta quando um elemento **entra na tela** — para carregar imagens sob demanda, rolagem infinita ou animações ao rolar."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const obs = new IntersectionObserver(entradas => {\n  for (const e of entradas) {\n    if (e.isIntersecting) {\n      e.target.classList.add(\"visivel\");\n      obs.unobserve(e.target);\n    }\n  }\n}, { threshold: 0.2 });\n\ndocument.querySelectorAll(\".animar\").forEach(el => obs.observe(el));"
+    }
+   ]
+  },
+  {
+   "id": "js086",
+   "tags": [
+    "navegador",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ler formulários** de forma moderna?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "form.addEventListener(\"submit\", e => {\n  e.preventDefault();\n  const dados = Object.fromEntries(new FormData(form));\n  // { nome: \"Ana\", email: \"ana@x.com\" }\n  if (!form.checkValidity()) return form.reportValidity();\n  enviar(dados);\n});"
+    }
+   ]
+  },
+  {
+   "id": "js087",
+   "tags": [
+    "navegador",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como evitar **XSS** ao exibir dados?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**XSS** (cross-site scripting) é quando texto de um usuário vira **código** na página de outro.\n• Use **textContent** (trata como texto), não `innerHTML`, para dados externos\n• Se precisar de HTML, **sanitize** (biblioteca DOMPurify)\n• Nunca use `eval` nem `new Function` com dados externos\n• Configure **Content-Security-Policy** no servidor"
+    }
+   ]
+  },
+  {
+   "id": "js088",
+   "tags": [
+    "ferramentas e boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **depurar** JavaScript?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "console.log(\"valor:\", x);\nconsole.table([{ a: 1 }, { a: 2 }]);   // tabela\nconsole.error(\"falhou\"); console.warn(\"cuidado\");\nconsole.time(\"loop\"); /* ... */ console.timeEnd(\"loop\");\ndebugger;   // pausa aqui com o DevTools aberto"
+    },
+    {
+     "type": "text",
+     "text": "No navegador: **F12 → Console / Sources** (pontos de parada, inspecionar variáveis, passo a passo). Aba **Network** mostra as requisições."
+    }
+   ]
+  },
+  {
+   "id": "js089",
+   "tags": [
+    "ferramentas e boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **TypeScript**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um **superconjunto** do JavaScript com **tipos estáticos**. É compilado para JS. Pega erros **antes** de rodar e melhora o autocompletar."
+    },
+    {
+     "type": "code",
+     "lang": "typescript",
+     "code": "interface Produto {\n  nome: string;\n  preco: number;\n  tags?: string[];          // opcional\n}\n\nfunction total(itens: Produto[]): number {\n  return itens.reduce((s, p) => s + p.preco, 0);\n}\n\ntotal([{ nome: \"Café\", preco: \"7\" }]);   // ❌ erro: string não é number"
+    }
+   ]
+  },
+  {
+   "id": "js090",
+   "tags": [
+    "ferramentas e boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas de **JavaScript moderno**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• `const` por padrão, `let` quando precisar; nunca `var`\n• Sempre `===` e `!==`\n• Funções pequenas e com nome claro\n• Evite alterar dados recebidos: crie cópias (`map`, spread)\n• Trate erros de `async` com `try/catch`\n• Use **ESLint** (erros) e **Prettier** (formatação)\n• Módulos (`import/export`) em vez de variáveis globais\n• `textContent` para dados do usuário (segurança)"
+    }
+   ]
+  },
+  {
+   "id": "js091",
+   "tags": [
+    "ferramentas e boas práticas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Encontre os 3 problemas:"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "var total = 0\nfor (var i = 0; i < itens.length; i++) {\n  if (itens[i].preco == \"0\") continue\n  total = total + itens[i].preco\n}\ndocument.querySelector(\"#total\").innerHTML = total + \" \" + nomeDigitado"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **`var`** → use `let`/`const` (e um `for...of` ou `reduce` fica mais claro)\n2. **`==`** compara com conversão → use `===` (e o preço deveria ser número, não string)\n3. **`innerHTML`** com texto digitado pelo usuário → risco de **XSS**; use `textContent`\nVersão melhor: `const total = itens.filter(i => i.preco !== 0).reduce((s, i) => s + i.preco, 0);`"
     }
    ]
   }

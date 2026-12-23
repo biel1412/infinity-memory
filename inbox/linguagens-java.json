@@ -1,6 +1,6 @@
 {
  "id": "linguagens-java",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -187,6 +187,245 @@
    ]
   },
   {
+   "id": "jv027",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as **convenções de nomes** em Java?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Classes e interfaces: **PascalCase** (`ContaCorrente`)\n• Métodos e variáveis: **camelCase** (`calcularTotal`)\n• Constantes: **MAIÚSCULAS_COM_SUBLINHADO** (`TAXA_MAXIMA`)\n• Pacotes: **minúsculas**, domínio invertido (`br.com.empresa.vendas`)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "package br.com.loja.vendas;\n\npublic class Pedido {\n    public static final double TAXA_ENTREGA = 9.90;\n    private int quantidadeItens;\n    public double calcularTotal() { ... }\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv028",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **casting** (conversão de tipos)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int i = 10;\nlong l = i;            // implícito: tipo menor → maior (widening)\ndouble d = i;          // 10.0\n\ndouble x = 9.99;\nint y = (int) x;       // explícito: 9 (corta a parte decimal)\n\nint n = Integer.parseInt(\"42\");      // String → int\nString s = String.valueOf(42);       // int → String\ndouble p = Double.parseDouble(\"3.5\");"
+    }
+   ]
+  },
+  {
+   "id": "jv029",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (overflow e casting)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int max = Integer.MAX_VALUE;\nSystem.out.println(max + 1);\nlong certo = (long) max + 1;\nSystem.out.println(certo);\nSystem.out.println((int) 3.99 + (int) -3.99);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "-2147483648\n2147483648\n0"
+    },
+    {
+     "type": "text",
+     "text": "`int` tem 32 bits: passar do máximo **dá a volta** (overflow) sem erro. Converter para `long` antes da soma resolve. O casting para int **corta** (não arredonda)."
+    }
+   ]
+  },
+  {
+   "id": "jv030",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **Strings**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "String s = \"  Olá, Java  \";\ns.trim(); s.strip();          // remove espaços\ns.length();\ns.toUpperCase();\ns.contains(\"Java\");\ns.indexOf(\"a\");\ns.substring(2, 5);\ns.replace(\"Java\", \"Mundo\");\ns.split(\",\");                 // array\nString.join(\"-\", \"a\", \"b\");   // \"a-b\"\ns.isBlank();                  // vazio ou só espaços (Java 11+)\n\"ab\".repeat(3);               // \"ababab\"\ns.equalsIgnoreCase(\"olá, java\");"
+    }
+   ]
+  },
+  {
+   "id": "jv031",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que usar **StringBuilder**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "`String` é **imutável**: cada `+` num laço cria um objeto novo. O `StringBuilder` monta o texto num só objeto — muito mais rápido em laços."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "StringBuilder sb = new StringBuilder();\nfor (int i = 1; i <= 3; i++) {\n    sb.append(\"Item \").append(i).append(\"\\n\");\n}\nString texto = sb.toString();\nsb.reverse(); sb.insert(0, \">\"); sb.setLength(0);"
+    }
+   ]
+  },
+  {
+   "id": "jv032",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **text blocks** e `String.format`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "String json = \"\"\"\n    {\n      \"nome\": \"Ana\",\n      \"idade\": 30\n    }\n    \"\"\";                       // Java 15+: texto de várias linhas\n\nString msg = String.format(\"%s tem %d anos e R$ %.2f\", \"Ana\", 30, 1500.5);\nString msg2 = \"%s: %05d\".formatted(\"Pedido\", 42);   // \"Pedido: 00042\""
+    }
+   ]
+  },
+  {
+   "id": "jv033",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "System.out.println(String.format(\"%-6s|%5.1f|%03d\", \"Café\", 7.456, 7));\nSystem.out.println(\"Java\".charAt(0) + \"ava\".length());\nSystem.out.println(\"\" + 'J' + 1);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Café  |  7.5|007\n77\nJ1"
+    },
+    {
+     "type": "text",
+     "text": "`%-6s` alinha à esquerda em 6 espaços; `%5.1f`, 1 decimal em 5 espaços; `%03d`, 3 dígitos com zeros. Atenção: `'J' + 3` soma o **código** do caractere (74 + 3 = 77), porque char é numérico!"
+    }
+   ]
+  },
+  {
+   "id": "jv034",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funcionam os **arrays**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int[] notas = {7, 9, 5};\nint[] vazio = new int[5];           // [0, 0, 0, 0, 0]\nString[] nomes = new String[3];     // [null, null, null]\nnotas.length;                       // 3 (atributo, sem parênteses)\nint[][] matriz = {{1, 2}, {3, 4}};\nmatriz[1][0];                       // 3\n\nArrays.sort(notas);\nArrays.toString(notas);             // \"[5, 7, 9]\"\nArrays.stream(notas).average().orElse(0);"
+    },
+    {
+     "type": "text",
+     "text": "Arrays têm **tamanho fixo**. Para crescer, use `ArrayList`."
+    }
+   ]
+  },
+  {
+   "id": "jv035",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime?"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int[] a = {3, 1, 2};\nint[] b = a;\nb[0] = 99;\nSystem.out.println(Arrays.toString(a));\nint[] c = a.clone();\nc[1] = 0;\nSystem.out.println(Arrays.toString(a) + \" \" + Arrays.toString(c));"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "[99, 1, 2]\n[99, 1, 2] [99, 0, 2]"
+    },
+    {
+     "type": "text",
+     "text": "Arrays são objetos: `b = a` aponta para o **mesmo** array. `clone()` cria uma cópia."
+    }
+   ]
+  },
+  {
+   "id": "jv036",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como ler **entrada do teclado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "import java.util.Scanner;\n\nScanner sc = new Scanner(System.in);\nSystem.out.print(\"Nome: \");\nString nome = sc.nextLine();\nSystem.out.print(\"Idade: \");\nint idade = sc.nextInt();\nsc.nextLine();               // ⚠️ consome o Enter que sobrou\nSystem.out.printf(\"%s, %d anos%n\", nome, idade);"
+    }
+   ]
+  },
+  {
    "id": "jv008",
    "tags": [
     "controle",
@@ -223,6 +462,108 @@
      "type": "code",
      "lang": "java",
      "code": "for (int i = 0; i < 5; i++) { }\nfor (String nome : nomes) { }      // for-each\nwhile (cond) { }\ndo { } while (cond);\n// break e continue funcionam em todos"
+    }
+   ]
+  },
+  {
+   "id": "jv037",
+   "tags": [
+    "controle",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (laços)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int soma = 0;\nfor (int i = 1; i <= 10; i++) {\n    if (i % 2 == 0) continue;\n    if (i > 7) break;\n    soma += i;\n}\nSystem.out.println(soma);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "16"
+    },
+    {
+     "type": "text",
+     "text": "Soma só os ímpares (pula pares com `continue`) e para ao passar de 7: 1 + 3 + 5 + 7 = 16."
+    }
+   ]
+  },
+  {
+   "id": "jv038",
+   "tags": [
+    "controle",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (pré e pós-incremento)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "int x = 5;\nint a = x++;\nint b = ++x;\nSystem.out.println(a + \" \" + b + \" \" + x);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "5 7 7"
+    },
+    {
+     "type": "text",
+     "text": "`x++` usa o valor e **depois** incrementa; `++x` incrementa **antes** de usar."
+    }
+   ]
+  },
+  {
+   "id": "jv039",
+   "tags": [
+    "controle",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **pattern matching** com `instanceof` e no `switch`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "// Java 16+\nif (obj instanceof String s && !s.isBlank()) {\n    System.out.println(s.toUpperCase());   // s já é String\n}\n\n// Java 21: switch com padrões\nString descricao = switch (forma) {\n    case Circulo c   -> \"Círculo de raio \" + c.raio();\n    case Quadrado q  -> \"Quadrado de lado \" + q.lado();\n    case null        -> \"Nada\";\n    default          -> \"Outra forma\";\n};"
+    }
+   ]
+  },
+  {
+   "id": "jv040",
+   "tags": [
+    "controle",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo: **FizzBuzz** em Java."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "for (int i = 1; i <= 15; i++) {\n    String saida = (i % 15 == 0) ? \"FizzBuzz\"\n                 : (i % 3 == 0)  ? \"Fizz\"\n                 : (i % 5 == 0)  ? \"Buzz\"\n                 : String.valueOf(i);\n    System.out.println(saida);\n}"
+    },
+    {
+     "type": "text",
+     "text": "Teste clássico de entrevista: múltiplos de 3 → Fizz, de 5 → Buzz, de ambos → FizzBuzz. Verifique o **15 primeiro**."
     }
    ]
   },
@@ -362,6 +703,238 @@
    ]
   },
   {
+   "id": "jv041",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são os **4 pilares** da orientação a objetos?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Encapsulamento**: esconder os dados (`private`) e expor operações controladas\n• **Herança**: uma classe reaproveita outra (`extends`)\n• **Polimorfismo**: o mesmo método se comporta de formas diferentes conforme o objeto\n• **Abstração**: modelar só o essencial (classes abstratas e interfaces)"
+    }
+   ]
+  },
+  {
+   "id": "jv042",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **construtores** sobrecarregados e `this(...)`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Produto {\n    private final String nome;\n    private double preco;\n\n    public Produto(String nome) {\n        this(nome, 0.0);            // chama o outro construtor\n    }\n    public Produto(String nome, double preco) {\n        this.nome = nome;           // this. diferencia atributo de parâmetro\n        this.preco = preco;\n    }\n}"
+    },
+    {
+     "type": "text",
+     "text": "Se você não escrever nenhum construtor, o Java cria um **vazio** automaticamente."
+    }
+   ]
+  },
+  {
+   "id": "jv043",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre membros **static** e de **instância**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Contador {\n    static int total = 0;     // um só, compartilhado pela classe\n    int meu = 0;              // um por objeto\n\n    Contador() { total++; meu++; }\n\n    static int getTotal() { return total; }   // não acessa 'meu' nem 'this'\n}\nnew Contador(); new Contador();\nContador.getTotal();   // 2"
+    }
+   ]
+  },
+  {
+   "id": "jv044",
+   "tags": [
+    "orientação a objetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (static)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Main {\n    static int criados = 0;\n    int id;\n    Main() { id = ++criados; }\n\n    public static void main(String[] args) {\n        Main a = new Main(), b = new Main(), c = new Main();\n        System.out.println(a.id + \" \" + c.id + \" \" + Main.criados);\n    }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "1 3 3"
+    }
+   ]
+  },
+  {
+   "id": "jv045",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Para que servem `equals`, `hashCode` e `toString`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **toString**: texto do objeto (usado no `println`)\n• **equals**: quando dois objetos são **iguais em conteúdo**\n• **hashCode**: número usado por `HashMap`/`HashSet`\n⚠️ Ao sobrescrever `equals`, **sempre** sobrescreva `hashCode` também, senão o objeto “some” em HashSets. Os **records** já geram os três."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "@Override\npublic boolean equals(Object o) {\n    if (this == o) return true;\n    if (!(o instanceof Produto p)) return false;\n    return nome.equals(p.nome);\n}\n@Override\npublic int hashCode() { return Objects.hash(nome); }"
+    }
+   ]
+  },
+  {
+   "id": "jv046",
+   "tags": [
+    "orientação a objetos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (polimorfismo)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Main {\n    interface Pagamento { double taxa(double v); }\n    record Pix() implements Pagamento { public double taxa(double v) { return 0; } }\n    record Cartao(int parcelas) implements Pagamento {\n        public double taxa(double v) { return v * 0.02 * parcelas; }\n    }\n    public static void main(String[] args) {\n        List<Pagamento> formas = List.of(new Pix(), new Cartao(3));\n        for (Pagamento p : formas) System.out.println(p + \" -> \" + p.taxa(100));\n    }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "Pix[] -> 0.0\nCartao[parcelas=3] -> 6.0"
+    },
+    {
+     "type": "text",
+     "text": "Cada implementação calcula a taxa do seu jeito, mas o laço trata todas como `Pagamento`."
+    }
+   ]
+  },
+  {
+   "id": "jv047",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **enums**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public enum Status {\n    PENDENTE(\"Aguardando\"), PAGO(\"Pago\"), CANCELADO(\"Cancelado\");\n\n    private final String rotulo;\n    Status(String rotulo) { this.rotulo = rotulo; }\n    public String rotulo() { return rotulo; }\n}\n\nStatus s = Status.valueOf(\"PAGO\");\ns.rotulo();          // \"Pago\"\nStatus.values();     // todos\ns.ordinal();         // 1"
+    },
+    {
+     "type": "text",
+     "text": "Um conjunto **fixo** de constantes com segurança de tipo — melhor que usar Strings ou números soltos."
+    }
+   ]
+  },
+  {
+   "id": "jv048",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **classes seladas** (sealed, Java 17)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public sealed interface Forma permits Circulo, Quadrado {}\npublic record Circulo(double raio) implements Forma {}\npublic record Quadrado(double lado) implements Forma {}\n\n// o switch sabe que só existem essas duas — não precisa de default\ndouble area = switch (forma) {\n    case Circulo c  -> Math.PI * c.raio() * c.raio();\n    case Quadrado q -> q.lado() * q.lado();\n};"
+    },
+    {
+     "type": "text",
+     "text": "Limitam **quem pode herdar** de uma classe ou interface."
+    }
+   ]
+  },
+  {
+   "id": "jv049",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **composição** e “prefira composição à herança”?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Herança** (“é um”) cria um acoplamento forte. **Composição** (“tem um”) monta objetos a partir de outros, sendo mais flexível."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "// composição: o Carro TEM um Motor\npublic class Carro {\n    private final Motor motor;\n    public Carro(Motor motor) { this.motor = motor; }   // pode receber qualquer motor\n    public void ligar() { motor.partida(); }\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv050",
+   "tags": [
+    "orientação a objetos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **imutabilidade** e por que ela importa?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um objeto **imutável** não muda depois de criado (`String`, `LocalDate`, records). Vantagens: seguro entre **threads**, sem efeitos colaterais, fácil de testar.\nComo fazer: atributos `private final`, sem setters, e cópias de coleções recebidas (`List.copyOf(lista)`)."
+    }
+   ]
+  },
+  {
    "id": "jv016",
    "tags": [
     "coleções",
@@ -459,6 +1032,183 @@
    ]
   },
   {
+   "id": "jv051",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **ArrayList**, **LinkedList**, **HashMap**, **TreeMap** e **LinkedHashMap**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **ArrayList**: acesso por índice rápido; o mais usado\n• **LinkedList**: inserção/remoção rápida nas pontas (fila)\n• **HashMap**: chave → valor, **sem ordem**, muito rápido\n• **LinkedHashMap**: mantém a **ordem de inserção**\n• **TreeMap**: mantém as chaves **ordenadas**\n• **HashSet** / **LinkedHashSet** / **TreeSet**: mesmas ideias, sem repetição"
+    }
+   ]
+  },
+  {
+   "id": "jv052",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (Map)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "String texto = \"banana maçã banana uva banana uva\";\nMap<String, Integer> cont = new TreeMap<>();\nfor (String p : texto.split(\" \")) cont.merge(p, 1, Integer::sum);\nSystem.out.println(cont);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "{banana=3, maçã=1, uva=2}"
+    },
+    {
+     "type": "text",
+     "text": "`merge` soma 1 à contagem existente (ou coloca 1). O **TreeMap** deixa as chaves em ordem alfabética."
+    }
+   ]
+  },
+  {
+   "id": "jv053",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ordenar** com Comparator?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "List<Pessoa> pessoas = new ArrayList<>(lista);\npessoas.sort(Comparator.comparing(Pessoa::idade));\npessoas.sort(Comparator.comparing(Pessoa::idade).reversed());\npessoas.sort(Comparator.comparing(Pessoa::cidade)\n                       .thenComparing(Pessoa::nome));\n\nCollections.max(pessoas, Comparator.comparing(Pessoa::salario));"
+    }
+   ]
+  },
+  {
+   "id": "jv054",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais coleções são **imutáveis** e quais cuidados ter?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "List<String> a = List.of(\"x\", \"y\");     // imutável\na.add(\"z\");                              // UnsupportedOperationException\nList<String> b = new ArrayList<>(a);      // cópia alterável\n\n// ⚠️ remover dentro de um for-each lança ConcurrentModificationException\nlista.removeIf(x -> x.isBlank());         // forma correta"
+    }
+   ]
+  },
+  {
+   "id": "jv055",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Operações **Stream** mais usadas."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "pedidos.stream()\n    .filter(p -> p.valor() > 100)          // filtra\n    .map(Pedido::cliente)                  // transforma\n    .distinct()                            // sem repetidos\n    .sorted()\n    .limit(10)\n    .toList();\n\nlong qtd = lista.stream().filter(...).count();\nboolean algum = lista.stream().anyMatch(p -> p.atrasado());\nOptional<Pedido> maior = lista.stream().max(Comparator.comparing(Pedido::valor));\ndouble media = lista.stream().mapToDouble(Pedido::valor).average().orElse(0);"
+    }
+   ]
+  },
+  {
+   "id": "jv056",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **agrupar** com Collectors?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "Map<String, List<Pedido>> porCliente =\n    pedidos.stream().collect(Collectors.groupingBy(Pedido::cliente));\n\nMap<String, Double> totalPorCliente =\n    pedidos.stream().collect(Collectors.groupingBy(Pedido::cliente,\n                                Collectors.summingDouble(Pedido::valor)));\n\nMap<Boolean, List<Pedido>> grandes =\n    pedidos.stream().collect(Collectors.partitioningBy(p -> p.valor() > 100));\n\nString nomes = clientes.stream().map(Cliente::nome).collect(Collectors.joining(\", \"));"
+    }
+   ]
+  },
+  {
+   "id": "jv057",
+   "tags": [
+    "coleções",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (groupingBy)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "record Venda(String loja, int valor) {}\nvar vendas = List.of(new Venda(\"A\", 10), new Venda(\"B\", 5), new Venda(\"A\", 7));\nvar total = vendas.stream().collect(Collectors.groupingBy(Venda::loja, TreeMap::new, Collectors.summingInt(Venda::valor)));\nSystem.out.println(total);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "{A=17, B=5}"
+    }
+   ]
+  },
+  {
+   "id": "jv058",
+   "tags": [
+    "coleções",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são as **interfaces funcionais** principais?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "Predicate<String> vazio = String::isBlank;       // T → boolean\nFunction<String, Integer> tam = String::length;  // T → R\nConsumer<String> imprime = System.out::println;  // T → nada\nSupplier<LocalDate> hoje = LocalDate::now;       // nada → T\nBinaryOperator<Integer> soma = Integer::sum;     // (T, T) → T\n\nvazio.negate().test(\"oi\");   // true"
+    },
+    {
+     "type": "text",
+     "text": "São o tipo das **lambdas**. Qualquer interface com um só método abstrato pode receber uma lambda (`@FunctionalInterface`)."
+    }
+   ]
+  },
+  {
    "id": "jv020",
    "tags": [
     "exceções e recursos",
@@ -542,6 +1292,143 @@
    ]
   },
   {
+   "id": "jv059",
+   "tags": [
+    "exceções e recursos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como criar e lançar uma **exceção própria**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class SaldoInsuficienteException extends RuntimeException {\n    public SaldoInsuficienteException(double saldo, double valor) {\n        super(\"Saldo %.2f insuficiente para sacar %.2f\".formatted(saldo, valor));\n    }\n}\n\npublic void sacar(double valor) {\n    if (valor > saldo) throw new SaldoInsuficienteException(saldo, valor);\n    saldo -= valor;\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv060",
+   "tags": [
+    "exceções e recursos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (ordem de try/catch/finally)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Main {\n    static int f() {\n        try {\n            System.out.println(\"try\");\n            throw new IllegalStateException(\"x\");\n        } catch (IllegalStateException e) {\n            System.out.println(\"catch \" + e.getMessage());\n            return 1;\n        } finally {\n            System.out.println(\"finally\");\n        }\n    }\n    public static void main(String[] args) { System.out.println(f()); }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "try\ncatch x\nfinally\n1"
+    }
+   ]
+  },
+  {
+   "id": "jv061",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas com **exceções**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Capture a exceção **mais específica** possível, não `Exception` genérica\n• **Nunca** deixe um `catch` vazio — registre (log) ou relance\n• Use **try-with-resources** para arquivos e conexões\n• Exceções são para situações **excepcionais**, não para controlar o fluxo normal\n• Ao relançar, preserve a causa: `throw new MinhaExcecao(\"msg\", e);`"
+    }
+   ]
+  },
+  {
+   "id": "jv062",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como trabalhar com **datas** (java.time)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "LocalDate hoje = LocalDate.now();\nLocalDate natal = LocalDate.of(2026, 12, 25);\nlong dias = ChronoUnit.DAYS.between(hoje, natal);\nLocalDate vencimento = hoje.plusDays(30);\nhoje.getDayOfWeek();\n\nvar fmt = DateTimeFormatter.ofPattern(\"dd/MM/yyyy\");\nhoje.format(fmt);                         // \"23/12/2026\"\nLocalDate.parse(\"25/12/2026\", fmt);\n\nLocalDateTime agora = LocalDateTime.now();\nZonedDateTime sp = ZonedDateTime.now(ZoneId.of(\"America/Sao_Paulo\"));"
+    },
+    {
+     "type": "text",
+     "text": "Tudo em `java.time` é **imutável**. Evite as antigas `Date` e `Calendar`."
+    }
+   ]
+  },
+  {
+   "id": "jv063",
+   "tags": [
+    "exceções e recursos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (java.time)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "import java.time.*;\nimport java.time.temporal.ChronoUnit;\npublic class Main {\n    public static void main(String[] args) {\n        LocalDate d = LocalDate.of(2026, 1, 31);\n        System.out.println(d.plusMonths(1));\n        System.out.println(ChronoUnit.DAYS.between(LocalDate.of(2026, 12, 1), LocalDate.of(2026, 12, 25)));\n        System.out.println(LocalDate.of(2024, 2, 1).lengthOfMonth());\n    }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "2026-02-28\n24\n29"
+    },
+    {
+     "type": "text",
+     "text": "Somar 1 mês a 31/01 dá o **último dia de fevereiro**. 2024 é bissexto."
+    }
+   ]
+  },
+  {
+   "id": "jv064",
+   "tags": [
+    "exceções e recursos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **ler e gravar arquivos** (java.nio)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "Path arq = Path.of(\"dados.txt\");\nFiles.writeString(arq, \"linha 1\\nlinha 2\");\nList<String> linhas = Files.readAllLines(arq);\nString tudo = Files.readString(arq);\n\ntry (Stream<String> s = Files.lines(Path.of(\"grande.csv\"))) {   // sem carregar tudo\n    long erros = s.filter(l -> l.contains(\"ERRO\")).count();\n}\nFiles.exists(arq); Files.createDirectories(Path.of(\"saida/2026\"));"
+    }
+   ]
+  },
+  {
    "id": "jv024",
    "tags": [
     "ecossistema",
@@ -595,6 +1482,216 @@
     {
      "type": "text",
      "text": "• **Stack**: variáveis locais e chamadas de métodos (rápida, por thread)\n• **Heap**: os **objetos** (criados com `new`)\n• **Garbage Collector**: libera automaticamente objetos que não são mais referenciados — não há `free` manual como em C"
+    }
+   ]
+  },
+  {
+   "id": "jv068",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como testar com **JUnit 5**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "import org.junit.jupiter.api.Test;\nimport static org.junit.jupiter.api.Assertions.*;\n\nclass CalculadoraTest {\n    @Test\n    void somaDoisNumeros() {\n        assertEquals(5, new Calculadora().somar(2, 3));\n    }\n    @Test\n    void divisaoPorZeroLancaErro() {\n        assertThrows(ArithmeticException.class, () -> new Calculadora().dividir(1, 0));\n    }\n}"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "mvn test        # ou: gradle test"
+    }
+   ]
+  },
+  {
+   "id": "jv069",
+   "tags": [
+    "ecossistema",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Como é um **controller REST** no Spring Boot?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "@RestController\n@RequestMapping(\"/api/produtos\")\npublic class ProdutoController {\n    private final ProdutoService service;\n    public ProdutoController(ProdutoService service) { this.service = service; }   // injeção\n\n    @GetMapping\n    public List<Produto> listar() { return service.listar(); }\n\n    @GetMapping(\"/{id}\")\n    public ResponseEntity<Produto> buscar(@PathVariable Long id) {\n        return service.buscar(id).map(ResponseEntity::ok).orElse(ResponseEntity.notFound().build());\n    }\n\n    @PostMapping\n    @ResponseStatus(HttpStatus.CREATED)\n    public Produto criar(@RequestBody @Valid Produto p) { return service.salvar(p); }\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv070",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **JPA / Hibernate**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**JPA** é a especificação para mapear objetos Java em tabelas do banco (ORM); **Hibernate** é a implementação mais usada. Com o **Spring Data**, basta declarar a interface:"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "@Entity\npublic class Produto {\n    @Id @GeneratedValue Long id;\n    String nome;\n    BigDecimal preco;\n}\n\npublic interface ProdutoRepository extends JpaRepository<Produto, Long> {\n    List<Produto> findByNomeContainingIgnoreCase(String trecho);   // SQL gerado pelo nome!\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv071",
+   "tags": [
+    "ecossistema",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Por que usar **BigDecimal** para dinheiro?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "System.out.println(0.1 + 0.2);    // 0.30000000000000004 😬\n\nBigDecimal a = new BigDecimal(\"0.1\");      // use String, não double!\nBigDecimal b = new BigDecimal(\"0.2\");\na.add(b);                                    // 0.3\nnew BigDecimal(\"10\").divide(new BigDecimal(\"3\"), 2, RoundingMode.HALF_EVEN);   // 3.33"
+    },
+    {
+     "type": "text",
+     "text": "`double` é binário e não representa centavos com exatidão. Compare BigDecimal com `compareTo`, não `equals` (2.0 e 2.00 diferem no equals)."
+    }
+   ]
+  },
+  {
+   "id": "jv072",
+   "tags": [
+    "ecossistema",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (BigDecimal)"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "import java.math.*;\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(0.1 + 0.2 == 0.3);\n        BigDecimal t = new BigDecimal(\"0.1\").add(new BigDecimal(\"0.2\"));\n        System.out.println(t.compareTo(new BigDecimal(\"0.3\")) == 0);\n        System.out.println(new BigDecimal(\"2.0\").equals(new BigDecimal(\"2.00\")));\n    }\n}"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "false\ntrue\nfalse"
+    }
+   ]
+  },
+  {
+   "id": "jv073",
+   "tags": [
+    "ecossistema",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Encontre os problemas:"
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "public class Conta {\n    public double saldo;\n    public void sacar(double v) { saldo = saldo - v; }\n}\nif (nome == \"Ana\") { ... }\ntry { ... } catch (Exception e) { }"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **saldo público** → deveria ser `private`, com validação no `sacar` (encapsulamento)\n2. **double para dinheiro** → use `BigDecimal`\n3. **sacar sem verificar** valor negativo ou saldo insuficiente\n4. **`==` com String** → use `\"Ana\".equals(nome)`\n5. **catch vazio** → o erro some sem deixar rastro; registre ou trate"
+    }
+   ]
+  },
+  {
+   "id": "jv065",
+   "tags": [
+    "concorrência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como rodar tarefas em **paralelo** em Java?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "// tarefas assíncronas\nCompletableFuture<String> f = CompletableFuture.supplyAsync(() -> buscarDados());\nf.thenApply(String::toUpperCase).thenAccept(System.out::println);\n\n// pool de threads\ntry (ExecutorService pool = Executors.newFixedThreadPool(4)) {\n    Future<Integer> r = pool.submit(() -> calcular());\n    r.get();\n}"
+    }
+   ]
+  },
+  {
+   "id": "jv066",
+   "tags": [
+    "concorrência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **virtual threads** (Java 21)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Threads **leves**, gerenciadas pela JVM: dá para criar **milhões** delas. Ideais para servidores com muitas operações de espera (rede, banco), com código simples e bloqueante."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "try (var exec = Executors.newVirtualThreadPerTaskExecutor()) {\n    for (int i = 0; i < 10_000; i++) {\n        exec.submit(() -> chamarApi());\n    }\n}\nThread.startVirtualThread(() -> System.out.println(\"oi\"));"
+    }
+   ]
+  },
+  {
+   "id": "jv067",
+   "tags": [
+    "concorrência",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é uma **condição de corrida** e como evitar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando várias threads alteram o **mesmo dado** ao mesmo tempo e o resultado depende da ordem — por exemplo, `contador++` não é uma operação única."
+    },
+    {
+     "type": "code",
+     "lang": "java",
+     "code": "// soluções\nsynchronized void incrementar() { contador++; }        // trava\nAtomicInteger contador = new AtomicInteger();           // operação atômica\ncontador.incrementAndGet();\nMap<String, Integer> m = new ConcurrentHashMap<>();     // coleção segura"
     }
    ]
   }

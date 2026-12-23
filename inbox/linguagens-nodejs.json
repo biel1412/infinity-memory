@@ -1,6 +1,6 @@
 {
  "id": "linguagens-nodejs",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -68,6 +68,108 @@
      "type": "code",
      "lang": "bash",
      "code": "node                 # REPL interativo\nnode app.js          # executa um arquivo\nnode --watch app.js  # reinicia ao salvar (Node 18+)\nnode -v              # versão"
+    }
+   ]
+  },
+  {
+   "id": "nd019",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a **arquitetura** do Node.js?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **V8**: compila o JavaScript para código de máquina\n• **libuv**: a biblioteca em C que cuida do **event loop** e de um **pool de threads** para operações de arquivo, DNS e criptografia\n• Seu código JS roda numa **única thread**; as operações de E/S são feitas em segundo plano e avisam por callback/Promise\nConsequência: o Node é ótimo para E/S, mas uma conta **pesada de CPU** trava todas as requisições."
+    }
+   ]
+  },
+  {
+   "id": "nd020",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais são as **fases do event loop** do Node?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. **timers**: `setTimeout`, `setInterval`\n2. **pending callbacks**\n3. **poll**: espera e processa E/S\n4. **check**: `setImmediate`\n5. **close callbacks**\nEntre cada fase rodam as **microtarefas**: primeiro `process.nextTick`, depois as Promises."
+    }
+   ]
+  },
+  {
+   "id": "nd021",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Por que este servidor fica **lento para todos** enquanto calcula?"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "app.get(\"/relatorio\", (req, res) => {\n  let soma = 0;\n  for (let i = 0; i < 5e9; i++) soma += i;   // vários segundos de CPU\n  res.json({ soma });\n});"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O laço **bloqueia a única thread** do JavaScript: enquanto ele roda, o Node não atende **nenhuma** outra requisição.\nSoluções: mover o cálculo para um **Worker Thread**, uma fila de tarefas (BullMQ), um processo separado — ou otimizar o algoritmo."
+    }
+   ]
+  },
+  {
+   "id": "nd022",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **Worker Threads** para tarefas pesadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// principal.mjs\nimport { Worker } from \"node:worker_threads\";\nconst w = new Worker(new URL(\"./calculo.mjs\", import.meta.url), { workerData: 5e8 });\nw.on(\"message\", r => console.log(\"resultado:\", r));\n\n// calculo.mjs\nimport { parentPort, workerData } from \"node:worker_threads\";\nlet soma = 0;\nfor (let i = 0; i < workerData; i++) soma += i;\nparentPort.postMessage(soma);"
+    }
+   ]
+  },
+  {
+   "id": "nd023",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar o **top-level await** e o `import.meta`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// em ES Modules, await pode ficar fora de função\nconst config = JSON.parse(await readFile(\"config.json\", \"utf8\"));\n\nimport.meta.url        // file:///projeto/app.mjs\nimport.meta.dirname    // pasta do arquivo (Node 20.11+), substitui __dirname\nimport.meta.filename"
     }
    ]
   },
@@ -154,6 +256,84 @@
     {
      "type": "text",
      "text": "O prefixo `node:` deixa claro que é um módulo **nativo**."
+    }
+   ]
+  },
+  {
+   "id": "nd024",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como é um **package.json** típico?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "json",
+     "code": "{\n  \"name\": \"api-tarefas\",\n  \"version\": \"1.0.0\",\n  \"type\": \"module\",\n  \"main\": \"src/index.js\",\n  \"scripts\": {\n    \"dev\": \"node --watch src/index.js\",\n    \"start\": \"node src/index.js\",\n    \"test\": \"node --test\"\n  },\n  \"dependencies\": { \"express\": \"^5.1.0\" },\n  \"devDependencies\": { \"eslint\": \"^9.0.0\" },\n  \"engines\": { \"node\": \">=22\" }\n}"
+    }
+   ]
+  },
+  {
+   "id": "nd025",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Comandos **npm** do dia a dia."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "npm install            # instala tudo do package.json (atalho: npm i)\nnpm ci                 # instalação limpa e exata (CI/produção)\nnpm i pacote@2.1.0     # versão específica\nnpm update             # atualiza dentro das faixas permitidas\nnpm outdated           # o que está desatualizado\nnpm audit              # vulnerabilidades conhecidas\nnpm audit fix\nnpm ls pacote          # quem depende dele\nnpm run                # lista os scripts\nnpm publish            # publica seu pacote"
+    }
+   ]
+  },
+  {
+   "id": "nd026",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **dependencies** e **devDependencies**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **dependencies**: necessárias para o app **rodar** em produção (express, um driver de banco)\n• **devDependencies**: só para **desenvolver** e testar (eslint, testes, bundlers, TypeScript) — `npm install -D`\nEm produção: `npm ci --omit=dev` instala só as dependências reais."
+    }
+   ]
+  },
+  {
+   "id": "nd027",
+   "tags": [
+    "npm e módulos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Alternativas ao npm: **pnpm**, **yarn** e **bun**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **pnpm**: muito rápido e economiza disco (compartilha pacotes entre projetos)\n• **yarn**: alternativa clássica do Facebook\n• **Bun** e **Deno**: outros *runtimes* de JavaScript, que também executam código e gerenciam pacotes\nTodos leem o mesmo `package.json`; escolha um por projeto e mantenha só **um** arquivo de lock."
     }
    ]
   },
@@ -333,6 +513,202 @@
    ]
   },
   {
+   "id": "nd028",
+   "tags": [
+    "módulos nativos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (os e url)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { URL } from \"node:url\";\nconst u = new URL(\"https://loja.com:8080/produtos?cat=livros&page=2#topo\");\nconsole.log(u.hostname, u.port, u.pathname);\nconsole.log(u.searchParams.get(\"cat\"), u.searchParams.get(\"page\"));\nu.searchParams.set(\"page\", \"3\");\nconsole.log(u.search);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "loja.com 8080 /produtos\nlivros 2\n?cat=livros&page=3"
+    },
+    {
+     "type": "text",
+     "text": "Use `URL` e `URLSearchParams` em vez de montar URLs com concatenação de strings."
+    }
+   ]
+  },
+  {
+   "id": "nd029",
+   "tags": [
+    "módulos nativos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (EventEmitter)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { EventEmitter } from \"node:events\";\nclass Pedido extends EventEmitter {\n  pagar(valor) { this.emit(\"pago\", valor); }\n}\nconst p = new Pedido();\np.on(\"pago\", v => console.log(\"e-mail enviado:\", v));\np.once(\"pago\", v => console.log(\"nota fiscal:\", v));\np.pagar(50);\np.pagar(70);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "e-mail enviado: 50\nnota fiscal: 50\ne-mail enviado: 70"
+    },
+    {
+     "type": "text",
+     "text": "`on` escuta sempre; `once` só na primeira vez."
+    }
+   ]
+  },
+  {
+   "id": "nd030",
+   "tags": [
+    "módulos nativos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · O que imprime? (crypto)"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { createHash, randomUUID } from \"node:crypto\";\nconst hash = createHash(\"sha256\").update(\"senha123\").digest(\"hex\");\nconsole.log(hash.length, hash.slice(0, 8));\nconsole.log(randomUUID().length);"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "64 55a5e9e7\n36"
+    },
+    {
+     "type": "text",
+     "text": "SHA-256 gera 64 caracteres hexadecimais. ⚠️ Para **senhas**, não use SHA puro: use **bcrypt**, **argon2** ou `crypto.scrypt`, que são lentos de propósito e têm sal."
+    }
+   ]
+  },
+  {
+   "id": "nd031",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **listar e percorrer** pastas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { readdir, stat } from \"node:fs/promises\";\nimport path from \"node:path\";\n\nconst itens = await readdir(\"docs\", { withFileTypes: true, recursive: true });\nfor (const item of itens) {\n  if (item.isFile() && item.name.endsWith(\".md\")) {\n    const caminho = path.join(item.parentPath, item.name);\n    const { size } = await stat(caminho);\n    console.log(caminho, size, \"bytes\");\n  }\n}"
+    }
+   ]
+  },
+  {
+   "id": "nd032",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **executar comandos** do sistema?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { execFile } from \"node:child_process\";\nimport { promisify } from \"node:util\";\nconst run = promisify(execFile);\n\nconst { stdout } = await run(\"git\", [\"log\", \"--oneline\", \"-5\"]);\nconsole.log(stdout);"
+    },
+    {
+     "type": "text",
+     "text": "Prefira `execFile`/`spawn` com os argumentos **separados**: `exec` com texto montado a partir de dados do usuário abre brecha para **injeção de comandos**."
+    }
+   ]
+  },
+  {
+   "id": "nd033",
+   "tags": [
+    "módulos nativos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Script de linha de comando com **argumentos**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "#!/usr/bin/env node\n// contar.mjs  →  node contar.mjs arquivo.txt --palavra erro\nimport { parseArgs } from \"node:util\";\nimport { readFile } from \"node:fs/promises\";\n\nconst { values, positionals } = parseArgs({\n  allowPositionals: true,\n  options: { palavra: { type: \"string\", short: \"p\" } },\n});\nconst texto = await readFile(positionals[0], \"utf8\");\nconst n = texto.split(values.palavra ?? \" \").length - 1;\nconsole.log(`\"${values.palavra}\" aparece ${n} vezes`);"
+    }
+   ]
+  },
+  {
+   "id": "nd034",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer requisições HTTP no Node (**fetch**)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// fetch é nativo desde o Node 18\nconst resp = await fetch(\"https://api.github.com/users/octocat\", {\n  headers: { \"User-Agent\": \"meu-app\" },\n  signal: AbortSignal.timeout(5000),\n});\nif (!resp.ok) throw new Error(`HTTP ${resp.status}`);\nconst dados = await resp.json();"
+    }
+   ]
+  },
+  {
+   "id": "nd035",
+   "tags": [
+    "módulos nativos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como escrever **testes** sem bibliotecas (`node:test`)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// soma.test.mjs\nimport { test } from \"node:test\";\nimport assert from \"node:assert/strict\";\nimport { soma } from \"./soma.mjs\";\n\ntest(\"soma dois números\", () => {\n  assert.equal(soma(2, 3), 5);\n});\ntest(\"rejeita texto\", () => {\n  assert.throws(() => soma(\"a\", 1), TypeError);\n});"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "node --test            # roda todos os *.test.mjs"
+    }
+   ]
+  },
+  {
    "id": "nd015",
    "tags": [
     "express e APIs",
@@ -411,6 +787,266 @@
     {
      "type": "text",
      "text": "• Segredos em **variáveis de ambiente**, nunca no código\n• **Validar** todas as entradas (zod, joi)\n• Senhas com **hash** (bcrypt ou argon2), nunca em texto\n• Consultas ao banco **parametrizadas** (evita SQL injection)\n• **helmet** (cabeçalhos de segurança), **CORS** restrito e **rate limit**\n• Manter dependências atualizadas: `npm audit`, `npm outdated`"
+    }
+   ]
+  },
+  {
+   "id": "nd036",
+   "tags": [
+    "express e APIs",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · API **CRUD** completa com Express."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import express from \"express\";\nconst app = express();\napp.use(express.json());\n\nlet produtos = [{ id: 1, nome: \"Café\", preco: 7.5 }];\nlet proximoId = 2;\n\napp.get(\"/produtos\", (req, res) => {\n  const { busca } = req.query;                       // /produtos?busca=caf\n  res.json(busca ? produtos.filter(p => p.nome.toLowerCase().includes(busca)) : produtos);\n});\napp.post(\"/produtos\", (req, res) => {\n  const { nome, preco } = req.body;\n  if (!nome || preco <= 0) return res.status(400).json({ erro: \"Dados inválidos\" });\n  const novo = { id: proximoId++, nome, preco };\n  produtos.push(novo);\n  res.status(201).json(novo);\n});\napp.put(\"/produtos/:id\", (req, res) => {\n  const p = produtos.find(x => x.id === Number(req.params.id));\n  if (!p) return res.sendStatus(404);\n  Object.assign(p, req.body);\n  res.json(p);\n});\napp.delete(\"/produtos/:id\", (req, res) => {\n  produtos = produtos.filter(x => x.id !== Number(req.params.id));\n  res.sendStatus(204);\n});\napp.listen(3000);"
+    }
+   ]
+  },
+  {
+   "id": "nd037",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre **req.params**, **req.query** e **req.body**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// GET /usuarios/42/pedidos?status=pago&page=2\napp.get(\"/usuarios/:id/pedidos\", (req, res) => {\n  req.params.id;       // \"42\"   → parte da rota\n  req.query.status;    // \"pago\" → depois do ?\n  req.query.page;      // \"2\"    (sempre string!)\n});\n\n// POST com JSON no corpo\napp.post(\"/usuarios\", (req, res) => {\n  req.body.nome;       // precisa do app.use(express.json())\n});"
+    }
+   ]
+  },
+  {
+   "id": "nd038",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **organizar** uma API Express em camadas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "src/\n  index.js          sobe o servidor\n  app.js            cria o app e registra middlewares e rotas\n  routes/           rotas (só recebem e respondem)\n    produtos.js\n  controllers/      lê req, chama o service, monta a resposta\n  services/         regras de negócio\n  repositories/     acesso ao banco\n  middlewares/      autenticação, erros, validação"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// routes/produtos.js\nimport { Router } from \"express\";\nconst r = Router();\nr.get(\"/\", listar);\nr.post(\"/\", validar(schemaProduto), criar);\nexport default r;\n\n// app.js\napp.use(\"/api/produtos\", rotasProdutos);"
+    }
+   ]
+  },
+  {
+   "id": "nd039",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **validar** dados de entrada (zod)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { z } from \"zod\";\n\nconst Produto = z.object({\n  nome: z.string().min(2),\n  preco: z.number().positive(),\n  email: z.string().email().optional(),\n});\n\napp.post(\"/produtos\", (req, res) => {\n  const r = Produto.safeParse(req.body);\n  if (!r.success) return res.status(400).json(r.error.flatten());\n  salvar(r.data);   // dados já validados e tipados\n  res.sendStatus(201);\n});"
+    }
+   ]
+  },
+  {
+   "id": "nd040",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona a autenticação com **JWT**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. O usuário faz login com usuário e senha\n2. O servidor confere a senha (hash) e devolve um **token** assinado\n3. O cliente envia o token em cada requisição: `Authorization: Bearer <token>`\n4. Um middleware **verifica a assinatura** e libera o acesso"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import jwt from \"jsonwebtoken\";\nconst token = jwt.sign({ id: usuario.id, papel: \"admin\" }, process.env.JWT_SECRET, { expiresIn: \"1h\" });\n\nfunction autenticar(req, res, next) {\n  const t = req.headers.authorization?.replace(\"Bearer \", \"\");\n  try { req.usuario = jwt.verify(t, process.env.JWT_SECRET); next(); }\n  catch { res.status(401).json({ erro: \"Token inválido\" }); }\n}"
+    },
+    {
+     "type": "text",
+     "text": "⚠️ O conteúdo do JWT é apenas **codificado**, não cifrado: não coloque senhas nem dados sensíveis nele."
+    }
+   ]
+  },
+  {
+   "id": "nd041",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como conectar a um **banco de dados**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// PostgreSQL com o pacote pg\nimport pg from \"pg\";\nconst pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });\n\nconst { rows } = await pool.query(\n  \"SELECT * FROM produtos WHERE preco < $1 ORDER BY nome\",\n  [100]                               // parâmetro: evita SQL injection\n);"
+    },
+    {
+     "type": "text",
+     "text": "Alternativas: **Prisma** e **Drizzle** (ORMs com tipos), **SQLite** (`node:sqlite`, nativo no Node 22.5+), **MongoDB** com mongoose."
+    }
+   ]
+  },
+  {
+   "id": "nd042",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é **CORS** e como configurar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Por segurança, o navegador bloqueia que uma página de **outro domínio** leia a resposta da sua API. O servidor precisa autorizar explicitamente com cabeçalhos CORS."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import cors from \"cors\";\napp.use(cors({ origin: [\"https://meusite.com\"], credentials: true }));"
+    },
+    {
+     "type": "text",
+     "text": "CORS é aplicado pelo **navegador**: não protege a API contra scripts ou outros servidores — para isso servem autenticação e rate limit."
+    }
+   ]
+  },
+  {
+   "id": "nd043",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **tratar erros** em rotas async no Express?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "// Express 5: erros lançados em funções async vão direto para o middleware de erro\napp.get(\"/produtos/:id\", async (req, res) => {\n  const p = await repo.buscar(req.params.id);\n  if (!p) throw new NaoEncontrado(\"Produto\");\n  res.json(p);\n});\n\napp.use((err, req, res, next) => {\n  const status = err.status ?? 500;\n  if (status === 500) console.error(err);             // log só do inesperado\n  res.status(status).json({ erro: status === 500 ? \"Erro interno\" : err.message });\n});"
+    },
+    {
+     "type": "text",
+     "text": "No Express 4 era preciso um `try/catch` em cada rota (ou um wrapper)."
+    }
+   ]
+  },
+  {
+   "id": "nd044",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como colocar uma API Node em **produção**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• `NODE_ENV=production` e `npm ci --omit=dev`\n• Configuração por **variáveis de ambiente**\n• Um gerenciador que reinicia em caso de queda: **PM2**, **systemd** ou **Docker**\n• Um **proxy reverso** (Nginx) na frente, com HTTPS\n• **Logs** estruturados (pino) e monitoramento\n• Desligamento gracioso: ao receber `SIGTERM`, pare de aceitar conexões e termine as que estão em andamento\nPlataformas prontas: Render, Railway, Fly.io, AWS, Azure."
+    }
+   ]
+  },
+  {
+   "id": "nd045",
+   "tags": [
+    "express e APIs",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Exemplo de **Dockerfile** para uma API Node."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "FROM node:22-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci --omit=dev\nCOPY . .\nENV NODE_ENV=production\nUSER node\nEXPOSE 3000\nCMD [\"node\", \"src/index.js\"]"
+    },
+    {
+     "type": "text",
+     "text": "Copiar o `package*.json` **antes** do código aproveita o cache do Docker: as dependências só são reinstaladas quando mudam."
+    }
+   ]
+  },
+  {
+   "id": "nd046",
+   "tags": [
+    "express e APIs",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **WebSockets** e quando usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Uma conexão **permanente e bidirecional** entre navegador e servidor: o servidor pode **enviar** dados sem o cliente pedir. Para chats, notificações, painéis em tempo real e jogos."
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "import { WebSocketServer } from \"ws\";\nconst wss = new WebSocketServer({ port: 8080 });\nwss.on(\"connection\", socket => {\n  socket.on(\"message\", msg => {\n    for (const c of wss.clients) c.send(`eco: ${msg}`);   // envia a todos\n  });\n});"
+    },
+    {
+     "type": "text",
+     "text": "Biblioteca popular de mais alto nível: **Socket.IO**."
     }
    ]
   }

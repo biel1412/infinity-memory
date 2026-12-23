@@ -1,6 +1,6 @@
 {
  "id": "linguagens-css",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -180,6 +180,112 @@
    ]
   },
   {
+   "id": "css021",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é a **cascata** do CSS?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Quando duas regras definem a mesma propriedade, o navegador decide por esta ordem:\n1. **Origem e importância** (`!important`, estilos do usuário, do navegador)\n2. **Camadas** (`@layer`)\n3. **Especificidade**\n4. **Ordem no código** — a que vem depois vence\nEntender isso resolve a maioria dos “por que meu CSS não funciona?”."
+    }
+   ]
+  },
+  {
+   "id": "css022",
+   "tags": [
+    "fundamentos",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Calcule a especificidade e diga qual vence: `.menu li a` × `#topo a`"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Conta-se (ids, classes/atributos/pseudo-classes, tags):\n• `.menu li a` → (0, 1, 2)\n• `#topo a` → (1, 0, 1)\nVence **`#topo a`**: um id pesa mais que qualquer quantidade de classes."
+    }
+   ]
+  },
+  {
+   "id": "css023",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Seletores modernos: `:is()`, `:where()` e `:has()`."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "/* :is agrupa (assume a maior especificidade da lista) */\n:is(header, footer) a:hover { color: var(--primaria); }\n\n/* :where faz o mesmo com especificidade ZERO — ótimo para estilos base */\n:where(ul, ol) { padding-left: 1.2rem; }\n\n/* :has = “seletor de pai” */\n.card:has(img) { padding: 0; }            /* card que contém imagem */\nform:has(input:invalid) button { opacity: .5; }\nlabel:has(input:checked) { font-weight: 700; }"
+    }
+   ]
+  },
+  {
+   "id": "css024",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como organizar o CSS com **@layer** e **nesting**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "@layer base, componentes, utilitarios;   /* ordem de prioridade */\n\n@layer base {\n  body { font-family: system-ui; }\n}\n@layer componentes {\n  .card {\n    padding: 1rem;\n    & h2 { margin: 0; }          /* nesting nativo */\n    &:hover { box-shadow: 0 4px 12px #0002; }\n    @media (width > 600px) { padding: 2rem; }\n  }\n}"
+    },
+    {
+     "type": "text",
+     "text": "Camadas declaradas **depois** vencem, independentemente da especificidade."
+    }
+   ]
+  },
+  {
+   "id": "css025",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **reset** ou **normalize** de CSS?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Cada navegador tem estilos padrão diferentes. Um *reset* moderno uniformiza o ponto de partida:"
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "*, *::before, *::after { box-sizing: border-box; }\n* { margin: 0; }\nbody { line-height: 1.5; -webkit-font-smoothing: antialiased; }\nimg, picture, video, svg { display: block; max-width: 100%; }\ninput, button, textarea, select { font: inherit; }\np, h1, h2, h3 { overflow-wrap: break-word; }"
+    }
+   ]
+  },
+  {
    "id": "css009",
    "tags": [
     "box model",
@@ -259,6 +365,123 @@
      "type": "code",
      "lang": "css",
      "code": ":root {\n  --cor-primaria: #4F46E5;\n  --raio: 12px;\n}\n.botao {\n  background: var(--cor-primaria);\n  border-radius: var(--raio);\n}\n@media (prefers-color-scheme: dark) {\n  :root { --cor-primaria: #818CF8; }   /* tema escuro */\n}"
+    }
+   ]
+  },
+  {
+   "id": "css026",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é o **colapso de margens**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Margens **verticais** de blocos vizinhos **não se somam**: fica a **maior**. Também acontece entre pai e primeiro/último filho."
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "h2 { margin-bottom: 20px; }\np  { margin-top: 30px; }\n/* distância entre eles: 30px, não 50px */"
+    },
+    {
+     "type": "text",
+     "text": "Não acontece em **flex** e **grid**, nem com padding/borda separando. Usar `gap` evita o problema."
+    }
+   ]
+  },
+  {
+   "id": "css027",
+   "tags": [
+    "box model",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a largura total visível de `.caixa`?"
+    },
+    {
+     "type": "code",
+     "lang": "bash",
+     "code": "# .caixa { width: 200px; padding: 20px; border: 5px solid; }\n# (sem box-sizing: border-box)\necho $(( 200 + 2*20 + 2*5 ))px"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "text",
+     "code": "250px"
+    },
+    {
+     "type": "text",
+     "text": "Com o padrão `content-box`, padding e borda **somam** à largura. Com `box-sizing: border-box`, o total seria **200px**."
+    }
+   ]
+  },
+  {
+   "id": "css028",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como controlar **overflow** (conteúdo que transborda)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".caixa { overflow: hidden; }   /* corta */\n.caixa { overflow: auto; }     /* rolagem só se precisar */\n.tabela-larga { overflow-x: auto; }   /* rola na horizontal no celular */\n\n.texto { overflow-wrap: anywhere; }   /* quebra URLs gigantes */\n.linhas { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }   /* 3 linhas e “…” */"
+    }
+   ]
+  },
+  {
+   "id": "css029",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Bordas, sombras e cantos."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".card {\n  border: 1px solid #e5e7eb;\n  border-radius: 16px;\n  box-shadow: 0 1px 2px #0000000d, 0 8px 24px #0000001a;   /* sombras em camadas */\n  outline: 2px solid transparent;\n}\n.avatar { border-radius: 50%; aspect-ratio: 1; object-fit: cover; }\n.pill   { border-radius: 999px; }"
+    }
+   ]
+  },
+  {
+   "id": "css030",
+   "tags": [
+    "box model",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **imagens de fundo**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".banner {\n  background-image: linear-gradient(#0008, #0008), url(praia.jpg);   /* escurece a foto */\n  background-size: cover;        /* preenche, cortando se precisar */\n  background-position: center;\n  background-repeat: no-repeat;\n  min-height: 60vh;\n}\nimg.capa { width: 100%; height: 300px; object-fit: cover; }   /* para <img> */"
     }
    ]
   },
@@ -364,6 +587,169 @@
    ]
   },
   {
+   "id": "css031",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Propriedades dos **itens** no Flexbox."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".item {\n  flex-grow: 1;      /* quanto cresce no espaço livre */\n  flex-shrink: 0;    /* não encolhe */\n  flex-basis: 200px; /* tamanho inicial */\n  /* atalho: flex: 1 0 200px; */\n  align-self: flex-end;   /* alinhamento só deste item */\n  order: -1;              /* muda a ordem visual (cuidado com acessibilidade) */\n}\n.logo { margin-right: auto; }   /* empurra o resto para a direita */"
+    }
+   ]
+  },
+  {
+   "id": "css032",
+   "tags": [
+    "layout",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Barra de navegação com **Flexbox**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<nav class=\"barra\">\n  <a class=\"logo\" href=\"/\">Loja</a>\n  <a href=\"/produtos\">Produtos</a>\n  <a href=\"/contato\">Contato</a>\n  <button>Entrar</button>\n</nav>"
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".barra {\n  display: flex;\n  align-items: center;\n  gap: 1.5rem;\n  padding: 1rem 2rem;\n}\n.barra .logo { margin-right: auto; font-weight: 700; }\n\n@media (max-width: 600px) {\n  .barra { flex-wrap: wrap; gap: .75rem; }\n}"
+    }
+   ]
+  },
+  {
+   "id": "css033",
+   "tags": [
+    "layout",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Layout de página com **Grid** e áreas nomeadas."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".pagina {\n  display: grid;\n  grid-template-areas:\n    \"cabecalho cabecalho\"\n    \"lateral   conteudo\"\n    \"rodape    rodape\";\n  grid-template-columns: 250px 1fr;\n  grid-template-rows: auto 1fr auto;\n  min-height: 100dvh;\n}\nheader { grid-area: cabecalho; }\naside  { grid-area: lateral; }\nmain   { grid-area: conteudo; }\nfooter { grid-area: rodape; }\n\n@media (max-width: 700px) {\n  .pagina {\n    grid-template-areas: \"cabecalho\" \"conteudo\" \"lateral\" \"rodape\";\n    grid-template-columns: 1fr;\n  }\n}"
+    }
+   ]
+  },
+  {
+   "id": "css034",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **posicionar itens** no Grid manualmente?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }\n.destaque {\n  grid-column: 1 / 3;     /* da linha 1 até a 3 = ocupa 2 colunas */\n  grid-row: span 2;       /* ocupa 2 linhas */\n}\n.inteiro { grid-column: 1 / -1; }   /* ocupa a largura toda */\n.centro  { place-items: center; }   /* align + justify de uma vez */"
+    }
+   ]
+  },
+  {
+   "id": "css035",
+   "tags": [
+    "layout",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual a diferença entre `auto-fit` e `auto-fill` em `repeat(auto-fit, minmax(200px, 1fr))`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Ambos criam **quantas colunas couberem** com no mínimo 200px.\n• **auto-fit**: se sobrar espaço, as colunas vazias **somem** e os itens **esticam** para ocupar a linha\n• **auto-fill**: mantém as colunas vazias “reservadas” — os itens **não esticam**\nCom poucos itens, auto-fit dá cards largos e auto-fill dá cards de largura fixa."
+    }
+   ]
+  },
+  {
+   "id": "css036",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **centralizar** de todas as formas?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "/* texto ou inline */\n.a { text-align: center; }\n\n/* bloco com largura */\n.b { width: 600px; margin-inline: auto; }\n\n/* qualquer coisa, nos dois eixos */\n.c { display: grid; place-items: center; }\n.d { display: flex; justify-content: center; align-items: center; }\n\n/* sobre outro elemento */\n.e { position: absolute; inset: 0; margin: auto; width: fit-content; height: fit-content; }"
+    }
+   ]
+  },
+  {
+   "id": "css037",
+   "tags": [
+    "layout",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como funciona o **z-index** e o contexto de empilhamento?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "O `z-index` define quem fica **na frente** — mas só funciona em elementos **posicionados** (relative, absolute, fixed, sticky) ou filhos de flex/grid.\nAlgumas propriedades criam um novo **contexto de empilhamento** (`opacity < 1`, `transform`, `filter`, `position: fixed`): o z-index de um filho **não escapa** do pai. Por isso um modal com `z-index: 9999` pode ficar atrás de algo."
+    }
+   ]
+  },
+  {
+   "id": "css038",
+   "tags": [
+    "layout",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Cabeçalho **fixo** que acompanha a rolagem."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "header {\n  position: sticky;\n  top: 0;\n  z-index: 10;\n  background: rgb(255 255 255 / 80%);\n  backdrop-filter: blur(8px);    /* efeito vidro */\n}\n\nhtml { scroll-padding-top: 80px; }   /* âncoras não ficam escondidas sob o header */"
+    }
+   ]
+  },
+  {
    "id": "css018",
    "tags": [
     "responsivo e efeitos",
@@ -428,6 +814,244 @@
      "type": "code",
      "lang": "css",
      "code": "body {\n  font-family: \"Inter\", system-ui, sans-serif;\n  font-size: 1rem;\n  line-height: 1.6;\n  color: #1f2937;\n}\nh1 { font-weight: 700; letter-spacing: -0.02em; }\n.centro { text-align: center; }\n.cortado { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }"
+    }
+   ]
+  },
+  {
+   "id": "css039",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **container queries**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Como media queries, mas reagem ao tamanho do **container**, não da tela — um componente se adapta onde quer que seja colocado."
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".lista-cards { container-type: inline-size; }\n\n.card { display: grid; gap: 1rem; }\n@container (min-width: 500px) {\n  .card { grid-template-columns: 150px 1fr; }   /* imagem ao lado do texto */\n}"
+    }
+   ]
+  },
+  {
+   "id": "css040",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **tipografia fluida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "h1 { font-size: clamp(1.75rem, 1rem + 3vw, 3.5rem); }\np  { font-size: clamp(1rem, .95rem + .25vw, 1.125rem); max-width: 65ch; }"
+    },
+    {
+     "type": "text",
+     "text": "`clamp(mínimo, ideal, máximo)` cresce com a tela sem passar dos limites. `65ch` (≈ 65 caracteres) é uma largura confortável de leitura."
+    }
+   ]
+  },
+  {
+   "id": "css041",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como implementar **modo escuro**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ":root {\n  color-scheme: light dark;            /* barras de rolagem e formulários também */\n  --fundo: #ffffff;\n  --texto: #111827;\n}\n@media (prefers-color-scheme: dark) {\n  :root { --fundo: #0b1020; --texto: #e5e7eb; }\n}\n[data-tema=\"escuro\"] { --fundo: #0b1020; --texto: #e5e7eb; }   /* botão manual */\n\nbody { background: var(--fundo); color: var(--texto); }\n/* ou, moderno: color: light-dark(#111827, #e5e7eb); */"
+    }
+   ]
+  },
+  {
+   "id": "css042",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **transform** e **filter**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".a { transform: translate(10px, -5px) rotate(15deg) scale(1.1); }\n.b { transform: translateY(-4px); transition: transform .2s; }   /* “levantar” no hover */\n.c { filter: grayscale(1) blur(2px) brightness(.8); }\n.d { filter: drop-shadow(0 4px 6px #0004); }   /* sombra que respeita a transparência do PNG */"
+    }
+   ]
+  },
+  {
+   "id": "css043",
+   "tags": [
+    "responsivo e efeitos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Botão completo com estados e acessibilidade."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".btn {\n  display: inline-flex; align-items: center; gap: .5rem;\n  padding: .75rem 1.25rem;\n  border: 0; border-radius: 12px;\n  background: var(--primaria, #4F46E5); color: white;\n  font-weight: 600; cursor: pointer;\n  transition: transform .15s, background .15s;\n}\n.btn:hover        { background: #4338CA; }\n.btn:active       { transform: scale(.97); }\n.btn:focus-visible { outline: 3px solid #A5B4FC; outline-offset: 2px; }\n.btn:disabled     { opacity: .5; cursor: not-allowed; }"
+    }
+   ]
+  },
+  {
+   "id": "css044",
+   "tags": [
+    "responsivo e efeitos",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Animação de **carregando** (spinner) só com CSS."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "css",
+     "code": ".spinner {\n  width: 32px; aspect-ratio: 1;\n  border: 4px solid #e5e7eb;\n  border-top-color: #4F46E5;\n  border-radius: 50%;\n  animation: girar .8s linear infinite;\n}\n@keyframes girar { to { transform: rotate(360deg); } }"
+    }
+   ]
+  },
+  {
+   "id": "css045",
+   "tags": [
+    "responsivo e efeitos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **funções de tempo** existem nas transições?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **ease** (padrão): começa devagar, acelera e desacelera\n• **linear**: velocidade constante (bom para rotações)\n• **ease-in**: começa devagar (bom para elementos **saindo**)\n• **ease-out**: termina devagar (bom para elementos **entrando**)\n• **cubic-bezier(...)** e **steps(n)**: curvas personalizadas e animação quadro a quadro\nDurações típicas de interface: **150 a 300 ms**."
+    }
+   ]
+  },
+  {
+   "id": "css046",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **nomear classes** de forma organizada (BEM)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**BEM**: **Bloco**__**Elemento**--**Modificador**. Evita conflitos e deixa claro o que cada classe faz."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<div class=\"card card--destaque\">\n  <img class=\"card__imagem\" src=\"...\" alt=\"...\">\n  <h3 class=\"card__titulo\">Fone</h3>\n  <button class=\"card__botao card__botao--desativado\">Comprar</button>\n</div>"
+    }
+   ]
+  },
+  {
+   "id": "css047",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são frameworks e utilitários de CSS?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **Tailwind CSS**: classes utilitárias direto no HTML (`class=\"p-4 rounded-xl bg-indigo-600\"`) — muito popular\n• **Bootstrap**: componentes prontos (grid, botões, modais)\n• **Sass/SCSS**: pré-processador com variáveis, mixins e aninhamento (o CSS moderno já faz boa parte disso)\nAprender o CSS **puro** primeiro torna qualquer framework fácil."
+    }
+   ]
+  },
+  {
+   "id": "css048",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Boas práticas de **CSS**."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• `box-sizing: border-box` em tudo\n• **Mobile first** e unidades relativas (`rem`, `%`, `fr`)\n• **Variáveis** para cores, espaçamentos e raios\n• Especificidade **baixa**: prefira classes; evite ids e `!important`\n• Use `gap` em flex/grid em vez de margens nos filhos\n• Respeite `prefers-reduced-motion` e mantenha o **foco visível**\n• Contraste mínimo de **4,5:1** para texto"
+    }
+   ]
+  },
+  {
+   "id": "css049",
+   "tags": [
+    "boas práticas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Por que o `.titulo` abaixo não fica vermelho?"
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<h1 id=\"principal\" class=\"titulo\">Oi</h1>"
+    },
+    {
+     "type": "code",
+     "lang": "css",
+     "code": "#principal { color: blue; }\n.titulo    { color: red; }"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Porque **`#principal`** (id) tem especificidade **maior** que `.titulo` (classe), mesmo vindo antes.\nSoluções: estilizar só por classes (melhor), aumentar a especificidade da regra (`h1.titulo`, que ainda perde para o id) ou remover a regra do id. Evite `!important`."
     }
    ]
   }

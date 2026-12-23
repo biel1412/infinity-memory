@@ -1,6 +1,6 @@
 {
  "id": "linguagens-html",
- "version": 1,
+ "version": 2,
  "section": {
   "name": "Linguagens",
   "emoji": "🧑‍💻",
@@ -81,6 +81,92 @@
    ]
   },
   {
+   "id": "ht020",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como o navegador **transforma HTML** em página?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "1. Baixa o HTML e o lê de cima para baixo, montando a árvore **DOM**\n2. Baixa o CSS e monta o **CSSOM**\n3. Junta os dois na **árvore de renderização**\n4. Calcula posições e tamanhos (**layout**) e **pinta** a tela\nScripts comuns **interrompem** a leitura do HTML — por isso usa-se `defer`."
+    }
+   ]
+  },
+  {
+   "id": "ht021",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais as regras de **aninhamento** das tags?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Feche as tags na **ordem inversa** em que abriu\n• Elementos **block** podem conter inline; `<p>` **não** pode conter `<div>` nem outro `<p>`\n• `<li>` só dentro de `<ul>`, `<ol>` ou `<menu>`\n• `<a>` não pode conter outro `<a>` nem botões"
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<!-- ✅ correto -->\n<p>Texto com <strong>destaque</strong>.</p>\n\n<!-- ❌ errado: fechamento cruzado -->\n<p>Texto com <strong>destaque</p></strong>"
+    }
+   ]
+  },
+  {
+   "id": "ht022",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são **entidades HTML**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Códigos para exibir caracteres reservados ou especiais."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "&lt;    <      &gt;    >\n&amp;   &      &quot;  \"\n&nbsp;  espaço que não quebra\n&copy;  ©      &reg;   ®\n&euro;  €      &hellip; …"
+    }
+   ]
+  },
+  {
+   "id": "ht023",
+   "tags": [
+    "fundamentos",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como **validar** o HTML?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Use o validador do W3C (**validator.w3.org**) ou extensões do editor. O navegador “perdoa” erros e tenta consertar, mas cada navegador pode consertar de um jeito — por isso o HTML deve ser **válido**."
+    }
+   ]
+  },
+  {
    "id": "ht004",
    "tags": [
     "textos e links",
@@ -141,6 +227,114 @@
    ]
   },
   {
+   "id": "ht024",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Tags de texto menos conhecidas, mas úteis."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<mark>destaque</mark>                <!-- marcador amarelo -->\n<small>letra miúda, avisos legais</small>\n<abbr title=\"Lei Geral de Proteção de Dados\">LGPD</abbr>\n<time datetime=\"2026-12-23\">23 de dezembro</time>\n<kbd>Ctrl</kbd> + <kbd>C</kbd>       <!-- tecla -->\n<sub>2</sub> e <sup>2</sup>           <!-- H₂O, x² -->\n<del>R$ 100</del> <ins>R$ 80</ins>    <!-- removido / inserido -->\n<q>citação curta</q>  <cite>Fonte</cite>\n<address>Contato da página</address>"
+    }
+   ]
+  },
+  {
+   "id": "ht025",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre `<b>` e `<strong>`, `<i>` e `<em>`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "`<strong>` e `<em>` têm **significado**: importância e ênfase (leitores de tela mudam a entonação).\n`<b>` e `<i>` só mudam a **aparência** (negrito e itálico), sem significado — use para termos estrangeiros, nomes técnicos etc.\nPara puro visual, o ideal é CSS."
+    }
+   ]
+  },
+  {
+   "id": "ht026",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são `<details>` e `<summary>`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Um bloco que **abre e fecha** sozinho, sem JavaScript — ótimo para FAQ."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<details>\n  <summary>Como faço o pagamento?</summary>\n  <p>Aceitamos Pix, cartão e boleto.</p>\n</details>\n\n<details open>…</details>   <!-- já começa aberto -->"
+    }
+   ]
+  },
+  {
+   "id": "ht027",
+   "tags": [
+    "textos e links",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar uma **caixa de diálogo** nativa (`<dialog>`)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<dialog id=\"modal\">\n  <form method=\"dialog\">\n    <p>Deseja mesmo excluir?</p>\n    <button value=\"nao\">Cancelar</button>\n    <button value=\"sim\">Excluir</button>\n  </form>\n</dialog>"
+    },
+    {
+     "type": "code",
+     "lang": "javascript",
+     "code": "const modal = document.querySelector(\"#modal\");\nmodal.showModal();                        // abre com fundo escurecido, Esc fecha\nmodal.addEventListener(\"close\", () => console.log(modal.returnValue));"
+    }
+   ]
+  },
+  {
+   "id": "ht028",
+   "tags": [
+    "textos e links",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Monte o HTML de um **link** que abra o WhatsApp para (11) 99999-8888 com a mensagem “Olá”."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<a href=\"https://wa.me/5511999998888?text=Ol%C3%A1\" target=\"_blank\" rel=\"noopener\">\n  Fale no WhatsApp\n</a>"
+    }
+   ]
+  },
+  {
    "id": "ht007",
    "tags": [
     "mídia",
@@ -181,6 +375,97 @@
      "type": "code",
      "lang": "html",
      "code": "<video src=\"aula.mp4\" controls width=\"640\" poster=\"capa.jpg\"></video>\n<audio src=\"musica.mp3\" controls></audio>\n\n<picture>   <!-- imagem responsiva por formato/tamanho -->\n  <source srcset=\"foto.webp\" type=\"image/webp\">\n  <img src=\"foto.jpg\" alt=\"...\">\n</picture>\n\n<iframe src=\"https://www.youtube.com/embed/ID\" title=\"Vídeo\"></iframe>"
+    }
+   ]
+  },
+  {
+   "id": "ht029",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **imagens responsivas** com `srcset` e `sizes`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<img\n  src=\"foto-800.jpg\"\n  srcset=\"foto-400.jpg 400w, foto-800.jpg 800w, foto-1600.jpg 1600w\"\n  sizes=\"(max-width: 600px) 100vw, 50vw\"\n  alt=\"Praia ao entardecer\">"
+    },
+    {
+     "type": "text",
+     "text": "O navegador escolhe o arquivo de tamanho certo para a tela: o celular baixa a imagem pequena e economiza dados."
+    }
+   ]
+  },
+  {
+   "id": "ht030",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Quais **formatos de imagem** usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **WebP / AVIF**: modernos, muito menores — o padrão hoje\n• **JPEG**: fotos (com perdas)\n• **PNG**: imagens com transparência ou poucas cores, capturas de tela\n• **SVG**: vetor — ícones e logotipos, nítidos em qualquer tamanho\n• **GIF**: animações simples (prefira vídeo MP4/WebM, que é muito menor)"
+    }
+   ]
+  },
+  {
+   "id": "ht031",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar **vídeo** com mais controle?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<video controls autoplay muted loop playsinline poster=\"capa.jpg\" width=\"640\">\n  <source src=\"intro.webm\" type=\"video/webm\">\n  <source src=\"intro.mp4\" type=\"video/mp4\">\n  <track src=\"legendas.vtt\" kind=\"subtitles\" srclang=\"pt\" label=\"Português\" default>\n  Seu navegador não suporta vídeo.\n</video>"
+    },
+    {
+     "type": "text",
+     "text": "Navegadores só permitem **autoplay** com o vídeo **mudo** (`muted`). `playsinline` evita a tela cheia no iPhone."
+    }
+   ]
+  },
+  {
+   "id": "ht032",
+   "tags": [
+    "mídia",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como inserir **SVG** e ícones?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<!-- arquivo -->\n<img src=\"logo.svg\" alt=\"Logo\">\n\n<!-- inline: pode ser estilizado com CSS -->\n<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n  <circle cx=\"12\" cy=\"12\" r=\"10\" fill=\"currentColor\"/>\n</svg>"
+    },
+    {
+     "type": "text",
+     "text": "`fill=\"currentColor\"` faz o ícone usar a cor do texto ao redor."
     }
    ]
   },
@@ -243,6 +528,83 @@
     {
      "type": "text",
      "text": "**id**: identificador **único** na página (`id=\"topo\"`) — para âncoras e JavaScript.\n**class**: pode se repetir e um elemento pode ter várias (`class=\"botao primario\"`) — para estilizar com CSS."
+    }
+   ]
+  },
+  {
+   "id": "ht033",
+   "tags": [
+    "semântica",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Estrutura **semântica** completa de uma página."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<body>\n  <header>\n    <a href=\"/\"><img src=\"logo.svg\" alt=\"Loja X\"></a>\n    <nav aria-label=\"Principal\">\n      <ul><li><a href=\"/produtos\">Produtos</a></li><li><a href=\"/contato\">Contato</a></li></ul>\n    </nav>\n  </header>\n\n  <main>\n    <h1>Ofertas da semana</h1>\n    <section aria-labelledby=\"t-eletro\">\n      <h2 id=\"t-eletro\">Eletrônicos</h2>\n      <article>\n        <h3>Fone sem fio</h3>\n        <p>R$ 199</p>\n      </article>\n    </section>\n    <aside>Frete grátis acima de R$ 150</aside>\n  </main>\n\n  <footer><p>&copy; 2026 Loja X</p></footer>\n</body>"
+    }
+   ]
+  },
+  {
+   "id": "ht034",
+   "tags": [
+    "semântica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre `<section>`, `<article>` e `<div>`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **article**: conteúdo que faz sentido **sozinho**, fora da página (post, notícia, card de produto, comentário)\n• **section**: um **agrupamento temático** de uma página, normalmente com um título\n• **div**: caixa **sem significado**, só para agrupar visualmente ou estilizar\nTeste rápido: “isso poderia ser publicado em outro site, sozinho?” → article."
+    }
+   ]
+  },
+  {
+   "id": "ht035",
+   "tags": [
+    "semântica",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Qual tag usar? (a) o menu principal; (b) um comentário de usuário; (c) o conteúdo principal; (d) uma caixa lateral de anúncios."
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "(a) **`<nav>`** (b) **`<article>`** (c) **`<main>`** (d) **`<aside>`**"
+    }
+   ]
+  },
+  {
+   "id": "ht036",
+   "tags": [
+    "semântica",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como usar corretamente os **títulos** (h1 a h6)?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Representam a **hierarquia** do conteúdo, não o tamanho da letra (para isso existe CSS)\n• Em geral, **um `<h1>`** por página, com o assunto principal\n• Não pule níveis (h2 → h4)\nLeitores de tela e o Google usam os títulos como **sumário** da página."
     }
    ]
   },
@@ -339,6 +701,132 @@
    ]
   },
   {
+   "id": "ht037",
+   "tags": [
+    "tabelas e formulários",
+    "exemplo"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "💡 **Exemplo** · Formulário de **cadastro completo** com validação nativa."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<form action=\"/cadastro\" method=\"post\" novalidate>\n  <fieldset>\n    <legend>Dados pessoais</legend>\n\n    <label for=\"nome\">Nome completo</label>\n    <input id=\"nome\" name=\"nome\" required minlength=\"3\" autocomplete=\"name\">\n\n    <label for=\"nasc\">Nascimento</label>\n    <input id=\"nasc\" name=\"nascimento\" type=\"date\" max=\"2010-12-31\">\n\n    <label for=\"tel\">Celular</label>\n    <input id=\"tel\" name=\"tel\" type=\"tel\" inputmode=\"numeric\"\n           pattern=\"\\(\\d{2}\\) \\d{5}-\\d{4}\" placeholder=\"(11) 99999-8888\">\n  </fieldset>\n\n  <fieldset>\n    <legend>Plano</legend>\n    <label><input type=\"radio\" name=\"plano\" value=\"mensal\" checked> Mensal</label>\n    <label><input type=\"radio\" name=\"plano\" value=\"anual\"> Anual</label>\n  </fieldset>\n\n  <label><input type=\"checkbox\" name=\"termos\" required> Li e aceito os termos</label>\n  <button type=\"submit\">Criar conta</button>\n</form>"
+    },
+    {
+     "type": "text",
+     "text": "`fieldset` e `legend` agrupam campos relacionados; `autocomplete` ajuda o navegador a preencher."
+    }
+   ]
+  },
+  {
+   "id": "ht038",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre os métodos **GET** e **POST** num formulário?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **GET**: os dados vão **na URL** (`/busca?q=sapato`) — bom para buscas e filtros, pode virar favorito; **nunca** para senhas\n• **POST**: os dados vão **no corpo** da requisição — para cadastros, login, envio de arquivos\nPara enviar arquivo: `method=\"post\" enctype=\"multipart/form-data\"` e `<input type=\"file\">`."
+    }
+   ]
+  },
+  {
+   "id": "ht039",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Atributos úteis de **input**."
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "placeholder=\"exemplo\"     <!-- dica (não substitui o label!) -->\nvalue=\"inicial\"\nrequired  disabled  readonly\nautofocus\nautocomplete=\"email\"  <!-- ou off, current-password, one-time-code -->\ninputmode=\"numeric\"   <!-- teclado numérico no celular -->\nmultiple               <!-- vários arquivos ou e-mails -->\naccept=\"image/*\"       <!-- tipos de arquivo -->\nlist=\"cidades\"         <!-- sugestões de um <datalist> -->"
+    }
+   ]
+  },
+  {
+   "id": "ht040",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como criar **sugestões** num campo com `<datalist>`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<label for=\"cidade\">Cidade</label>\n<input id=\"cidade\" name=\"cidade\" list=\"cidades\">\n<datalist id=\"cidades\">\n  <option value=\"São Paulo\">\n  <option value=\"Rio de Janeiro\">\n  <option value=\"Belo Horizonte\">\n</datalist>"
+    }
+   ]
+  },
+  {
+   "id": "ht041",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Diferença entre `<button type=\"submit\">`, `type=\"button\"` e `type=\"reset\"`?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• **submit** (padrão dentro de um form!): **envia** o formulário\n• **button**: não faz nada sozinho — para ações com JavaScript\n• **reset**: limpa os campos\n⚠️ Um `<button>` sem `type` dentro de um formulário **envia** o form — causa comum de páginas recarregando sem querer."
+    }
+   ]
+  },
+  {
+   "id": "ht042",
+   "tags": [
+    "tabelas e formulários",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como fazer uma **tabela complexa** e acessível?"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<table>\n  <caption>Vendas por trimestre (R$ mil)</caption>\n  <thead>\n    <tr><th scope=\"col\">Região</th><th scope=\"col\">T1</th><th scope=\"col\">T2</th></tr>\n  </thead>\n  <tbody>\n    <tr><th scope=\"row\">Sul</th><td>120</td><td>140</td></tr>\n    <tr><th scope=\"row\">Norte</th><td>80</td><td>95</td></tr>\n  </tbody>\n  <tfoot>\n    <tr><th scope=\"row\">Total</th><td>200</td><td>235</td></tr>\n  </tfoot>\n</table>"
+    },
+    {
+     "type": "text",
+     "text": "`scope` diz se o cabeçalho vale para a **coluna** ou a **linha**; `rowspan` e `colspan` mesclam células."
+    }
+   ]
+  },
+  {
    "id": "ht016",
    "tags": [
     "boas práticas",
@@ -412,6 +900,121 @@
     {
      "type": "text",
      "text": "• Ação em **div**: não recebe foco do teclado nem é anunciada como botão → use `<button type=\"button\" onclick=\"enviar()\">Enviar</button>`\n• Imagem sem **alt** → `<img src=\"logo.png\" alt=\"Logo da Empresa X\">`"
+    }
+   ]
+  },
+  {
+   "id": "ht043",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que são atributos **ARIA** e quando usar?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "Atributos que dão informação extra para **tecnologias assistivas**. Primeira regra do ARIA: **se existe uma tag HTML nativa que faz isso, use a tag**."
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<button aria-label=\"Fechar\">✕</button>              <!-- ícone sem texto -->\n<button aria-expanded=\"false\" aria-controls=\"menu\">Menu</button>\n<div role=\"alert\">Pagamento recusado</div>         <!-- anunciado na hora -->\n<span aria-hidden=\"true\">★</span>                  <!-- decorativo, ignorado -->\n<input aria-describedby=\"dica-senha\">\n<p id=\"dica-senha\">Mínimo de 8 caracteres</p>"
+    }
+   ]
+  },
+  {
+   "id": "ht044",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como deixar a página **navegável pelo teclado**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Use elementos nativos focáveis (`a`, `button`, `input`)\n• Nunca remova o **contorno de foco** sem colocar outro (`:focus-visible`)\n• A ordem do HTML deve seguir a ordem visual; evite `tabindex` positivo\n• Ofereça um link “**Pular para o conteúdo**” no topo\n• Teste: navegue só com **Tab**, **Shift + Tab**, **Enter** e **Espaço**"
+    }
+   ]
+  },
+  {
+   "id": "ht045",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "Como deixar a página **rápida**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "• Imagens otimizadas (WebP/AVIF), com `width`/`height` e `loading=\"lazy\"`\n• Scripts com `defer` e CSS no `<head>`\n• `<link rel=\"preload\">` para recursos críticos (fonte principal)\n• Poucas fontes e só os pesos usados\n• Meça com o **Lighthouse** (DevTools do Chrome) e o **PageSpeed Insights**"
+    }
+   ]
+  },
+  {
+   "id": "ht046",
+   "tags": [
+    "boas práticas",
+    "teoria"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "O que é um **PWA**?"
+    }
+   ],
+   "back": [
+    {
+     "type": "text",
+     "text": "**Progressive Web App**: um site que pode ser **instalado** como app, funciona **offline** e abre em tela cheia — como este Infinity Memory! Precisa de:\n• HTTPS\n• Um **manifest** (nome, ícones, cores)\n• Um **service worker** (cache offline)"
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<link rel=\"manifest\" href=\"manifest.webmanifest\">\n<meta name=\"theme-color\" content=\"#4F46E5\">\n<link rel=\"apple-touch-icon\" href=\"icone-180.png\">"
+    }
+   ]
+  },
+  {
+   "id": "ht047",
+   "tags": [
+    "boas práticas",
+    "prática"
+   ],
+   "front": [
+    {
+     "type": "text",
+     "text": "✏️ **Prática** · Corrija os problemas de acessibilidade:"
+    },
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<img src=\"grafico.png\">\n<input placeholder=\"E-mail\">\n<div class=\"botao\" onclick=\"salvar()\">Salvar</div>\n<h1>Loja</h1><h4>Ofertas</h4>"
+    }
+   ],
+   "back": [
+    {
+     "type": "code",
+     "lang": "html",
+     "code": "<img src=\"grafico.png\" alt=\"Vendas subiram 20% em 2026\">\n<label for=\"email\">E-mail</label>\n<input id=\"email\" type=\"email\" placeholder=\"voce@email.com\">\n<button type=\"button\" onclick=\"salvar()\">Salvar</button>\n<h1>Loja</h1><h2>Ofertas</h2>"
+    },
+    {
+     "type": "text",
+     "text": "Imagem sem **alt**, campo sem **label** (placeholder some ao digitar), “botão” que não é botão (sem teclado) e **salto** de h1 para h4."
     }
    ]
   }

@@ -122,12 +122,12 @@
     },
     {
       "id": "linguagens-python",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-python.json",
       "title": "Python",
       "section": "Linguagens",
-      "cards": 67,
-      "updated": "2026-12-20"
+      "cards": 106,
+      "updated": "2026-12-23"
     },
     {
       "id": "linux-comandos-basicos",
@@ -248,56 +248,56 @@
     },
     {
       "id": "linguagens-javascript",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-javascript.json",
       "title": "JavaScript",
       "section": "Linguagens",
-      "cards": 36,
+      "cards": 91,
       "updated": "2026-12-23"
     },
     {
       "id": "linguagens-html",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-html.json",
       "title": "HTML",
       "section": "Linguagens",
-      "cards": 19,
+      "cards": 47,
       "updated": "2026-12-23"
     },
     {
       "id": "linguagens-css",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-css.json",
       "title": "CSS",
       "section": "Linguagens",
-      "cards": 20,
+      "cards": 49,
       "updated": "2026-12-23"
     },
     {
       "id": "linguagens-java",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-java.json",
       "title": "Java",
       "section": "Linguagens",
-      "cards": 26,
+      "cards": 73,
       "updated": "2026-12-23"
     },
     {
       "id": "linguagens-nodejs",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-nodejs.json",
       "title": "Node.js",
       "section": "Linguagens",
-      "cards": 18,
+      "cards": 46,
       "updated": "2026-12-23"
     },
     {
       "id": "linguagens-git-github",
-      "version": 1,
+      "version": 2,
       "file": "inbox/linguagens-git-github.json",
       "title": "Git e GitHub",
       "section": "Linguagens",
-      "cards": 27,
+      "cards": 57,
       "updated": "2026-12-23"
     }
   ]
